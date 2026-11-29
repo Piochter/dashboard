@@ -1,13 +1,35 @@
 {
-  "ultima_actualizacion": "2026-11-28T15:11:12.420916-06:00",
-  "ultima_actualizacion_legible": "28 de noviembre de 2026 · 15:11 CST",
-  "total": 2,
+  "ultima_actualizacion": "2026-11-28T20:01:58.126121-06:00",
+  "ultima_actualizacion_legible": "28 de noviembre de 2026 · 20:01 CST",
+  "total": 3,
   "ventana": "ultimos 720 minutos",
   "fuentes": [
-    "Google News",
-    "Medios nacionales"
+    "Quadratin + regionales"
   ],
   "grupos": [
+    {
+      "tipo": "bloqueo",
+      "color": "rojo",
+      "icono": "⛔",
+      "label": "BLOQUEOS / MANIFESTACIONES",
+      "col2": false,
+      "alertas": [
+        {
+          "id": "dcb64c9a",
+          "tipo": "bloqueo",
+          "ruta": "Seudo manifestantes vuelven a tomar caseta de cobro Sánchez Magallanes…",
+          "descripcion": "Seudo manifestantes vuelven a tomar caseta de cobro Sánchez Magallanes. Por 7 horas el grupo realizó cobros a la mano en la caseta ubicada en el km 70+220",
+          "recomendacion": "",
+          "fecha": "28 noviembre 2026 · 18:00 CST",
+          "fecha_iso": "2026-11-28T18:00:00-06:00",
+          "fuente": "Quadratin Tabasco",
+          "url": "https://tabasco.quadratin.com.mx/principal/seudo-manifestantes-vuelven-a-tomar-caseta-de-cobro-sanchez-magallanes/",
+          "dot_color": "#8e44ad",
+          "badge": "badge-bloqueo",
+          "badge_txt": "BLOQUEO"
+        }
+      ]
+    },
     {
       "tipo": "cierre_parcial",
       "color": "amarillo",
@@ -16,31 +38,31 @@
       "col2": true,
       "alertas": [
         {
-          "id": "20ded716",
+          "id": "76233bc3",
           "tipo": "cierre_parcial",
-          "ruta": "Maratón Puebla 2026: estos serán los cierres viales y rutas…",
-          "descripcion": "Maratón Puebla 2026: estos serán los cierres viales y rutas por categoría. Te compartimos el recorrido del Maratón de Puebla 2026 para las distancias de 5, 10, 21 km y el Maratón completo, así como las calles que se verán afectadas",
+          "ruta": "Destroza choque parte frontal de camioneta en Pueblo Nuevo…",
+          "descripcion": "Destroza choque parte frontal de camioneta en Pueblo Nuevo. El vehículo quedó sobre la carretera federal 190, frente al COBAO",
           "recomendacion": "",
-          "fecha": "28 noviembre 2026 · 10:56 CST",
-          "fecha_iso": "2026-11-28T10:56:00-06:00",
-          "fuente": "24 Horas",
-          "url": "https://24-horas.mx/estados/maraton-puebla-2026-calles-cerradas-recorrido-distancias/",
+          "fecha": "28 noviembre 2026 · 19:34 CST",
+          "fecha_iso": "2026-11-28T19:34:00-06:00",
+          "fuente": "Quadratin Oaxaca",
+          "url": "https://oaxaca.quadratin.com.mx/destroza-choque-parte-frontal-de-camioneta-en-pueblo-nuevo/",
           "dot_color": "#e67e22",
           "badge": "badge-cierre-parcial",
           "badge_txt": "CIERRE PARCIAL",
-          "lat": 19.04,
-          "lon": -98.2
+          "lat": 16.75,
+          "lon": -93.12
         },
         {
-          "id": "8935ff84",
+          "id": "f2688237",
           "tipo": "cierre_parcial",
-          "ruta": "Carreteras Bloqueadas en México Hoy Sábado 28 de Noviembre de…",
-          "descripcion": "Carreteras Bloqueadas en México Hoy Sábado 28 de Noviembre de 2026 - N+. Carreteras Bloqueadas en México Hoy Sábado 28 de Noviembre de 2026 N+",
+          "ruta": "Sale ileso a sus 76 años al chocar contra un…",
+          "descripcion": "Sale ileso a sus 76 años al chocar contra un cerro en la Mixteca. El conductor de una camioneta Nissan sufrió un percance en la carretera a San Miguel el Grande.",
           "recomendacion": "",
-          "fecha": "28 noviembre 2026 · 06:24 CST",
-          "fecha_iso": "2026-11-28T06:24:00-06:00",
-          "fuente": "N+",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbkg3dldXZE5wUERKNXk5bkJKQmhCek5lSm5TaFhRdmZMbzIxcWlDZkZpYW9zZ0VFUFBoS0d2dmJCdkxlbzNMMmRXZWNmS2tCNGxlbVd6UjJ0R1FEaUVid1h5b1VDbVV2ZlF4cEtNbFRWLUxGLUtZMUZZRGdSTkFjc3dTVmJuRi1GeEVJMVl2cEVJMVNoRHI2V2pCei1jSFM1Z3Br?oc=5",
+          "fecha": "28 noviembre 2026 · 17:06 CST",
+          "fecha_iso": "2026-11-28T17:06:00-06:00",
+          "fuente": "Quadratin Oaxaca",
+          "url": "https://oaxaca.quadratin.com.mx/sale-ileso-a-sus-76-anos-al-chocar-contra-un-cerro-en-la-mixteca/",
           "dot_color": "#e67e22",
           "badge": "badge-cierre-parcial",
           "badge_txt": "CIERRE PARCIAL"
@@ -50,17 +72,17 @@
   ],
   "para_mapa": [
     {
-      "id": "20ded716",
+      "id": "76233bc3",
       "tipo": "cierre_parcial",
-      "ruta": "Maratón Puebla 2026: estos serán los cierres viales y rutas…",
-      "descripcion": "Maratón Puebla 2026: estos serán los cierres viales y rutas por categoría. Te compartimos el recorrido del Maratón de Puebla 2026 para las distancias de 5, 10, 21 km y el Maratón completo, así como las calles que se verán afectadas",
-      "fecha": "28 noviembre 2026 · 10:56 CST",
-      "fuente": "24 Horas",
-      "url": "https://24-horas.mx/estados/maraton-puebla-2026-calles-cerradas-recorrido-distancias/",
+      "ruta": "Destroza choque parte frontal de camioneta en Pueblo Nuevo…",
+      "descripcion": "Destroza choque parte frontal de camioneta en Pueblo Nuevo. El vehículo quedó sobre la carretera federal 190, frente al COBAO",
+      "fecha": "28 noviembre 2026 · 19:34 CST",
+      "fuente": "Quadratin Oaxaca",
+      "url": "https://oaxaca.quadratin.com.mx/destroza-choque-parte-frontal-de-camioneta-en-pueblo-nuevo/",
       "dot_color": "#e67e22",
       "badge_txt": "CIERRE PARCIAL",
-      "lat": 19.04,
-      "lon": -98.2
+      "lat": 16.75,
+      "lon": -93.12
     }
   ]
 }
