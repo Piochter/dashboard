@@ -1,6 +1,6 @@
 {
-  "ultima_actualizacion": "2026-11-28T20:01:58.126121-06:00",
-  "ultima_actualizacion_legible": "28 de noviembre de 2026 · 20:01 CST",
+  "ultima_actualizacion": "2026-11-29T04:17:23.991329-06:00",
+  "ultima_actualizacion_legible": "29 de noviembre de 2026 · 04:17 CST",
   "total": 3,
   "ventana": "ultimos 720 minutos",
   "fuentes": [
@@ -15,10 +15,10 @@
       "col2": false,
       "alertas": [
         {
-          "id": "dcb64c9a",
+          "id": "de7f1a58",
           "tipo": "bloqueo",
           "ruta": "Seudo manifestantes vuelven a tomar caseta de cobro Sánchez Magallanes…",
-          "descripcion": "Seudo manifestantes vuelven a tomar caseta de cobro Sánchez Magallanes. Por 7 horas el grupo realizó cobros a la mano en la caseta ubicada en el km 70+220",
+          "descripcion": "Seudo manifestantes vuelven a tomar caseta de cobro Sánchez Magallanes. Grupo de personas realiza cobros a la mano en la caseta ubicada en el km 70+220",
           "recomendacion": "",
           "fecha": "28 noviembre 2026 · 18:00 CST",
           "fecha_iso": "2026-11-28T18:00:00-06:00",
