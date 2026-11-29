@@ -1,35 +1,15 @@
 {
-  "ultima_actualizacion": "2026-11-29T04:17:23.991329-06:00",
-  "ultima_actualizacion_legible": "29 de noviembre de 2026 · 04:17 CST",
-  "total": 3,
+  "ultima_actualizacion": "2026-11-29T12:48:13.125657-06:00",
+  "ultima_actualizacion_legible": "29 de noviembre de 2026 · 12:48 CST",
+  "total": 4,
   "ventana": "ultimos 720 minutos",
   "fuentes": [
-    "Quadratin + regionales"
+    "Google News",
+    "Medios regionales",
+    "Quadratin + regionales",
+    "Telegram"
   ],
   "grupos": [
-    {
-      "tipo": "bloqueo",
-      "color": "rojo",
-      "icono": "⛔",
-      "label": "BLOQUEOS / MANIFESTACIONES",
-      "col2": false,
-      "alertas": [
-        {
-          "id": "de7f1a58",
-          "tipo": "bloqueo",
-          "ruta": "Seudo manifestantes vuelven a tomar caseta de cobro Sánchez Magallanes…",
-          "descripcion": "Seudo manifestantes vuelven a tomar caseta de cobro Sánchez Magallanes. Grupo de personas realiza cobros a la mano en la caseta ubicada en el km 70+220",
-          "recomendacion": "",
-          "fecha": "28 noviembre 2026 · 18:00 CST",
-          "fecha_iso": "2026-11-28T18:00:00-06:00",
-          "fuente": "Quadratin Tabasco",
-          "url": "https://tabasco.quadratin.com.mx/principal/seudo-manifestantes-vuelven-a-tomar-caseta-de-cobro-sanchez-magallanes/",
-          "dot_color": "#8e44ad",
-          "badge": "badge-bloqueo",
-          "badge_txt": "BLOQUEO"
-        }
-      ]
-    },
     {
       "tipo": "cierre_parcial",
       "color": "amarillo",
@@ -38,51 +18,109 @@
       "col2": true,
       "alertas": [
         {
-          "id": "76233bc3",
+          "id": "f88c3af2",
           "tipo": "cierre_parcial",
-          "ruta": "Destroza choque parte frontal de camioneta en Pueblo Nuevo…",
-          "descripcion": "Destroza choque parte frontal de camioneta en Pueblo Nuevo. El vehículo quedó sobre la carretera federal 190, frente al COBAO",
+          "ruta": "Se mata menor de edad en accidente de motocicleta en…",
+          "descripcion": "Se mata menor de edad en accidente de motocicleta en la Jaral-Valle de Santiago. El reporte ingresó al sistema de emergencias del 911 alrededor de las 6:31 de la tarde del sábado, lo que movilizó a cuerpos de auxilio y seguridad hacia ese tramo carretero, a la altura de la comunidad de Los Llanitos.",
           "recomendacion": "",
-          "fecha": "28 noviembre 2026 · 19:34 CST",
-          "fecha_iso": "2026-11-28T19:34:00-06:00",
-          "fuente": "Quadratin Oaxaca",
-          "url": "https://oaxaca.quadratin.com.mx/destroza-choque-parte-frontal-de-camioneta-en-pueblo-nuevo/",
-          "dot_color": "#e67e22",
-          "badge": "badge-cierre-parcial",
-          "badge_txt": "CIERRE PARCIAL",
-          "lat": 16.75,
-          "lon": -93.12
-        },
-        {
-          "id": "f2688237",
-          "tipo": "cierre_parcial",
-          "ruta": "Sale ileso a sus 76 años al chocar contra un…",
-          "descripcion": "Sale ileso a sus 76 años al chocar contra un cerro en la Mixteca. El conductor de una camioneta Nissan sufrió un percance en la carretera a San Miguel el Grande.",
-          "recomendacion": "",
-          "fecha": "28 noviembre 2026 · 17:06 CST",
-          "fecha_iso": "2026-11-28T17:06:00-06:00",
-          "fuente": "Quadratin Oaxaca",
-          "url": "https://oaxaca.quadratin.com.mx/sale-ileso-a-sus-76-anos-al-chocar-contra-un-cerro-en-la-mixteca/",
+          "fecha": "29 noviembre 2026 · 10:13 CST",
+          "fecha_iso": "2026-11-29T10:13:00-06:00",
+          "fuente": "AM Guanajuato",
+          "url": "https://www.am.com.mx/guanajuato-sur/2026/11/29/accidente-en-jaral-del-progreso-valle-de-santiago-deja-un-muerto-1871872.html",
           "dot_color": "#e67e22",
           "badge": "badge-cierre-parcial",
           "badge_txt": "CIERRE PARCIAL"
+        },
+        {
+          "id": "8b616cb4",
+          "tipo": "cierre_parcial",
+          "ruta": "Autopista México-Cuernavaca y México-Querétaro HOY: accidentes provocan tráfico y cierres…",
+          "descripcion": "Autopista México-Cuernavaca y México-Querétaro HOY: accidentes provocan tráfico y cierres parciales; así está la circulación - Eje Central. Autopista México-Cuernavaca y México-Querétaro HOY: accidentes provocan tráfico y cierres parciales; así está la circulación Eje Central",
+          "recomendacion": "",
+          "fecha": "29 noviembre 2026 · 08:52 CST",
+          "fecha_iso": "2026-11-29T08:52:00-06:00",
+          "fuente": "Eje Central",
+          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOX0xHVUhpYm12ck9DU0dNZTBaYS1ocXNjOHBhSy1WSE9MN3lSazRiRnBRaHQxODNkclJfdDBXWjk0alMxNFdqTGlDblFzMWJCYjhiSGRiajZPSTllQXFJZ0dDN3ZkTmo1cElfeGpwMWhqa1Q3WDZ1Z09kcmhDNEpNRGV6aFlKdTlLUkVpdUlBNW95Sjd1TGNzeVhpUzE5Y0ZFWE44X21sQmM1ZEdzcWtRemdSQ3lRc3ZkdzJxbEJjVm9Rb2NuOG1laE9ZUDg0TTkzZF9IVFhjMzVhNWN6Mm1faTVWQ1N4bzA0UTJhVVdFMEJlY2ZvZ0tR?oc=5",
+          "dot_color": "#e67e22",
+          "badge": "badge-cierre-parcial",
+          "badge_txt": "CIERRE PARCIAL",
+          "lat": 20.1,
+          "lon": -99.5
+        },
+        {
+          "id": "e113f019",
+          "tipo": "cierre_parcial",
+          "ruta": "Usuarios reportan auto volcado en la México-Toluca; se recomienda extremar…",
+          "descripcion": "Usuarios reportan auto volcado en la México-Toluca; se recomienda extremar precauciones.\n[https://lajornadaestadodemexico.com/auto-vuelca-en-la-mexico-toluca-y-genera-reduccion-de-carriles/](https://lajornadaestadodemexico.com/auto-vuelca-en-la-mexico-toluca-y-genera-reduccion-de-carriles/)",
+          "recomendacion": "se recomienda extremar precauciones",
+          "fecha": "29 noviembre 2026 · 08:25 CST",
+          "fecha_iso": "2026-11-29T08:25:00-06:00",
+          "fuente": "Telegram @jornadaedomex",
+          "url": "https://t.me/jornadaedomex/12742",
+          "dot_color": "#e67e22",
+          "badge": "badge-cierre-parcial",
+          "badge_txt": "CIERRE PARCIAL",
+          "lat": 19.29,
+          "lon": -99.66
+        },
+        {
+          "id": "f64f49f5",
+          "tipo": "cierre_parcial",
+          "ruta": "autopista Cuacnopalan-Oaxaca",
+          "descripcion": "Advierten sobre 2 siniestros en la autopista Cuacnopalan-Oaxaca. Reportan cierre parcial hacia Nochixtlán e incendio de una pipa en Puebla",
+          "recomendacion": "",
+          "fecha": "29 noviembre 2026 · 07:05 CST",
+          "fecha_iso": "2026-11-29T07:05:00-06:00",
+          "fuente": "Quadratin Oaxaca",
+          "url": "https://oaxaca.quadratin.com.mx/advierten-sobre-2-siniestros-en-la-autopista-cuacnopalan-oaxaca/",
+          "dot_color": "#e67e22",
+          "badge": "badge-cierre-parcial",
+          "badge_txt": "CIERRE PARCIAL",
+          "lat": 17.06,
+          "lon": -96.72
         }
       ]
     }
   ],
   "para_mapa": [
     {
-      "id": "76233bc3",
+      "id": "8b616cb4",
       "tipo": "cierre_parcial",
-      "ruta": "Destroza choque parte frontal de camioneta en Pueblo Nuevo…",
-      "descripcion": "Destroza choque parte frontal de camioneta en Pueblo Nuevo. El vehículo quedó sobre la carretera federal 190, frente al COBAO",
-      "fecha": "28 noviembre 2026 · 19:34 CST",
-      "fuente": "Quadratin Oaxaca",
-      "url": "https://oaxaca.quadratin.com.mx/destroza-choque-parte-frontal-de-camioneta-en-pueblo-nuevo/",
+      "ruta": "Autopista México-Cuernavaca y México-Querétaro HOY: accidentes provocan tráfico y cierres…",
+      "descripcion": "Autopista México-Cuernavaca y México-Querétaro HOY: accidentes provocan tráfico y cierres parciales; así está la circulación - Eje Central. Autopista México-Cuernavaca y México-Querétaro HOY: accidentes provocan tráfico y cierres parciales; así está la circulación Eje Central",
+      "fecha": "29 noviembre 2026 · 08:52 CST",
+      "fuente": "Eje Central",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOX0xHVUhpYm12ck9DU0dNZTBaYS1ocXNjOHBhSy1WSE9MN3lSazRiRnBRaHQxODNkclJfdDBXWjk0alMxNFdqTGlDblFzMWJCYjhiSGRiajZPSTllQXFJZ0dDN3ZkTmo1cElfeGpwMWhqa1Q3WDZ1Z09kcmhDNEpNRGV6aFlKdTlLUkVpdUlBNW95Sjd1TGNzeVhpUzE5Y0ZFWE44X21sQmM1ZEdzcWtRemdSQ3lRc3ZkdzJxbEJjVm9Rb2NuOG1laE9ZUDg0TTkzZF9IVFhjMzVhNWN6Mm1faTVWQ1N4bzA0UTJhVVdFMEJlY2ZvZ0tR?oc=5",
       "dot_color": "#e67e22",
       "badge_txt": "CIERRE PARCIAL",
-      "lat": 16.75,
-      "lon": -93.12
+      "lat": 20.1,
+      "lon": -99.5
+    },
+    {
+      "id": "e113f019",
+      "tipo": "cierre_parcial",
+      "ruta": "Usuarios reportan auto volcado en la México-Toluca; se recomienda extremar…",
+      "descripcion": "Usuarios reportan auto volcado en la México-Toluca; se recomienda extremar precauciones.\n[https://lajornadaestadodemexico.com/auto-vuelca-en-la-mexico-toluca-y-genera-reduccion-de-carriles/](https://lajornadaestadodemexico.com/auto-vuelca-en-la-mexico-toluca-y-genera-reduccion-de-carriles/)",
+      "fecha": "29 noviembre 2026 · 08:25 CST",
+      "fuente": "Telegram @jornadaedomex",
+      "url": "https://t.me/jornadaedomex/12742",
+      "dot_color": "#e67e22",
+      "badge_txt": "CIERRE PARCIAL",
+      "lat": 19.29,
+      "lon": -99.66
+    },
+    {
+      "id": "f64f49f5",
+      "tipo": "cierre_parcial",
+      "ruta": "autopista Cuacnopalan-Oaxaca",
+      "descripcion": "Advierten sobre 2 siniestros en la autopista Cuacnopalan-Oaxaca. Reportan cierre parcial hacia Nochixtlán e incendio de una pipa en Puebla",
+      "fecha": "29 noviembre 2026 · 07:05 CST",
+      "fuente": "Quadratin Oaxaca",
+      "url": "https://oaxaca.quadratin.com.mx/advierten-sobre-2-siniestros-en-la-autopista-cuacnopalan-oaxaca/",
+      "dot_color": "#e67e22",
+      "badge_txt": "CIERRE PARCIAL",
+      "lat": 17.06,
+      "lon": -96.72
     }
   ]
 }
