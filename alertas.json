@@ -1,11 +1,10 @@
 {
-  "ultima_actualizacion": "2026-11-29T12:48:13.125657-06:00",
-  "ultima_actualizacion_legible": "29 de noviembre de 2026 · 12:48 CST",
+  "ultima_actualizacion": "2026-11-29T18:58:32.883846-06:00",
+  "ultima_actualizacion_legible": "29 de noviembre de 2026 · 18:58 CST",
   "total": 4,
   "ventana": "ultimos 720 minutos",
   "fuentes": [
-    "Google News",
-    "Medios regionales",
+    "Medios nacionales",
     "Quadratin + regionales",
     "Telegram"
   ],
@@ -18,34 +17,48 @@
       "col2": true,
       "alertas": [
         {
-          "id": "f88c3af2",
+          "id": "5ff1e758",
           "tipo": "cierre_parcial",
-          "ruta": "Se mata menor de edad en accidente de motocicleta en…",
-          "descripcion": "Se mata menor de edad en accidente de motocicleta en la Jaral-Valle de Santiago. El reporte ingresó al sistema de emergencias del 911 alrededor de las 6:31 de la tarde del sábado, lo que movilizó a cuerpos de auxilio y seguridad hacia ese tramo carretero, a la altura de la comunidad de Los Llanitos.",
+          "ruta": "Autopista México-Puebla tendrá cierres 4 días consecutivos en diciembre: fecha,…",
+          "descripcion": "Autopista México-Puebla tendrá cierres 4 días consecutivos en diciembre: fecha, horarios y afectaciones. Este lunes 30 de noviembre comenzarán los trabajos y se realizarán en horario nocturno para evitar mayores afectaciones, Capufe exhorta a la población a tomar precauciones",
+          "recomendacion": "evitar mayores afectaciones, Capufe exhorta a la población a tomar precauciones",
+          "fecha": "29 noviembre 2026 · 17:16 CST",
+          "fecha_iso": "2026-11-29T17:16:00-06:00",
+          "fuente": "24 Horas",
+          "url": "https://24-horas.mx/estados/autopista-mexico-puebla-tendra-cierres-4-dias-consecutivos-en-diciembre-fecha-horarios-y-afectaciones/",
+          "dot_color": "#e67e22",
+          "badge": "badge-cierre-parcial",
+          "badge_txt": "CIERRE PARCIAL",
+          "lat": 19.35,
+          "lon": -98.4
+        },
+        {
+          "id": "c524e5ad",
+          "tipo": "cierre_parcial",
+          "ruta": "autopista de San Francisco",
+          "descripcion": "Deja 6 heridos choque múltiple en autopista de San Francisco. El percance se registró en los carriles en dirección sur de la autopista 101",
           "recomendacion": "",
-          "fecha": "29 noviembre 2026 · 10:13 CST",
-          "fecha_iso": "2026-11-29T10:13:00-06:00",
-          "fuente": "AM Guanajuato",
-          "url": "https://www.am.com.mx/guanajuato-sur/2026/11/29/accidente-en-jaral-del-progreso-valle-de-santiago-deja-un-muerto-1871872.html",
+          "fecha": "29 noviembre 2026 · 15:30 CST",
+          "fecha_iso": "2026-11-29T15:30:00-06:00",
+          "fuente": "Quadratin Tabasco",
+          "url": "https://tabasco.quadratin.com.mx/sucesos/deja-6-heridos-choque-multiple-en-autopista-de-san-francisco/",
           "dot_color": "#e67e22",
           "badge": "badge-cierre-parcial",
           "badge_txt": "CIERRE PARCIAL"
         },
         {
-          "id": "8b616cb4",
+          "id": "bf778350",
           "tipo": "cierre_parcial",
-          "ruta": "Autopista México-Cuernavaca y México-Querétaro HOY: accidentes provocan tráfico y cierres…",
-          "descripcion": "Autopista México-Cuernavaca y México-Querétaro HOY: accidentes provocan tráfico y cierres parciales; así está la circulación - Eje Central. Autopista México-Cuernavaca y México-Querétaro HOY: accidentes provocan tráfico y cierres parciales; así está la circulación Eje Central",
+          "ruta": "Muere motociclista de 28 años en percance vial en Ejutla…",
+          "descripcion": "Muere motociclista de 28 años en percance vial en Ejutla. El siniestro ocurrió en la carretera a la altura de San Andrés Zabache",
           "recomendacion": "",
-          "fecha": "29 noviembre 2026 · 08:52 CST",
-          "fecha_iso": "2026-11-29T08:52:00-06:00",
-          "fuente": "Eje Central",
-          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOX0xHVUhpYm12ck9DU0dNZTBaYS1ocXNjOHBhSy1WSE9MN3lSazRiRnBRaHQxODNkclJfdDBXWjk0alMxNFdqTGlDblFzMWJCYjhiSGRiajZPSTllQXFJZ0dDN3ZkTmo1cElfeGpwMWhqa1Q3WDZ1Z09kcmhDNEpNRGV6aFlKdTlLUkVpdUlBNW95Sjd1TGNzeVhpUzE5Y0ZFWE44X21sQmM1ZEdzcWtRemdSQ3lRc3ZkdzJxbEJjVm9Rb2NuOG1laE9ZUDg0TTkzZF9IVFhjMzVhNWN6Mm1faTVWQ1N4bzA0UTJhVVdFMEJlY2ZvZ0tR?oc=5",
+          "fecha": "29 noviembre 2026 · 13:13 CST",
+          "fecha_iso": "2026-11-29T13:13:00-06:00",
+          "fuente": "Quadratin Oaxaca",
+          "url": "https://oaxaca.quadratin.com.mx/muere-motociclista-de-28-anos-en-percance-vial-en-ejutla/",
           "dot_color": "#e67e22",
           "badge": "badge-cierre-parcial",
-          "badge_txt": "CIERRE PARCIAL",
-          "lat": 20.1,
-          "lon": -99.5
+          "badge_txt": "CIERRE PARCIAL"
         },
         {
           "id": "e113f019",
@@ -62,39 +75,23 @@
           "badge_txt": "CIERRE PARCIAL",
           "lat": 19.29,
           "lon": -99.66
-        },
-        {
-          "id": "f64f49f5",
-          "tipo": "cierre_parcial",
-          "ruta": "autopista Cuacnopalan-Oaxaca",
-          "descripcion": "Advierten sobre 2 siniestros en la autopista Cuacnopalan-Oaxaca. Reportan cierre parcial hacia Nochixtlán e incendio de una pipa en Puebla",
-          "recomendacion": "",
-          "fecha": "29 noviembre 2026 · 07:05 CST",
-          "fecha_iso": "2026-11-29T07:05:00-06:00",
-          "fuente": "Quadratin Oaxaca",
-          "url": "https://oaxaca.quadratin.com.mx/advierten-sobre-2-siniestros-en-la-autopista-cuacnopalan-oaxaca/",
-          "dot_color": "#e67e22",
-          "badge": "badge-cierre-parcial",
-          "badge_txt": "CIERRE PARCIAL",
-          "lat": 17.06,
-          "lon": -96.72
         }
       ]
     }
   ],
   "para_mapa": [
     {
-      "id": "8b616cb4",
+      "id": "5ff1e758",
       "tipo": "cierre_parcial",
-      "ruta": "Autopista México-Cuernavaca y México-Querétaro HOY: accidentes provocan tráfico y cierres…",
-      "descripcion": "Autopista México-Cuernavaca y México-Querétaro HOY: accidentes provocan tráfico y cierres parciales; así está la circulación - Eje Central. Autopista México-Cuernavaca y México-Querétaro HOY: accidentes provocan tráfico y cierres parciales; así está la circulación Eje Central",
-      "fecha": "29 noviembre 2026 · 08:52 CST",
-      "fuente": "Eje Central",
-      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOX0xHVUhpYm12ck9DU0dNZTBaYS1ocXNjOHBhSy1WSE9MN3lSazRiRnBRaHQxODNkclJfdDBXWjk0alMxNFdqTGlDblFzMWJCYjhiSGRiajZPSTllQXFJZ0dDN3ZkTmo1cElfeGpwMWhqa1Q3WDZ1Z09kcmhDNEpNRGV6aFlKdTlLUkVpdUlBNW95Sjd1TGNzeVhpUzE5Y0ZFWE44X21sQmM1ZEdzcWtRemdSQ3lRc3ZkdzJxbEJjVm9Rb2NuOG1laE9ZUDg0TTkzZF9IVFhjMzVhNWN6Mm1faTVWQ1N4bzA0UTJhVVdFMEJlY2ZvZ0tR?oc=5",
+      "ruta": "Autopista México-Puebla tendrá cierres 4 días consecutivos en diciembre: fecha,…",
+      "descripcion": "Autopista México-Puebla tendrá cierres 4 días consecutivos en diciembre: fecha, horarios y afectaciones. Este lunes 30 de noviembre comenzarán los trabajos y se realizarán en horario nocturno para evitar mayores afectaciones, Capufe exhorta a la población a tomar precauciones",
+      "fecha": "29 noviembre 2026 · 17:16 CST",
+      "fuente": "24 Horas",
+      "url": "https://24-horas.mx/estados/autopista-mexico-puebla-tendra-cierres-4-dias-consecutivos-en-diciembre-fecha-horarios-y-afectaciones/",
       "dot_color": "#e67e22",
       "badge_txt": "CIERRE PARCIAL",
-      "lat": 20.1,
-      "lon": -99.5
+      "lat": 19.35,
+      "lon": -98.4
     },
     {
       "id": "e113f019",
@@ -108,19 +105,6 @@
       "badge_txt": "CIERRE PARCIAL",
       "lat": 19.29,
       "lon": -99.66
-    },
-    {
-      "id": "f64f49f5",
-      "tipo": "cierre_parcial",
-      "ruta": "autopista Cuacnopalan-Oaxaca",
-      "descripcion": "Advierten sobre 2 siniestros en la autopista Cuacnopalan-Oaxaca. Reportan cierre parcial hacia Nochixtlán e incendio de una pipa en Puebla",
-      "fecha": "29 noviembre 2026 · 07:05 CST",
-      "fuente": "Quadratin Oaxaca",
-      "url": "https://oaxaca.quadratin.com.mx/advierten-sobre-2-siniestros-en-la-autopista-cuacnopalan-oaxaca/",
-      "dot_color": "#e67e22",
-      "badge_txt": "CIERRE PARCIAL",
-      "lat": 17.06,
-      "lon": -96.72
     }
   ]
 }
