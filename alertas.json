@@ -1,49 +1,51 @@
 {
-  "ultima_actualizacion": "2026-12-02T03:14:32.413125-06:00",
-  "ultima_actualizacion_legible": "2 de diciembre de 2026 · 03:14 CST",
-  "total": 2,
+  "ultima_actualizacion": "2026-12-03T05:36:25.316048-06:00",
+  "ultima_actualizacion_legible": "3 de diciembre de 2026 · 05:36 CST",
+  "total": 1,
   "ventana": "ultimos 720 minutos",
   "fuentes": [
-    "Quadratin + regionales"
+    "Google News"
   ],
   "grupos": [
     {
-      "tipo": "cierre_parcial",
-      "color": "amarillo",
-      "icono": "🟡",
-      "label": "CIERRE PARCIAL / ACCIDENTES",
-      "col2": true,
+      "tipo": "cierre_total",
+      "color": "rojo",
+      "icono": "🔴",
+      "label": "CIERRE TOTAL",
+      "col2": false,
       "alertas": [
         {
-          "id": "d9f13e7a",
-          "tipo": "cierre_parcial",
-          "ruta": "Accidente en Cumbres de Maltrata deja militares lesionados…",
-          "descripcion": "Accidente en Cumbres de Maltrata deja militares lesionados. Accidente en las Cumbres de Maltrata deja militares lesionados y cierre en la autopista Esperanza-Maltrata.",
+          "id": "5a4e6ff7",
+          "tipo": "cierre_total",
+          "ruta": "autopista México-Tulancingo dejan solo daños materiales - Mi Diario Nayarit",
+          "descripcion": "Volcadura de tráiler y incendio de auto en la autopista México-Tulancingo dejan solo daños materiales - Mi Diario Nayarit. Volcadura de tráiler y incendio de auto en la autopista México-Tulancingo dejan solo daños materiales Mi Diario Nayarit",
           "recomendacion": "",
-          "fecha": "2 diciembre 2026 · 00:04 CST",
-          "fecha_iso": "2026-12-02T00:04:00-06:00",
-          "fuente": "Quadratin Puebla",
-          "url": "https://puebla.quadratin.com.mx/nacionales/accidente-en-cumbres-de-maltrata-deja-militares-lesionados/",
-          "dot_color": "#e67e22",
-          "badge": "badge-cierre-parcial",
-          "badge_txt": "CIERRE PARCIAL"
-        },
-        {
-          "id": "f8a8ec31",
-          "tipo": "cierre_parcial",
-          "ruta": "Eran de Tlapehuala, 2 de las 3 mujeres muertas tras…",
-          "descripcion": "Eran de Tlapehuala, 2 de las 3 mujeres muertas tras choque en la Autopista. Se trata de Aracely Esteban y Narcisa de la Rosa",
-          "recomendacion": "",
-          "fecha": "1 diciembre 2026 · 22:53 CST",
-          "fecha_iso": "2026-12-01T22:53:00-06:00",
-          "fuente": "Quadratin Guerrero",
-          "url": "https://guerrero.quadratin.com.mx/eran-de-tlapehuala-2-de-las-3-mujeres-muertas-tras-choque-en-la-autopista/",
-          "dot_color": "#e67e22",
-          "badge": "badge-cierre-parcial",
-          "badge_txt": "CIERRE PARCIAL"
+          "fecha": "2 diciembre 2026 · 19:39 CST",
+          "fecha_iso": "2026-12-02T19:39:00-06:00",
+          "fuente": "Mi Diario Nayarit",
+          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQcWRGRDhLSUU1RWsxTjh0Vm50ek9oeGFlOW5FYnVJZmRwSDhCdXlrbXlDOUxZM19RTXpkMDhQeWJWVzNmSmdsUWNKZ1ByRTFmZ0Y4ZXp3TmpyYXVDLVlHbmtJcDdvMWhJYlltSXRGQjhDZm91RVZQWko3R2JMYVhJT3BpTUtBazFLWDl2QjcwcURIVGZseXZRWkZPZ1p4dmF0UUl0NGlYY2ZYU2o1dHU5NlJLU09kMkhlSnhrT1k0NHhhSm5SQkpPMF9LSm8zb3B2NGJWcklMSGNucXNaMjdia3RhTXN2XzRBcmlZcU9ENU5wVFJLRFRr?oc=5",
+          "dot_color": "#e74c3c",
+          "badge": "badge-cierre-total",
+          "badge_txt": "CIERRE TOTAL",
+          "lat": 21.75,
+          "lon": -104.85
         }
       ]
     }
   ],
-  "para_mapa": []
+  "para_mapa": [
+    {
+      "id": "5a4e6ff7",
+      "tipo": "cierre_total",
+      "ruta": "autopista México-Tulancingo dejan solo daños materiales - Mi Diario Nayarit",
+      "descripcion": "Volcadura de tráiler y incendio de auto en la autopista México-Tulancingo dejan solo daños materiales - Mi Diario Nayarit. Volcadura de tráiler y incendio de auto en la autopista México-Tulancingo dejan solo daños materiales Mi Diario Nayarit",
+      "fecha": "2 diciembre 2026 · 19:39 CST",
+      "fuente": "Mi Diario Nayarit",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQcWRGRDhLSUU1RWsxTjh0Vm50ek9oeGFlOW5FYnVJZmRwSDhCdXlrbXlDOUxZM19RTXpkMDhQeWJWVzNmSmdsUWNKZ1ByRTFmZ0Y4ZXp3TmpyYXVDLVlHbmtJcDdvMWhJYlltSXRGQjhDZm91RVZQWko3R2JMYVhJT3BpTUtBazFLWDl2QjcwcURIVGZseXZRWkZPZ1p4dmF0UUl0NGlYY2ZYU2o1dHU5NlJLU09kMkhlSnhrT1k0NHhhSm5SQkpPMF9LSm8zb3B2NGJWcklMSGNucXNaMjdia3RhTXN2XzRBcmlZcU9ENU5wVFJLRFRr?oc=5",
+      "dot_color": "#e74c3c",
+      "badge_txt": "CIERRE TOTAL",
+      "lat": 21.75,
+      "lon": -104.85
+    }
+  ]
 }
