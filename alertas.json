@@ -1,51 +1,51 @@
 {
-  "ultima_actualizacion": "2026-12-03T05:36:25.316048-06:00",
-  "ultima_actualizacion_legible": "3 de diciembre de 2026 · 05:36 CST",
+  "ultima_actualizacion": "2026-12-04T01:24:00.433451-06:00",
+  "ultima_actualizacion_legible": "4 de diciembre de 2026 · 01:24 CST",
   "total": 1,
   "ventana": "ultimos 720 minutos",
   "fuentes": [
-    "Google News"
+    "Telegram"
   ],
   "grupos": [
     {
-      "tipo": "cierre_total",
+      "tipo": "bloqueo",
       "color": "rojo",
-      "icono": "🔴",
-      "label": "CIERRE TOTAL",
+      "icono": "⛔",
+      "label": "BLOQUEOS / MANIFESTACIONES",
       "col2": false,
       "alertas": [
         {
-          "id": "5a4e6ff7",
-          "tipo": "cierre_total",
-          "ruta": "autopista México-Tulancingo dejan solo daños materiales - Mi Diario Nayarit",
-          "descripcion": "Volcadura de tráiler y incendio de auto en la autopista México-Tulancingo dejan solo daños materiales - Mi Diario Nayarit. Volcadura de tráiler y incendio de auto en la autopista México-Tulancingo dejan solo daños materiales Mi Diario Nayarit",
+          "id": "9e59a4b4",
+          "tipo": "bloqueo",
+          "ruta": "VIDEOS | Así se ven los bloqueos y quema de…",
+          "descripcion": "VIDEOS | Así se ven los bloqueos y quema de vehículos al sur de Nayarit\nhttps://www.informador.mx/mexico/videos--asi-se-ven-los-bloqueos-y-quema-de-vehiculos-al-sur-de-nayarit-20261201-0135.html\n\nUn fuerte operativo federal en el sur de Nayarit desató bloqueos y quema de tráileres en la autopista Tepic-Guadalajara; autoridades piden evitar la zona",
           "recomendacion": "",
-          "fecha": "2 diciembre 2026 · 19:39 CST",
-          "fecha_iso": "2026-12-02T19:39:00-06:00",
-          "fuente": "Mi Diario Nayarit",
-          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQcWRGRDhLSUU1RWsxTjh0Vm50ek9oeGFlOW5FYnVJZmRwSDhCdXlrbXlDOUxZM19RTXpkMDhQeWJWVzNmSmdsUWNKZ1ByRTFmZ0Y4ZXp3TmpyYXVDLVlHbmtJcDdvMWhJYlltSXRGQjhDZm91RVZQWko3R2JMYVhJT3BpTUtBazFLWDl2QjcwcURIVGZseXZRWkZPZ1p4dmF0UUl0NGlYY2ZYU2o1dHU5NlJLU09kMkhlSnhrT1k0NHhhSm5SQkpPMF9LSm8zb3B2NGJWcklMSGNucXNaMjdia3RhTXN2XzRBcmlZcU9ENU5wVFJLRFRr?oc=5",
-          "dot_color": "#e74c3c",
-          "badge": "badge-cierre-total",
-          "badge_txt": "CIERRE TOTAL",
-          "lat": 21.75,
-          "lon": -104.85
+          "fecha": "3 diciembre 2026 · 15:04 CST",
+          "fecha_iso": "2026-12-03T15:04:00-06:00",
+          "fuente": "Telegram @NOTMEX",
+          "url": "https://t.me/NOTMEX/187628",
+          "dot_color": "#8e44ad",
+          "badge": "badge-bloqueo",
+          "badge_txt": "BLOQUEO",
+          "lat": 21.0,
+          "lon": -104.0
         }
       ]
     }
   ],
   "para_mapa": [
     {
-      "id": "5a4e6ff7",
-      "tipo": "cierre_total",
-      "ruta": "autopista México-Tulancingo dejan solo daños materiales - Mi Diario Nayarit",
-      "descripcion": "Volcadura de tráiler y incendio de auto en la autopista México-Tulancingo dejan solo daños materiales - Mi Diario Nayarit. Volcadura de tráiler y incendio de auto en la autopista México-Tulancingo dejan solo daños materiales Mi Diario Nayarit",
-      "fecha": "2 diciembre 2026 · 19:39 CST",
-      "fuente": "Mi Diario Nayarit",
-      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQcWRGRDhLSUU1RWsxTjh0Vm50ek9oeGFlOW5FYnVJZmRwSDhCdXlrbXlDOUxZM19RTXpkMDhQeWJWVzNmSmdsUWNKZ1ByRTFmZ0Y4ZXp3TmpyYXVDLVlHbmtJcDdvMWhJYlltSXRGQjhDZm91RVZQWko3R2JMYVhJT3BpTUtBazFLWDl2QjcwcURIVGZseXZRWkZPZ1p4dmF0UUl0NGlYY2ZYU2o1dHU5NlJLU09kMkhlSnhrT1k0NHhhSm5SQkpPMF9LSm8zb3B2NGJWcklMSGNucXNaMjdia3RhTXN2XzRBcmlZcU9ENU5wVFJLRFRr?oc=5",
-      "dot_color": "#e74c3c",
-      "badge_txt": "CIERRE TOTAL",
-      "lat": 21.75,
-      "lon": -104.85
+      "id": "9e59a4b4",
+      "tipo": "bloqueo",
+      "ruta": "VIDEOS | Así se ven los bloqueos y quema de…",
+      "descripcion": "VIDEOS | Así se ven los bloqueos y quema de vehículos al sur de Nayarit\nhttps://www.informador.mx/mexico/videos--asi-se-ven-los-bloqueos-y-quema-de-vehiculos-al-sur-de-nayarit-20261201-0135.html\n\nUn fuerte operativo federal en el sur de Nayarit desató bloqueos y quema de tráileres en la autopista Tepic-Guadalajara; autoridades piden evitar la zona",
+      "fecha": "3 diciembre 2026 · 15:04 CST",
+      "fuente": "Telegram @NOTMEX",
+      "url": "https://t.me/NOTMEX/187628",
+      "dot_color": "#8e44ad",
+      "badge_txt": "BLOQUEO",
+      "lat": 21.0,
+      "lon": -104.0
     }
   ]
 }
