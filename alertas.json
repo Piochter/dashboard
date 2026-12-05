@@ -1,11 +1,10 @@
 {
-  "ultima_actualizacion": "2026-12-04T22:20:47.028345-06:00",
-  "ultima_actualizacion_legible": "4 de diciembre de 2026 · 22:20 CST",
+  "ultima_actualizacion": "2026-12-05T07:35:09.088536-06:00",
+  "ultima_actualizacion_legible": "5 de diciembre de 2026 · 07:35 CST",
   "total": 2,
   "ventana": "ultimos 720 minutos",
   "fuentes": [
-    "Google News",
-    "Medios nacionales"
+    "Telegram"
   ],
   "grupos": [
     {
@@ -16,66 +15,66 @@
       "col2": true,
       "alertas": [
         {
-          "id": "e9aa2a51",
+          "id": "57568c43",
           "tipo": "cierre_parcial",
-          "ruta": "VIDEO: ¡Es un infierno! Tráileres arden en llamas tras aparatoso…",
-          "descripcion": "VIDEO: ¡Es un infierno! Tráileres arden en llamas tras aparatoso accidente en Guadalajara - TV Azteca. VIDEO: ¡Es un infierno! Tráileres arden en llamas tras aparatoso accidente en Guadalajara TV Azteca",
+          "ruta": "4",
+          "descripcion": "**Buenos días, Chiapas** · sábado 5 de diciembre de 2026\n\n🌤️ Tuxtla: Parcialmente nublado · 23 °C · humedad 93 % · viento 4 km/h\nMáxima 33 °C · mínima 21 °C en las próximas 24 h.\n🌂 Sin lluvia importante en el día.\n😷 Aire: Aceptable (índice 52).\n🌎 4 sismos en 24 h cerca de Chiapas; el mayor, M 4.3 10 km al oeste de Pichucalco.\n\n**Lo último en Alerta Chiapas**\n• [Atropellan a pareja en moto en bulevar Los Laguitos de Tuxtla; la mujer, grave](https://alertachiapas.com/2026/12/05/atropellan-pareja-m",
           "recomendacion": "",
-          "fecha": "4 diciembre 2026 · 19:20 CST",
-          "fecha_iso": "2026-12-04T19:20:00-06:00",
-          "fuente": "TV Azteca",
-          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNWm1Ybk1DZVBMSGNoWVBXRG1Ndzg4WDh4bjNQRVNnNmJnRWdEWXlIMDFKbVZMbUloRXJKcFdaNlU2dDdBSjRLZURVMERvRzdXajZEZWhLbjIzZGdzYkFJMmU1TDlqaXdsRTAtMHQzRjhtNzdVLXFnaDg3Qkw2b0phRXI4Y0h6NWJHeVd2SWtkdFZ0YUF3bkpTZlZ1MDVLN2JmZC1Bb0RwSEYtcUpubVFvVUtPQXBfQnJiYmVuTU83bWp5QVN5b0VjaXZKVzE4XzB1SmlEM1ZROW1fQnpqclIzYm1DMFI?oc=5",
+          "fecha": "5 diciembre 2026 · 07:00 CST",
+          "fecha_iso": "2026-12-05T07:00:00-06:00",
+          "fuente": "Telegram @AlertaChiapas",
+          "url": "https://t.me/AlertaChiapas/3638",
           "dot_color": "#e67e22",
           "badge": "badge-cierre-parcial",
           "badge_txt": "CIERRE PARCIAL",
-          "lat": 20.66,
-          "lon": -103.35
+          "lat": 16.75,
+          "lon": -93.12
         },
         {
-          "id": "f57c2be5",
+          "id": "99dc2d51",
           "tipo": "cierre_parcial",
-          "ruta": "Maratón Cancún 2026 provocará cierres en Kukulcán y Bonampak…",
-          "descripcion": "Maratón Cancún 2026 provocará cierres en Kukulcán y Bonampak. El bulevar Kukulcán y la avenida Bonampak tendrán cierres y cambios de circulación por el maratón Cancún 2026, que reunirá a cinco mil corredores",
+          "ruta": "**Choque contra un árbol en el Libramiento Norte de Tuxtla…",
+          "descripcion": "**Choque contra un árbol en el Libramiento Norte de Tuxtla deja dos lesionados graves**\n\nUn Vento sin placas que circulaba a exceso de velocidad se estrelló contra un árbol frente al fraccionamiento Bella Vista y quedó en el carril contrario.\n\n[Leer la nota completa](https://alertachiapas.com/2026/12/05/choque-arbol-libramiento-norte-tuxtla-bella-vista/)",
           "recomendacion": "",
-          "fecha": "4 diciembre 2026 · 15:52 CST",
-          "fecha_iso": "2026-12-04T15:52:00-06:00",
-          "fuente": "24 Horas",
-          "url": "https://24-horas.mx/estados/maraton-cancun-2026-provocara-cierres-en-kukulcan-y-bonampak/",
+          "fecha": "5 diciembre 2026 · 04:10 CST",
+          "fecha_iso": "2026-12-05T04:10:00-06:00",
+          "fuente": "Telegram @AlertaChiapas",
+          "url": "https://t.me/AlertaChiapas/3635",
           "dot_color": "#e67e22",
           "badge": "badge-cierre-parcial",
           "badge_txt": "CIERRE PARCIAL",
-          "lat": 21.16,
-          "lon": -86.85
+          "lat": 16.75,
+          "lon": -93.12
         }
       ]
     }
   ],
   "para_mapa": [
     {
-      "id": "e9aa2a51",
+      "id": "57568c43",
       "tipo": "cierre_parcial",
-      "ruta": "VIDEO: ¡Es un infierno! Tráileres arden en llamas tras aparatoso…",
-      "descripcion": "VIDEO: ¡Es un infierno! Tráileres arden en llamas tras aparatoso accidente en Guadalajara - TV Azteca. VIDEO: ¡Es un infierno! Tráileres arden en llamas tras aparatoso accidente en Guadalajara TV Azteca",
-      "fecha": "4 diciembre 2026 · 19:20 CST",
-      "fuente": "TV Azteca",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNWm1Ybk1DZVBMSGNoWVBXRG1Ndzg4WDh4bjNQRVNnNmJnRWdEWXlIMDFKbVZMbUloRXJKcFdaNlU2dDdBSjRLZURVMERvRzdXajZEZWhLbjIzZGdzYkFJMmU1TDlqaXdsRTAtMHQzRjhtNzdVLXFnaDg3Qkw2b0phRXI4Y0h6NWJHeVd2SWtkdFZ0YUF3bkpTZlZ1MDVLN2JmZC1Bb0RwSEYtcUpubVFvVUtPQXBfQnJiYmVuTU83bWp5QVN5b0VjaXZKVzE4XzB1SmlEM1ZROW1fQnpqclIzYm1DMFI?oc=5",
+      "ruta": "4",
+      "descripcion": "**Buenos días, Chiapas** · sábado 5 de diciembre de 2026\n\n🌤️ Tuxtla: Parcialmente nublado · 23 °C · humedad 93 % · viento 4 km/h\nMáxima 33 °C · mínima 21 °C en las próximas 24 h.\n🌂 Sin lluvia importante en el día.\n😷 Aire: Aceptable (índice 52).\n🌎 4 sismos en 24 h cerca de Chiapas; el mayor, M 4.3 10 km al oeste de Pichucalco.\n\n**Lo último en Alerta Chiapas**\n• [Atropellan a pareja en moto en bulevar Los Laguitos de Tuxtla; la mujer, grave](https://alertachiapas.com/2026/12/05/atropellan-pareja-m",
+      "fecha": "5 diciembre 2026 · 07:00 CST",
+      "fuente": "Telegram @AlertaChiapas",
+      "url": "https://t.me/AlertaChiapas/3638",
       "dot_color": "#e67e22",
       "badge_txt": "CIERRE PARCIAL",
-      "lat": 20.66,
-      "lon": -103.35
+      "lat": 16.75,
+      "lon": -93.12
     },
     {
-      "id": "f57c2be5",
+      "id": "99dc2d51",
       "tipo": "cierre_parcial",
-      "ruta": "Maratón Cancún 2026 provocará cierres en Kukulcán y Bonampak…",
-      "descripcion": "Maratón Cancún 2026 provocará cierres en Kukulcán y Bonampak. El bulevar Kukulcán y la avenida Bonampak tendrán cierres y cambios de circulación por el maratón Cancún 2026, que reunirá a cinco mil corredores",
-      "fecha": "4 diciembre 2026 · 15:52 CST",
-      "fuente": "24 Horas",
-      "url": "https://24-horas.mx/estados/maraton-cancun-2026-provocara-cierres-en-kukulcan-y-bonampak/",
+      "ruta": "**Choque contra un árbol en el Libramiento Norte de Tuxtla…",
+      "descripcion": "**Choque contra un árbol en el Libramiento Norte de Tuxtla deja dos lesionados graves**\n\nUn Vento sin placas que circulaba a exceso de velocidad se estrelló contra un árbol frente al fraccionamiento Bella Vista y quedó en el carril contrario.\n\n[Leer la nota completa](https://alertachiapas.com/2026/12/05/choque-arbol-libramiento-norte-tuxtla-bella-vista/)",
+      "fecha": "5 diciembre 2026 · 04:10 CST",
+      "fuente": "Telegram @AlertaChiapas",
+      "url": "https://t.me/AlertaChiapas/3635",
       "dot_color": "#e67e22",
       "badge_txt": "CIERRE PARCIAL",
-      "lat": 21.16,
-      "lon": -86.85
+      "lat": 16.75,
+      "lon": -93.12
     }
   ]
 }
