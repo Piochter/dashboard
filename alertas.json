@@ -1,9 +1,11 @@
 {
-  "ultima_actualizacion": "2026-12-05T07:35:09.088536-06:00",
-  "ultima_actualizacion_legible": "5 de diciembre de 2026 · 07:35 CST",
-  "total": 2,
+  "ultima_actualizacion": "2026-12-05T15:30:39.649443-06:00",
+  "ultima_actualizacion_legible": "5 de diciembre de 2026 · 15:30 CST",
+  "total": 4,
   "ventana": "ultimos 720 minutos",
   "fuentes": [
+    "Google News",
+    "Quadratin + regionales",
     "Telegram"
   ],
   "grupos": [
@@ -14,6 +16,36 @@
       "label": "CIERRE PARCIAL / ACCIDENTES",
       "col2": true,
       "alertas": [
+        {
+          "id": "6b508e89",
+          "tipo": "cierre_parcial",
+          "ruta": "Habrá calles cerradas en centro de Pachuca por encendido de…",
+          "descripcion": "Habrá calles cerradas en centro de Pachuca por encendido de árbol navideño. PACHUCA, Hgo., 5 de diciembre de 2026.- La Secretaría de Seguridad Pública, Tránsito y Vialidad de Pachuca desplegará un dispositivo de seguridad y movilidad este sábado 5 de diciembre, con motivo de las actividades navideñas y el encendido del árbol en Plaza Independencia. A partir de las 16 horas realizarán cierres viales en los siguientes […] The post Habrá calles cerradas en centro de Pachuca por encendido de árbol n",
+          "recomendacion": "",
+          "fecha": "5 diciembre 2026 · 12:52 CST",
+          "fecha_iso": "2026-12-05T12:52:00-06:00",
+          "fuente": "Quadratin Hidalgo",
+          "url": "https://hidalgo.quadratin.com.mx/municipios/pachuca/habra-calles-cerradas-en-centro-de-pachuca-por-encendido-de-arbol-navideno/",
+          "dot_color": "#e67e22",
+          "badge": "badge-cierre-parcial",
+          "badge_txt": "CIERRE PARCIAL",
+          "lat": 20.11,
+          "lon": -98.73
+        },
+        {
+          "id": "595581b6",
+          "tipo": "cierre_parcial",
+          "ruta": "Carreteras Bloqueadas en México Hoy Sábado 5 de Diciembre de…",
+          "descripcion": "Carreteras Bloqueadas en México Hoy Sábado 5 de Diciembre de 2026 - N+. Carreteras Bloqueadas en México Hoy Sábado 5 de Diciembre de 2026 N+",
+          "recomendacion": "",
+          "fecha": "5 diciembre 2026 · 07:15 CST",
+          "fecha_iso": "2026-12-05T07:15:00-06:00",
+          "fuente": "N+",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVDJfMjBFMXgxeUhlU0xta2tiTlA4RThiQXE0WXZyZmdkYUtrQjVxU1E2Ui1oQ1RUcmF0emdvUW1pdnBkbVFWYmhqdTlBY1ktOUM0cUxuVFlZMm50S19NSlBBbUJScHVyUmUwVFZPYzdSZ2xYV2oyeGhnZUpCZ1FWYjloRVp5enlZQUdSemJ1U2ltM0NHM2dGT3I3X2ZJRm5tSXc?oc=5",
+          "dot_color": "#e67e22",
+          "badge": "badge-cierre-parcial",
+          "badge_txt": "CIERRE PARCIAL"
+        },
         {
           "id": "57568c43",
           "tipo": "cierre_parcial",
@@ -50,6 +82,19 @@
     }
   ],
   "para_mapa": [
+    {
+      "id": "6b508e89",
+      "tipo": "cierre_parcial",
+      "ruta": "Habrá calles cerradas en centro de Pachuca por encendido de…",
+      "descripcion": "Habrá calles cerradas en centro de Pachuca por encendido de árbol navideño. PACHUCA, Hgo., 5 de diciembre de 2026.- La Secretaría de Seguridad Pública, Tránsito y Vialidad de Pachuca desplegará un dispositivo de seguridad y movilidad este sábado 5 de diciembre, con motivo de las actividades navideñas y el encendido del árbol en Plaza Independencia. A partir de las 16 horas realizarán cierres viales en los siguientes […] The post Habrá calles cerradas en centro de Pachuca por encendido de árbol n",
+      "fecha": "5 diciembre 2026 · 12:52 CST",
+      "fuente": "Quadratin Hidalgo",
+      "url": "https://hidalgo.quadratin.com.mx/municipios/pachuca/habra-calles-cerradas-en-centro-de-pachuca-por-encendido-de-arbol-navideno/",
+      "dot_color": "#e67e22",
+      "badge_txt": "CIERRE PARCIAL",
+      "lat": 20.11,
+      "lon": -98.73
+    },
     {
       "id": "57568c43",
       "tipo": "cierre_parcial",
