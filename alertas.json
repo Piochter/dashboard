@@ -1,12 +1,11 @@
 {
-  "ultima_actualizacion": "2026-12-04T17:13:20.273944-06:00",
-  "ultima_actualizacion_legible": "4 de diciembre de 2026 · 17:13 CST",
-  "total": 4,
+  "ultima_actualizacion": "2026-12-04T22:20:47.028345-06:00",
+  "ultima_actualizacion_legible": "4 de diciembre de 2026 · 22:20 CST",
+  "total": 2,
   "ventana": "ultimos 720 minutos",
   "fuentes": [
-    "Medios nacionales",
-    "Quadratin + regionales",
-    "Telegram"
+    "Google News",
+    "Medios nacionales"
   ],
   "grupos": [
     {
@@ -17,18 +16,20 @@
       "col2": true,
       "alertas": [
         {
-          "id": "ac659de0",
+          "id": "e9aa2a51",
           "tipo": "cierre_parcial",
-          "ruta": "libramiento por choque múltiple e incendio de camiones",
-          "descripcion": "Cierran Macrolibramiento por choque múltiple e incendio de camiones. Debido a la magnitud y al riesgo que representa el fuego, las autoridades determinaron suspender por completo el tránsito en ambos sentidos del tramo.",
+          "ruta": "VIDEO: ¡Es un infierno! Tráileres arden en llamas tras aparatoso…",
+          "descripcion": "VIDEO: ¡Es un infierno! Tráileres arden en llamas tras aparatoso accidente en Guadalajara - TV Azteca. VIDEO: ¡Es un infierno! Tráileres arden en llamas tras aparatoso accidente en Guadalajara TV Azteca",
           "recomendacion": "",
-          "fecha": "4 diciembre 2026 · 15:53 CST",
-          "fecha_iso": "2026-12-04T15:53:00-06:00",
-          "fuente": "Quadratin Jalisco",
-          "url": "https://jalisco.quadratin.com.mx/sucesos/cierran-macrolibramiento-por-choque-multiple-e-incendio-de-camiones/",
+          "fecha": "4 diciembre 2026 · 19:20 CST",
+          "fecha_iso": "2026-12-04T19:20:00-06:00",
+          "fuente": "TV Azteca",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNWm1Ybk1DZVBMSGNoWVBXRG1Ndzg4WDh4bjNQRVNnNmJnRWdEWXlIMDFKbVZMbUloRXJKcFdaNlU2dDdBSjRLZURVMERvRzdXajZEZWhLbjIzZGdzYkFJMmU1TDlqaXdsRTAtMHQzRjhtNzdVLXFnaDg3Qkw2b0phRXI4Y0h6NWJHeVd2SWtkdFZ0YUF3bkpTZlZ1MDVLN2JmZC1Bb0RwSEYtcUpubVFvVUtPQXBfQnJiYmVuTU83bWp5QVN5b0VjaXZKVzE4XzB1SmlEM1ZROW1fQnpqclIzYm1DMFI?oc=5",
           "dot_color": "#e67e22",
           "badge": "badge-cierre-parcial",
-          "badge_txt": "CIERRE PARCIAL"
+          "badge_txt": "CIERRE PARCIAL",
+          "lat": 20.66,
+          "lon": -103.35
         },
         {
           "id": "f57c2be5",
@@ -45,41 +46,24 @@
           "badge_txt": "CIERRE PARCIAL",
           "lat": 21.16,
           "lon": -86.85
-        },
-        {
-          "id": "00e6ee61",
-          "tipo": "cierre_parcial",
-          "ruta": "🚧¿Vas a #Tenango? Reportan accidente y afectaciones viales 👇 https://lajornadaestadodemexico.com/accidente-carretera-la-marquesa-tenango-trafico-valle-pachon/…",
-          "descripcion": "🚧¿Vas a #Tenango? Reportan accidente y afectaciones viales 👇\n\nhttps://lajornadaestadodemexico.com/accidente-carretera-la-marquesa-tenango-trafico-valle-pachon/",
-          "recomendacion": "",
-          "fecha": "4 diciembre 2026 · 07:08 CST",
-          "fecha_iso": "2026-12-04T07:08:00-06:00",
-          "fuente": "Telegram @jornadaedomex",
-          "url": "https://t.me/jornadaedomex/12794",
-          "dot_color": "#e67e22",
-          "badge": "badge-cierre-parcial",
-          "badge_txt": "CIERRE PARCIAL"
-        },
-        {
-          "id": "0a291166",
-          "tipo": "cierre_parcial",
-          "ruta": "Decenas de “aguamalas”, varadas en la playa de Coatzacoalcos https://www.jornada.com.mx/2026/12/04/estados/030n2est?partner=rss…",
-          "descripcion": "Decenas de “aguamalas”, varadas en la playa de Coatzacoalcos\nhttps://www.jornada.com.mx/2026/12/04/estados/030n2est?partner=rss\n\nCoatzacoalcos, Ver., Decenas de organismos marinos conocidos como “aguamalas” quedaron varados en varios kilómetros de la playa de Coatzacoalcos, situación que sorprendió a habitantes y visitantes de la zona sur de Veracruz.",
-          "recomendacion": "",
-          "fecha": "4 diciembre 2026 · 05:43 CST",
-          "fecha_iso": "2026-12-04T05:43:00-06:00",
-          "fuente": "Telegram @NOTMEX",
-          "url": "https://t.me/NOTMEX/187633",
-          "dot_color": "#e67e22",
-          "badge": "badge-cierre-parcial",
-          "badge_txt": "CIERRE PARCIAL",
-          "lat": 19.18,
-          "lon": -96.14
         }
       ]
     }
   ],
   "para_mapa": [
+    {
+      "id": "e9aa2a51",
+      "tipo": "cierre_parcial",
+      "ruta": "VIDEO: ¡Es un infierno! Tráileres arden en llamas tras aparatoso…",
+      "descripcion": "VIDEO: ¡Es un infierno! Tráileres arden en llamas tras aparatoso accidente en Guadalajara - TV Azteca. VIDEO: ¡Es un infierno! Tráileres arden en llamas tras aparatoso accidente en Guadalajara TV Azteca",
+      "fecha": "4 diciembre 2026 · 19:20 CST",
+      "fuente": "TV Azteca",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNWm1Ybk1DZVBMSGNoWVBXRG1Ndzg4WDh4bjNQRVNnNmJnRWdEWXlIMDFKbVZMbUloRXJKcFdaNlU2dDdBSjRLZURVMERvRzdXajZEZWhLbjIzZGdzYkFJMmU1TDlqaXdsRTAtMHQzRjhtNzdVLXFnaDg3Qkw2b0phRXI4Y0h6NWJHeVd2SWtkdFZ0YUF3bkpTZlZ1MDVLN2JmZC1Bb0RwSEYtcUpubVFvVUtPQXBfQnJiYmVuTU83bWp5QVN5b0VjaXZKVzE4XzB1SmlEM1ZROW1fQnpqclIzYm1DMFI?oc=5",
+      "dot_color": "#e67e22",
+      "badge_txt": "CIERRE PARCIAL",
+      "lat": 20.66,
+      "lon": -103.35
+    },
     {
       "id": "f57c2be5",
       "tipo": "cierre_parcial",
@@ -92,19 +76,6 @@
       "badge_txt": "CIERRE PARCIAL",
       "lat": 21.16,
       "lon": -86.85
-    },
-    {
-      "id": "0a291166",
-      "tipo": "cierre_parcial",
-      "ruta": "Decenas de “aguamalas”, varadas en la playa de Coatzacoalcos https://www.jornada.com.mx/2026/12/04/estados/030n2est?partner=rss…",
-      "descripcion": "Decenas de “aguamalas”, varadas en la playa de Coatzacoalcos\nhttps://www.jornada.com.mx/2026/12/04/estados/030n2est?partner=rss\n\nCoatzacoalcos, Ver., Decenas de organismos marinos conocidos como “aguamalas” quedaron varados en varios kilómetros de la playa de Coatzacoalcos, situación que sorprendió a habitantes y visitantes de la zona sur de Veracruz.",
-      "fecha": "4 diciembre 2026 · 05:43 CST",
-      "fuente": "Telegram @NOTMEX",
-      "url": "https://t.me/NOTMEX/187633",
-      "dot_color": "#e67e22",
-      "badge_txt": "CIERRE PARCIAL",
-      "lat": 19.18,
-      "lon": -96.14
     }
   ]
 }
