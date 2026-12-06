@@ -1,14 +1,38 @@
 {
-  "ultima_actualizacion": "2026-12-05T15:30:39.649443-06:00",
-  "ultima_actualizacion_legible": "5 de diciembre de 2026 · 15:30 CST",
-  "total": 4,
+  "ultima_actualizacion": "2026-12-05T20:36:31.781061-06:00",
+  "ultima_actualizacion_legible": "5 de diciembre de 2026 · 20:36 CST",
+  "total": 2,
   "ventana": "ultimos 720 minutos",
   "fuentes": [
-    "Google News",
     "Quadratin + regionales",
     "Telegram"
   ],
   "grupos": [
+    {
+      "tipo": "cierre_total",
+      "color": "rojo",
+      "icono": "🔴",
+      "label": "CIERRE TOTAL",
+      "col2": false,
+      "alertas": [
+        {
+          "id": "fda73905",
+          "tipo": "cierre_total",
+          "ruta": "🔴Tras la volcadura, la cabina de la pesada unidad comenzó…",
+          "descripcion": "🔴Tras la volcadura, la cabina de la pesada unidad comenzó a incendiarse\n[https://lajornadaestadodemexico.com/trailer-vuelca-sobre-la-mexico-toluca-se-lleva-camioneta/](https://lajornadaestadodemexico.com/trailer-vuelca-sobre-la-mexico-toluca-se-lleva-camioneta/)",
+          "recomendacion": "",
+          "fecha": "5 diciembre 2026 · 17:24 CST",
+          "fecha_iso": "2026-12-05T17:24:00-06:00",
+          "fuente": "Telegram @jornadaedomex",
+          "url": "https://t.me/jornadaedomex/12803",
+          "dot_color": "#e74c3c",
+          "badge": "badge-cierre-total",
+          "badge_txt": "CIERRE TOTAL",
+          "lat": 19.29,
+          "lon": -99.66
+        }
+      ]
+    },
     {
       "tipo": "cierre_parcial",
       "color": "amarillo",
@@ -31,57 +55,24 @@
           "badge_txt": "CIERRE PARCIAL",
           "lat": 20.11,
           "lon": -98.73
-        },
-        {
-          "id": "595581b6",
-          "tipo": "cierre_parcial",
-          "ruta": "Carreteras Bloqueadas en México Hoy Sábado 5 de Diciembre de…",
-          "descripcion": "Carreteras Bloqueadas en México Hoy Sábado 5 de Diciembre de 2026 - N+. Carreteras Bloqueadas en México Hoy Sábado 5 de Diciembre de 2026 N+",
-          "recomendacion": "",
-          "fecha": "5 diciembre 2026 · 07:15 CST",
-          "fecha_iso": "2026-12-05T07:15:00-06:00",
-          "fuente": "N+",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVDJfMjBFMXgxeUhlU0xta2tiTlA4RThiQXE0WXZyZmdkYUtrQjVxU1E2Ui1oQ1RUcmF0emdvUW1pdnBkbVFWYmhqdTlBY1ktOUM0cUxuVFlZMm50S19NSlBBbUJScHVyUmUwVFZPYzdSZ2xYV2oyeGhnZUpCZ1FWYjloRVp5enlZQUdSemJ1U2ltM0NHM2dGT3I3X2ZJRm5tSXc?oc=5",
-          "dot_color": "#e67e22",
-          "badge": "badge-cierre-parcial",
-          "badge_txt": "CIERRE PARCIAL"
-        },
-        {
-          "id": "57568c43",
-          "tipo": "cierre_parcial",
-          "ruta": "4",
-          "descripcion": "**Buenos días, Chiapas** · sábado 5 de diciembre de 2026\n\n🌤️ Tuxtla: Parcialmente nublado · 23 °C · humedad 93 % · viento 4 km/h\nMáxima 33 °C · mínima 21 °C en las próximas 24 h.\n🌂 Sin lluvia importante en el día.\n😷 Aire: Aceptable (índice 52).\n🌎 4 sismos en 24 h cerca de Chiapas; el mayor, M 4.3 10 km al oeste de Pichucalco.\n\n**Lo último en Alerta Chiapas**\n• [Atropellan a pareja en moto en bulevar Los Laguitos de Tuxtla; la mujer, grave](https://alertachiapas.com/2026/12/05/atropellan-pareja-m",
-          "recomendacion": "",
-          "fecha": "5 diciembre 2026 · 07:00 CST",
-          "fecha_iso": "2026-12-05T07:00:00-06:00",
-          "fuente": "Telegram @AlertaChiapas",
-          "url": "https://t.me/AlertaChiapas/3638",
-          "dot_color": "#e67e22",
-          "badge": "badge-cierre-parcial",
-          "badge_txt": "CIERRE PARCIAL",
-          "lat": 16.75,
-          "lon": -93.12
-        },
-        {
-          "id": "99dc2d51",
-          "tipo": "cierre_parcial",
-          "ruta": "**Choque contra un árbol en el Libramiento Norte de Tuxtla…",
-          "descripcion": "**Choque contra un árbol en el Libramiento Norte de Tuxtla deja dos lesionados graves**\n\nUn Vento sin placas que circulaba a exceso de velocidad se estrelló contra un árbol frente al fraccionamiento Bella Vista y quedó en el carril contrario.\n\n[Leer la nota completa](https://alertachiapas.com/2026/12/05/choque-arbol-libramiento-norte-tuxtla-bella-vista/)",
-          "recomendacion": "",
-          "fecha": "5 diciembre 2026 · 04:10 CST",
-          "fecha_iso": "2026-12-05T04:10:00-06:00",
-          "fuente": "Telegram @AlertaChiapas",
-          "url": "https://t.me/AlertaChiapas/3635",
-          "dot_color": "#e67e22",
-          "badge": "badge-cierre-parcial",
-          "badge_txt": "CIERRE PARCIAL",
-          "lat": 16.75,
-          "lon": -93.12
         }
       ]
     }
   ],
   "para_mapa": [
+    {
+      "id": "fda73905",
+      "tipo": "cierre_total",
+      "ruta": "🔴Tras la volcadura, la cabina de la pesada unidad comenzó…",
+      "descripcion": "🔴Tras la volcadura, la cabina de la pesada unidad comenzó a incendiarse\n[https://lajornadaestadodemexico.com/trailer-vuelca-sobre-la-mexico-toluca-se-lleva-camioneta/](https://lajornadaestadodemexico.com/trailer-vuelca-sobre-la-mexico-toluca-se-lleva-camioneta/)",
+      "fecha": "5 diciembre 2026 · 17:24 CST",
+      "fuente": "Telegram @jornadaedomex",
+      "url": "https://t.me/jornadaedomex/12803",
+      "dot_color": "#e74c3c",
+      "badge_txt": "CIERRE TOTAL",
+      "lat": 19.29,
+      "lon": -99.66
+    },
     {
       "id": "6b508e89",
       "tipo": "cierre_parcial",
@@ -94,32 +85,6 @@
       "badge_txt": "CIERRE PARCIAL",
       "lat": 20.11,
       "lon": -98.73
-    },
-    {
-      "id": "57568c43",
-      "tipo": "cierre_parcial",
-      "ruta": "4",
-      "descripcion": "**Buenos días, Chiapas** · sábado 5 de diciembre de 2026\n\n🌤️ Tuxtla: Parcialmente nublado · 23 °C · humedad 93 % · viento 4 km/h\nMáxima 33 °C · mínima 21 °C en las próximas 24 h.\n🌂 Sin lluvia importante en el día.\n😷 Aire: Aceptable (índice 52).\n🌎 4 sismos en 24 h cerca de Chiapas; el mayor, M 4.3 10 km al oeste de Pichucalco.\n\n**Lo último en Alerta Chiapas**\n• [Atropellan a pareja en moto en bulevar Los Laguitos de Tuxtla; la mujer, grave](https://alertachiapas.com/2026/12/05/atropellan-pareja-m",
-      "fecha": "5 diciembre 2026 · 07:00 CST",
-      "fuente": "Telegram @AlertaChiapas",
-      "url": "https://t.me/AlertaChiapas/3638",
-      "dot_color": "#e67e22",
-      "badge_txt": "CIERRE PARCIAL",
-      "lat": 16.75,
-      "lon": -93.12
-    },
-    {
-      "id": "99dc2d51",
-      "tipo": "cierre_parcial",
-      "ruta": "**Choque contra un árbol en el Libramiento Norte de Tuxtla…",
-      "descripcion": "**Choque contra un árbol en el Libramiento Norte de Tuxtla deja dos lesionados graves**\n\nUn Vento sin placas que circulaba a exceso de velocidad se estrelló contra un árbol frente al fraccionamiento Bella Vista y quedó en el carril contrario.\n\n[Leer la nota completa](https://alertachiapas.com/2026/12/05/choque-arbol-libramiento-norte-tuxtla-bella-vista/)",
-      "fecha": "5 diciembre 2026 · 04:10 CST",
-      "fuente": "Telegram @AlertaChiapas",
-      "url": "https://t.me/AlertaChiapas/3635",
-      "dot_color": "#e67e22",
-      "badge_txt": "CIERRE PARCIAL",
-      "lat": 16.75,
-      "lon": -93.12
     }
   ]
 }
