@@ -1,51 +1,105 @@
 {
-  "ultima_actualizacion": "2026-12-06T04:52:53.534563-06:00",
-  "ultima_actualizacion_legible": "6 de diciembre de 2026 · 04:52 CST",
-  "total": 1,
+  "ultima_actualizacion": "2026-12-06T12:58:49.282967-06:00",
+  "ultima_actualizacion_legible": "6 de diciembre de 2026 · 12:58 CST",
+  "total": 3,
   "ventana": "ultimos 720 minutos",
   "fuentes": [
+    "Google News",
+    "Quadratin + regionales",
     "Telegram"
   ],
   "grupos": [
     {
-      "tipo": "cierre_total",
+      "tipo": "bloqueo",
       "color": "rojo",
-      "icono": "🔴",
-      "label": "CIERRE TOTAL",
+      "icono": "⛔",
+      "label": "BLOQUEOS / MANIFESTACIONES",
       "col2": false,
       "alertas": [
         {
-          "id": "fda73905",
-          "tipo": "cierre_total",
-          "ruta": "🔴Tras la volcadura, la cabina de la pesada unidad comenzó…",
-          "descripcion": "🔴Tras la volcadura, la cabina de la pesada unidad comenzó a incendiarse\n[https://lajornadaestadodemexico.com/trailer-vuelca-sobre-la-mexico-toluca-se-lleva-camioneta/](https://lajornadaestadodemexico.com/trailer-vuelca-sobre-la-mexico-toluca-se-lleva-camioneta/)",
+          "id": "681b2cb6",
+          "tipo": "bloqueo",
+          "ruta": "Autopista del Sol",
+          "descripcion": "Se apoderaron normalistas de 14 autobuses en caseta de Autopista del Sol. En la movilización participaron unos 40 estudiantes de Ayotzinapa",
           "recomendacion": "",
-          "fecha": "5 diciembre 2026 · 17:24 CST",
-          "fecha_iso": "2026-12-05T17:24:00-06:00",
-          "fuente": "Telegram @jornadaedomex",
-          "url": "https://t.me/jornadaedomex/12803",
-          "dot_color": "#e74c3c",
-          "badge": "badge-cierre-total",
-          "badge_txt": "CIERRE TOTAL",
-          "lat": 19.29,
-          "lon": -99.66
+          "fecha": "6 diciembre 2026 · 11:23 CST",
+          "fecha_iso": "2026-12-06T11:23:00-06:00",
+          "fuente": "Quadratin Guerrero",
+          "url": "https://guerrero.quadratin.com.mx/se-apoderaron-normalistas-de-14-autobuses-en-caseta-de-autopista-del-sol/",
+          "dot_color": "#8e44ad",
+          "badge": "badge-bloqueo",
+          "badge_txt": "BLOQUEO",
+          "lat": 25.2,
+          "lon": -102.0
+        }
+      ]
+    },
+    {
+      "tipo": "cierre_parcial",
+      "color": "amarillo",
+      "icono": "🟡",
+      "label": "CIERRE PARCIAL / ACCIDENTES",
+      "col2": true,
+      "alertas": [
+        {
+          "id": "8e207583",
+          "tipo": "cierre_parcial",
+          "ruta": "4",
+          "descripcion": "**Buenos días, Chiapas** · domingo 6 de diciembre de 2026\n\n🌤️ Tuxtla: Niebla · 22 °C · humedad 99 % · viento 4 km/h\nMáxima 33 °C · mínima 22 °C en las próximas 24 h.\n🌂 Sin lluvia importante en el día.\n😷 Aire: Mala (índice 39).\n🌎 2 sismos en 24 h cerca de Chiapas; el mayor, M 4.0 70 km al sur de Ciudad Hidalgo.\n⚠️ Calidad del aire mala en Tuxtla · Hasta las 10:24 a. m.\n\n**Lo último en Alerta Chiapas**\n• [Atropellan a pareja en moto en bulevar Los Laguitos de Tuxtla; la mujer, grave](https://alert",
+          "recomendacion": "",
+          "fecha": "6 diciembre 2026 · 07:00 CST",
+          "fecha_iso": "2026-12-06T07:00:00-06:00",
+          "fuente": "Telegram @AlertaChiapas",
+          "url": "https://t.me/AlertaChiapas/3646",
+          "dot_color": "#e67e22",
+          "badge": "badge-cierre-parcial",
+          "badge_txt": "CIERRE PARCIAL",
+          "lat": 16.75,
+          "lon": -93.12
+        },
+        {
+          "id": "363b5639",
+          "tipo": "cierre_parcial",
+          "ruta": "Carreteras Bloqueadas en México Hoy Domingo 6 de Diciembre de…",
+          "descripcion": "Carreteras Bloqueadas en México Hoy Domingo 6 de Diciembre de 2026 - N+. Carreteras Bloqueadas en México Hoy Domingo 6 de Diciembre de 2026 N+",
+          "recomendacion": "",
+          "fecha": "6 diciembre 2026 · 06:16 CST",
+          "fecha_iso": "2026-12-06T06:16:00-06:00",
+          "fuente": "N+",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQUJhMExNY19fa1FCb243amg0V0o2TFpXbkFpaXRxZHg3ZURGR2VZQW1kdkp1SGVKWHE1Q21PejM0RHE4QjJjX2x1Rjh2ajFLTXZNNG5YZV9PaU9qSWRXWTRjOUdNZFp6RDI0dFhnb1FSajdQWGdqMlR0ZmtZUmpDdVVIOUFZLUJ6UVZWMUw0dVgwNU1nLWNueDFNb25XSDlwTWZB?oc=5",
+          "dot_color": "#e67e22",
+          "badge": "badge-cierre-parcial",
+          "badge_txt": "CIERRE PARCIAL"
         }
       ]
     }
   ],
   "para_mapa": [
     {
-      "id": "fda73905",
-      "tipo": "cierre_total",
-      "ruta": "🔴Tras la volcadura, la cabina de la pesada unidad comenzó…",
-      "descripcion": "🔴Tras la volcadura, la cabina de la pesada unidad comenzó a incendiarse\n[https://lajornadaestadodemexico.com/trailer-vuelca-sobre-la-mexico-toluca-se-lleva-camioneta/](https://lajornadaestadodemexico.com/trailer-vuelca-sobre-la-mexico-toluca-se-lleva-camioneta/)",
-      "fecha": "5 diciembre 2026 · 17:24 CST",
-      "fuente": "Telegram @jornadaedomex",
-      "url": "https://t.me/jornadaedomex/12803",
-      "dot_color": "#e74c3c",
-      "badge_txt": "CIERRE TOTAL",
-      "lat": 19.29,
-      "lon": -99.66
+      "id": "681b2cb6",
+      "tipo": "bloqueo",
+      "ruta": "Autopista del Sol",
+      "descripcion": "Se apoderaron normalistas de 14 autobuses en caseta de Autopista del Sol. En la movilización participaron unos 40 estudiantes de Ayotzinapa",
+      "fecha": "6 diciembre 2026 · 11:23 CST",
+      "fuente": "Quadratin Guerrero",
+      "url": "https://guerrero.quadratin.com.mx/se-apoderaron-normalistas-de-14-autobuses-en-caseta-de-autopista-del-sol/",
+      "dot_color": "#8e44ad",
+      "badge_txt": "BLOQUEO",
+      "lat": 25.2,
+      "lon": -102.0
+    },
+    {
+      "id": "8e207583",
+      "tipo": "cierre_parcial",
+      "ruta": "4",
+      "descripcion": "**Buenos días, Chiapas** · domingo 6 de diciembre de 2026\n\n🌤️ Tuxtla: Niebla · 22 °C · humedad 99 % · viento 4 km/h\nMáxima 33 °C · mínima 22 °C en las próximas 24 h.\n🌂 Sin lluvia importante en el día.\n😷 Aire: Mala (índice 39).\n🌎 2 sismos en 24 h cerca de Chiapas; el mayor, M 4.0 70 km al sur de Ciudad Hidalgo.\n⚠️ Calidad del aire mala en Tuxtla · Hasta las 10:24 a. m.\n\n**Lo último en Alerta Chiapas**\n• [Atropellan a pareja en moto en bulevar Los Laguitos de Tuxtla; la mujer, grave](https://alert",
+      "fecha": "6 diciembre 2026 · 07:00 CST",
+      "fuente": "Telegram @AlertaChiapas",
+      "url": "https://t.me/AlertaChiapas/3646",
+      "dot_color": "#e67e22",
+      "badge_txt": "CIERRE PARCIAL",
+      "lat": 16.75,
+      "lon": -93.12
     }
   ]
 }
