@@ -1,12 +1,39 @@
 {
-  "ultima_actualizacion": "2026-12-07T03:19:51.057019-06:00",
-  "ultima_actualizacion_legible": "7 de diciembre de 2026 · 03:19 CST",
-  "total": 1,
+  "ultima_actualizacion": "2026-12-07T17:06:23.072930-06:00",
+  "ultima_actualizacion_legible": "7 de diciembre de 2026 · 17:06 CST",
+  "total": 5,
   "ventana": "ultimos 720 minutos",
   "fuentes": [
-    "Google News"
+    "Google News",
+    "Medios nacionales",
+    "Medios regionales"
   ],
   "grupos": [
+    {
+      "tipo": "cierre_total",
+      "color": "rojo",
+      "icono": "🔴",
+      "label": "CIERRE TOTAL",
+      "col2": false,
+      "alertas": [
+        {
+          "id": "beb7f9d0",
+          "tipo": "cierre_total",
+          "ruta": "autopista 150D México-Veracruz por la volcadura de una pipa - La Jornada de Oriente",
+          "descripcion": "Colapsa la circulación de la autopista 150D México-Veracruz por la volcadura de una pipa - La Jornada de Oriente. Colapsa la circulación de la autopista 150D México-Veracruz por la volcadura de una pipa La Jornada de Oriente",
+          "recomendacion": "",
+          "fecha": "7 diciembre 2026 · 15:37 CST",
+          "fecha_iso": "2026-12-07T15:37:00-06:00",
+          "fuente": "La Jornada de Oriente",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVU5Md0tfUTVNUEFtbzVnRDB4T0J6V2dyWjUtaVhtLVd3QVhVWkduYnY1UnNUZXNsWGhyc1NvLWt4dkgtcWI1UHhZUVVGZ1NDb3RKYWx6bk0yYmhZZFFZaTNpdWs4MTNZekJjd09NM1R5dHN3R0ZsTUR3aFpXalRJQUN5N0thOTBDQ1g3YmpucDhvd2ZrT0pIMnlRYTlaa1A3cDQ0UmU1dGYxRmVlUTV0dg?oc=5",
+          "dot_color": "#e74c3c",
+          "badge": "badge-cierre-total",
+          "badge_txt": "CIERRE TOTAL",
+          "lat": 19.35,
+          "lon": -98.4
+        }
+      ]
+    },
     {
       "tipo": "cierre_parcial",
       "color": "amarillo",
@@ -15,37 +42,92 @@
       "col2": true,
       "alertas": [
         {
-          "id": "f83854f8",
+          "id": "dfbf04dc",
           "tipo": "cierre_parcial",
-          "ruta": "Autopista México-Pachuca en Ecatepec",
-          "descripcion": "Accidente de Tráiler Colapsa la Autopista México-Pachuca en Ecatepec, Edomex - N+. Accidente de Tráiler Colapsa la Autopista México-Pachuca en Ecatepec, Edomex N+",
+          "ruta": "autopista Morelia-Salamanca",
+          "descripcion": "Choque en autopista Morelia-Salamanca, altura Uriangato, deja dos muertos y tres heridos. Un choque frontal entre un auto particular y una camioneta de carga en la autopista Morelia-Salamanca, a la altura de Uriangato, dejó un muerto y tres heridos.",
           "recomendacion": "",
-          "fecha": "6 diciembre 2026 · 21:18 CST",
-          "fecha_iso": "2026-12-06T21:18:00-06:00",
-          "fuente": "N+",
-          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNVGx3OXlpOU8xOHRpWExmM2FQYURQZEQ0bFhIcFptUi1rWEJ0OG1JUHo0MmpKSWs1dWhlQlYyaHNlN0d3ajdETG1yWl9VUUNwQl9xODFsemhXdFUycXpIX29TdlhvYWZHazNJRTl5aXJpRndjQXZjbWVnZGpSbFk4LUo0WUVJNm15dFFkc2JMYWRoR0ZTVHBBU3g4eDBneUFVUlk0a2R4YXYzaER1NUxmRE9fX0NIbklkc18yd1VlZ0VON19sYi1ERVpPdGIzUXE3UUNONGVhYkY2eXVT?oc=5",
+          "fecha": "7 diciembre 2026 · 16:34 CST",
+          "fecha_iso": "2026-12-07T16:34:00-06:00",
+          "fuente": "AM Guanajuato",
+          "url": "https://www.am.com.mx/guanajuato-sur/2026/12/07/choque-en-autopista-morelia-salamanca-altura-uriangato-deja-dos-muertos-y-tres-heridos-1874952.html",
+          "dot_color": "#e67e22",
+          "badge": "badge-cierre-parcial",
+          "badge_txt": "CIERRE PARCIAL"
+        },
+        {
+          "id": "e245cb8c",
+          "tipo": "cierre_parcial",
+          "ruta": "Choque frontal entre camión y camioneta deja un lesionado en…",
+          "descripcion": "Choque frontal entre camión y camioneta deja un lesionado en la carretera Guanajuato–Juventino Rosas. Un percance vial a la altura de San Isidro obstruyó parcialmente la circulación la noche del domingo; cuerpos de emergencia atendieron a un hombre herido y retiraron las unidades.",
+          "recomendacion": "",
+          "fecha": "7 diciembre 2026 · 16:26 CST",
+          "fecha_iso": "2026-12-07T16:26:00-06:00",
+          "fuente": "AM Guanajuato",
+          "url": "https://www.am.com.mx/guanajuato-capital/2026/12/07/choque-frontal-entre-camion-y-camioneta-deja-un-lesionado-en-la-carretera-guanajuato-juventino-rosas-1874962.html",
           "dot_color": "#e67e22",
           "badge": "badge-cierre-parcial",
           "badge_txt": "CIERRE PARCIAL",
-          "lat": 19.35,
-          "lon": -99.7
+          "lat": 21.02,
+          "lon": -101.26
+        },
+        {
+          "id": "1eb905c9",
+          "tipo": "cierre_parcial",
+          "ruta": "libramiento norte de Irapuato y",
+          "descripcion": "Registran tres accidentes en libramiento norte de Irapuato y tramo a Silao esta mañana. Esta mañana ocurrieron tres accidentes en el libramiento Norte de Irapuato y la carretera Irapuato-Silao, dejando un lesionado hospitalizado y tráfico lento en la zona.",
+          "recomendacion": "",
+          "fecha": "7 diciembre 2026 · 14:08 CST",
+          "fecha_iso": "2026-12-07T14:08:00-06:00",
+          "fuente": "AM Guanajuato",
+          "url": "https://www.am.com.mx/irapuato/2026/12/07/registran-tres-accidentes-en-libramiento-norte-de-irapuato-y-tramo-a-silao-esta-manana-1874915.html",
+          "dot_color": "#e67e22",
+          "badge": "badge-cierre-parcial",
+          "badge_txt": "CIERRE PARCIAL"
+        },
+        {
+          "id": "24c7a047",
+          "tipo": "cierre_parcial",
+          "ruta": "Autotransporte enfrenta mayores costos y exige certidumbre para anticipar impactos…",
+          "descripcion": "Autotransporte enfrenta mayores costos y exige certidumbre para anticipar impactos operativos. El incremento en las tarifas de peaje, la reducción de la jornada laboral y la transición hacia los pagos digitales en casetas mantienen en alerta al autotransporte de carga en México, un sector que enfrenta problemas de liquidez y demanda mayor certidumbre para anticipar los costos de su operación. El reciente ajuste en las tarifas […]",
+          "recomendacion": "",
+          "fecha": "7 diciembre 2026 · 07:05 CST",
+          "fecha_iso": "2026-12-07T07:05:00-06:00",
+          "fuente": "T21 Transporte",
+          "url": "https://t21.com.mx/autotransporte-enfrenta-mayores-costos-y-exige-certidumbre-para-anticipar-impactos-operativos/",
+          "dot_color": "#e67e22",
+          "badge": "badge-cierre-parcial",
+          "badge_txt": "CIERRE PARCIAL"
         }
       ]
     }
   ],
   "para_mapa": [
     {
-      "id": "f83854f8",
+      "id": "e245cb8c",
       "tipo": "cierre_parcial",
-      "ruta": "Autopista México-Pachuca en Ecatepec",
-      "descripcion": "Accidente de Tráiler Colapsa la Autopista México-Pachuca en Ecatepec, Edomex - N+. Accidente de Tráiler Colapsa la Autopista México-Pachuca en Ecatepec, Edomex N+",
-      "fecha": "6 diciembre 2026 · 21:18 CST",
-      "fuente": "N+",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNVGx3OXlpOU8xOHRpWExmM2FQYURQZEQ0bFhIcFptUi1rWEJ0OG1JUHo0MmpKSWs1dWhlQlYyaHNlN0d3ajdETG1yWl9VUUNwQl9xODFsemhXdFUycXpIX29TdlhvYWZHazNJRTl5aXJpRndjQXZjbWVnZGpSbFk4LUo0WUVJNm15dFFkc2JMYWRoR0ZTVHBBU3g4eDBneUFVUlk0a2R4YXYzaER1NUxmRE9fX0NIbklkc18yd1VlZ0VON19sYi1ERVpPdGIzUXE3UUNONGVhYkY2eXVT?oc=5",
+      "ruta": "Choque frontal entre camión y camioneta deja un lesionado en…",
+      "descripcion": "Choque frontal entre camión y camioneta deja un lesionado en la carretera Guanajuato–Juventino Rosas. Un percance vial a la altura de San Isidro obstruyó parcialmente la circulación la noche del domingo; cuerpos de emergencia atendieron a un hombre herido y retiraron las unidades.",
+      "fecha": "7 diciembre 2026 · 16:26 CST",
+      "fuente": "AM Guanajuato",
+      "url": "https://www.am.com.mx/guanajuato-capital/2026/12/07/choque-frontal-entre-camion-y-camioneta-deja-un-lesionado-en-la-carretera-guanajuato-juventino-rosas-1874962.html",
       "dot_color": "#e67e22",
       "badge_txt": "CIERRE PARCIAL",
+      "lat": 21.02,
+      "lon": -101.26
+    },
+    {
+      "id": "beb7f9d0",
+      "tipo": "cierre_total",
+      "ruta": "autopista 150D México-Veracruz por la volcadura de una pipa - La Jornada de Oriente",
+      "descripcion": "Colapsa la circulación de la autopista 150D México-Veracruz por la volcadura de una pipa - La Jornada de Oriente. Colapsa la circulación de la autopista 150D México-Veracruz por la volcadura de una pipa La Jornada de Oriente",
+      "fecha": "7 diciembre 2026 · 15:37 CST",
+      "fuente": "La Jornada de Oriente",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVU5Md0tfUTVNUEFtbzVnRDB4T0J6V2dyWjUtaVhtLVd3QVhVWkduYnY1UnNUZXNsWGhyc1NvLWt4dkgtcWI1UHhZUVVGZ1NDb3RKYWx6bk0yYmhZZFFZaTNpdWs4MTNZekJjd09NM1R5dHN3R0ZsTUR3aFpXalRJQUN5N0thOTBDQ1g3YmpucDhvd2ZrT0pIMnlRYTlaa1A3cDQ0UmU1dGYxRmVlUTV0dg?oc=5",
+      "dot_color": "#e74c3c",
+      "badge_txt": "CIERRE TOTAL",
       "lat": 19.35,
-      "lon": -99.7
+      "lon": -98.4
     }
   ]
 }
