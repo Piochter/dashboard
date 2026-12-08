@@ -1,12 +1,10 @@
 {
-  "ultima_actualizacion": "2026-12-08T02:10:19.886732-06:00",
-  "ultima_actualizacion_legible": "8 de diciembre de 2026 · 02:10 CST",
-  "total": 3,
+  "ultima_actualizacion": "2026-12-08T14:21:40.793964-06:00",
+  "ultima_actualizacion_legible": "8 de diciembre de 2026 · 14:21 CST",
+  "total": 1,
   "ventana": "ultimos 720 minutos",
   "fuentes": [
-    "Google News",
-    "Medios regionales",
-    "Quadratin + regionales"
+    "Google News"
   ],
   "grupos": [
     {
@@ -17,74 +15,37 @@
       "col2": false,
       "alertas": [
         {
-          "id": "f9cd4fe3",
+          "id": "a12f82d3",
           "tipo": "cierre_total",
-          "ruta": "carretera León-Lagos de Moreno",
-          "descripcion": "Volcadura de auto en carretera León-Lagos de Moreno, deja un muerto y tres heridos. El choque ocurrió minutos antes de las 7 de la mañana en esa vía, rumbo a Lagos de Moreno, a la altura del negocio Carnitas El Alteño.",
+          "ruta": "Accidente en la México-Toluca Hoy: Choque y Volcadura Provocan Caos…",
+          "descripcion": "Accidente en la México-Toluca Hoy: Choque y Volcadura Provocan Caos Vial en Cuajimalpa - N+. Accidente en la México-Toluca Hoy: Choque y Volcadura Provocan Caos Vial en Cuajimalpa N+",
           "recomendacion": "",
-          "fecha": "7 diciembre 2026 · 23:19 CST",
-          "fecha_iso": "2026-12-07T23:19:00-06:00",
-          "fuente": "AM Guanajuato",
-          "url": "https://www.am.com.mx/leon/2026/12/07/volcadura-de-auto-en-carretera-leon-lagos-de-moreno-deja-un-muerto-y-tres-heridos-1875136.html",
-          "dot_color": "#e74c3c",
-          "badge": "badge-cierre-total",
-          "badge_txt": "CIERRE TOTAL"
-        },
-        {
-          "id": "beb7f9d0",
-          "tipo": "cierre_total",
-          "ruta": "autopista 150D México-Veracruz por la volcadura de una pipa - La Jornada de Oriente",
-          "descripcion": "Colapsa la circulación de la autopista 150D México-Veracruz por la volcadura de una pipa - La Jornada de Oriente. Colapsa la circulación de la autopista 150D México-Veracruz por la volcadura de una pipa La Jornada de Oriente",
-          "recomendacion": "",
-          "fecha": "7 diciembre 2026 · 15:37 CST",
-          "fecha_iso": "2026-12-07T15:37:00-06:00",
-          "fuente": "La Jornada de Oriente",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVU5Md0tfUTVNUEFtbzVnRDB4T0J6V2dyWjUtaVhtLVd3QVhVWkduYnY1UnNUZXNsWGhyc1NvLWt4dkgtcWI1UHhZUVVGZ1NDb3RKYWx6bk0yYmhZZFFZaTNpdWs4MTNZekJjd09NM1R5dHN3R0ZsTUR3aFpXalRJQUN5N0thOTBDQ1g3YmpucDhvd2ZrT0pIMnlRYTlaa1A3cDQ0UmU1dGYxRmVlUTV0dg?oc=5",
+          "fecha": "8 diciembre 2026 · 06:25 CST",
+          "fecha_iso": "2026-12-08T06:25:00-06:00",
+          "fuente": "N+",
+          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPUWtNandxOHpBY0tVX05feHhyT3ZNVDlnd2dxM1JYeW9VVlNINkRLVENtRE55ekRrR0FxOFdnWXVuN0Z3UVB1YVdKbTd6VE1RMDNqMi1GRk9idTE1WkV6Y2ZfVVdkc0pwNXVxbk5OeGkyVm9tWXRTeEFlaDZqRWZuQlc2OUg5WDdiRzJzUkZhbEhCQWdMTWdPMVdaLThCR1psX1k4aF8teHFEemEwUDl5ZFh3TVkxc3lLNzVOOXJqTW5XbkdVd2x1MlREV0ZuU0lRZ0dFQ1VCRXJJb3FSQnBwQ3B2TTVUUkFPZFVsWkx0Q0daRk4wSnc?oc=5",
           "dot_color": "#e74c3c",
           "badge": "badge-cierre-total",
           "badge_txt": "CIERRE TOTAL",
-          "lat": 19.35,
-          "lon": -98.4
-        }
-      ]
-    },
-    {
-      "tipo": "cierre_parcial",
-      "color": "amarillo",
-      "icono": "🟡",
-      "label": "CIERRE PARCIAL / ACCIDENTES",
-      "col2": true,
-      "alertas": [
-        {
-          "id": "c4511ab8",
-          "tipo": "cierre_parcial",
-          "ruta": "Persiste robo de tráileres en Tepotzotlán; recuperan unidad de 1.5…",
-          "descripcion": "Persiste robo de tráileres en Tepotzotlán; recuperan unidad de 1.5 mdp. El 2 de diciembre, efectivos de la SSEM localizaron un vehículo con características que coincidían con las de la unidad con reporte de robo",
-          "recomendacion": "",
-          "fecha": "7 diciembre 2026 · 20:00 CST",
-          "fecha_iso": "2026-12-07T20:00:00-06:00",
-          "fuente": "Quadratin EdoMex",
-          "url": "https://edomex.quadratin.com.mx/persiste-robo-de-traileres-en-tepotzotlan-recuperan-unidad-de-1-5-mdp/",
-          "dot_color": "#e67e22",
-          "badge": "badge-cierre-parcial",
-          "badge_txt": "CIERRE PARCIAL"
+          "lat": 19.29,
+          "lon": -99.66
         }
       ]
     }
   ],
   "para_mapa": [
     {
-      "id": "beb7f9d0",
+      "id": "a12f82d3",
       "tipo": "cierre_total",
-      "ruta": "autopista 150D México-Veracruz por la volcadura de una pipa - La Jornada de Oriente",
-      "descripcion": "Colapsa la circulación de la autopista 150D México-Veracruz por la volcadura de una pipa - La Jornada de Oriente. Colapsa la circulación de la autopista 150D México-Veracruz por la volcadura de una pipa La Jornada de Oriente",
-      "fecha": "7 diciembre 2026 · 15:37 CST",
-      "fuente": "La Jornada de Oriente",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVU5Md0tfUTVNUEFtbzVnRDB4T0J6V2dyWjUtaVhtLVd3QVhVWkduYnY1UnNUZXNsWGhyc1NvLWt4dkgtcWI1UHhZUVVGZ1NDb3RKYWx6bk0yYmhZZFFZaTNpdWs4MTNZekJjd09NM1R5dHN3R0ZsTUR3aFpXalRJQUN5N0thOTBDQ1g3YmpucDhvd2ZrT0pIMnlRYTlaa1A3cDQ0UmU1dGYxRmVlUTV0dg?oc=5",
+      "ruta": "Accidente en la México-Toluca Hoy: Choque y Volcadura Provocan Caos…",
+      "descripcion": "Accidente en la México-Toluca Hoy: Choque y Volcadura Provocan Caos Vial en Cuajimalpa - N+. Accidente en la México-Toluca Hoy: Choque y Volcadura Provocan Caos Vial en Cuajimalpa N+",
+      "fecha": "8 diciembre 2026 · 06:25 CST",
+      "fuente": "N+",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPUWtNandxOHpBY0tVX05feHhyT3ZNVDlnd2dxM1JYeW9VVlNINkRLVENtRE55ekRrR0FxOFdnWXVuN0Z3UVB1YVdKbTd6VE1RMDNqMi1GRk9idTE1WkV6Y2ZfVVdkc0pwNXVxbk5OeGkyVm9tWXRTeEFlaDZqRWZuQlc2OUg5WDdiRzJzUkZhbEhCQWdMTWdPMVdaLThCR1psX1k4aF8teHFEemEwUDl5ZFh3TVkxc3lLNzVOOXJqTW5XbkdVd2x1MlREV0ZuU0lRZ0dFQ1VCRXJJb3FSQnBwQ3B2TTVUUkFPZFVsWkx0Q0daRk4wSnc?oc=5",
       "dot_color": "#e74c3c",
       "badge_txt": "CIERRE TOTAL",
-      "lat": 19.35,
-      "lon": -98.4
+      "lat": 19.29,
+      "lon": -99.66
     }
   ]
 }
