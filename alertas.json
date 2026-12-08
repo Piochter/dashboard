@@ -1,12 +1,12 @@
 {
-  "ultima_actualizacion": "2026-12-07T17:06:23.072930-06:00",
-  "ultima_actualizacion_legible": "7 de diciembre de 2026 · 17:06 CST",
-  "total": 5,
+  "ultima_actualizacion": "2026-12-08T02:10:19.886732-06:00",
+  "ultima_actualizacion_legible": "8 de diciembre de 2026 · 02:10 CST",
+  "total": 3,
   "ventana": "ultimos 720 minutos",
   "fuentes": [
     "Google News",
-    "Medios nacionales",
-    "Medios regionales"
+    "Medios regionales",
+    "Quadratin + regionales"
   ],
   "grupos": [
     {
@@ -16,6 +16,20 @@
       "label": "CIERRE TOTAL",
       "col2": false,
       "alertas": [
+        {
+          "id": "f9cd4fe3",
+          "tipo": "cierre_total",
+          "ruta": "carretera León-Lagos de Moreno",
+          "descripcion": "Volcadura de auto en carretera León-Lagos de Moreno, deja un muerto y tres heridos. El choque ocurrió minutos antes de las 7 de la mañana en esa vía, rumbo a Lagos de Moreno, a la altura del negocio Carnitas El Alteño.",
+          "recomendacion": "",
+          "fecha": "7 diciembre 2026 · 23:19 CST",
+          "fecha_iso": "2026-12-07T23:19:00-06:00",
+          "fuente": "AM Guanajuato",
+          "url": "https://www.am.com.mx/leon/2026/12/07/volcadura-de-auto-en-carretera-leon-lagos-de-moreno-deja-un-muerto-y-tres-heridos-1875136.html",
+          "dot_color": "#e74c3c",
+          "badge": "badge-cierre-total",
+          "badge_txt": "CIERRE TOTAL"
+        },
         {
           "id": "beb7f9d0",
           "tipo": "cierre_total",
@@ -42,59 +56,15 @@
       "col2": true,
       "alertas": [
         {
-          "id": "dfbf04dc",
+          "id": "c4511ab8",
           "tipo": "cierre_parcial",
-          "ruta": "autopista Morelia-Salamanca",
-          "descripcion": "Choque en autopista Morelia-Salamanca, altura Uriangato, deja dos muertos y tres heridos. Un choque frontal entre un auto particular y una camioneta de carga en la autopista Morelia-Salamanca, a la altura de Uriangato, dejó un muerto y tres heridos.",
+          "ruta": "Persiste robo de tráileres en Tepotzotlán; recuperan unidad de 1.5…",
+          "descripcion": "Persiste robo de tráileres en Tepotzotlán; recuperan unidad de 1.5 mdp. El 2 de diciembre, efectivos de la SSEM localizaron un vehículo con características que coincidían con las de la unidad con reporte de robo",
           "recomendacion": "",
-          "fecha": "7 diciembre 2026 · 16:34 CST",
-          "fecha_iso": "2026-12-07T16:34:00-06:00",
-          "fuente": "AM Guanajuato",
-          "url": "https://www.am.com.mx/guanajuato-sur/2026/12/07/choque-en-autopista-morelia-salamanca-altura-uriangato-deja-dos-muertos-y-tres-heridos-1874952.html",
-          "dot_color": "#e67e22",
-          "badge": "badge-cierre-parcial",
-          "badge_txt": "CIERRE PARCIAL"
-        },
-        {
-          "id": "e245cb8c",
-          "tipo": "cierre_parcial",
-          "ruta": "Choque frontal entre camión y camioneta deja un lesionado en…",
-          "descripcion": "Choque frontal entre camión y camioneta deja un lesionado en la carretera Guanajuato–Juventino Rosas. Un percance vial a la altura de San Isidro obstruyó parcialmente la circulación la noche del domingo; cuerpos de emergencia atendieron a un hombre herido y retiraron las unidades.",
-          "recomendacion": "",
-          "fecha": "7 diciembre 2026 · 16:26 CST",
-          "fecha_iso": "2026-12-07T16:26:00-06:00",
-          "fuente": "AM Guanajuato",
-          "url": "https://www.am.com.mx/guanajuato-capital/2026/12/07/choque-frontal-entre-camion-y-camioneta-deja-un-lesionado-en-la-carretera-guanajuato-juventino-rosas-1874962.html",
-          "dot_color": "#e67e22",
-          "badge": "badge-cierre-parcial",
-          "badge_txt": "CIERRE PARCIAL",
-          "lat": 21.02,
-          "lon": -101.26
-        },
-        {
-          "id": "1eb905c9",
-          "tipo": "cierre_parcial",
-          "ruta": "libramiento norte de Irapuato y",
-          "descripcion": "Registran tres accidentes en libramiento norte de Irapuato y tramo a Silao esta mañana. Esta mañana ocurrieron tres accidentes en el libramiento Norte de Irapuato y la carretera Irapuato-Silao, dejando un lesionado hospitalizado y tráfico lento en la zona.",
-          "recomendacion": "",
-          "fecha": "7 diciembre 2026 · 14:08 CST",
-          "fecha_iso": "2026-12-07T14:08:00-06:00",
-          "fuente": "AM Guanajuato",
-          "url": "https://www.am.com.mx/irapuato/2026/12/07/registran-tres-accidentes-en-libramiento-norte-de-irapuato-y-tramo-a-silao-esta-manana-1874915.html",
-          "dot_color": "#e67e22",
-          "badge": "badge-cierre-parcial",
-          "badge_txt": "CIERRE PARCIAL"
-        },
-        {
-          "id": "24c7a047",
-          "tipo": "cierre_parcial",
-          "ruta": "Autotransporte enfrenta mayores costos y exige certidumbre para anticipar impactos…",
-          "descripcion": "Autotransporte enfrenta mayores costos y exige certidumbre para anticipar impactos operativos. El incremento en las tarifas de peaje, la reducción de la jornada laboral y la transición hacia los pagos digitales en casetas mantienen en alerta al autotransporte de carga en México, un sector que enfrenta problemas de liquidez y demanda mayor certidumbre para anticipar los costos de su operación. El reciente ajuste en las tarifas […]",
-          "recomendacion": "",
-          "fecha": "7 diciembre 2026 · 07:05 CST",
-          "fecha_iso": "2026-12-07T07:05:00-06:00",
-          "fuente": "T21 Transporte",
-          "url": "https://t21.com.mx/autotransporte-enfrenta-mayores-costos-y-exige-certidumbre-para-anticipar-impactos-operativos/",
+          "fecha": "7 diciembre 2026 · 20:00 CST",
+          "fecha_iso": "2026-12-07T20:00:00-06:00",
+          "fuente": "Quadratin EdoMex",
+          "url": "https://edomex.quadratin.com.mx/persiste-robo-de-traileres-en-tepotzotlan-recuperan-unidad-de-1-5-mdp/",
           "dot_color": "#e67e22",
           "badge": "badge-cierre-parcial",
           "badge_txt": "CIERRE PARCIAL"
@@ -103,19 +73,6 @@
     }
   ],
   "para_mapa": [
-    {
-      "id": "e245cb8c",
-      "tipo": "cierre_parcial",
-      "ruta": "Choque frontal entre camión y camioneta deja un lesionado en…",
-      "descripcion": "Choque frontal entre camión y camioneta deja un lesionado en la carretera Guanajuato–Juventino Rosas. Un percance vial a la altura de San Isidro obstruyó parcialmente la circulación la noche del domingo; cuerpos de emergencia atendieron a un hombre herido y retiraron las unidades.",
-      "fecha": "7 diciembre 2026 · 16:26 CST",
-      "fuente": "AM Guanajuato",
-      "url": "https://www.am.com.mx/guanajuato-capital/2026/12/07/choque-frontal-entre-camion-y-camioneta-deja-un-lesionado-en-la-carretera-guanajuato-juventino-rosas-1874962.html",
-      "dot_color": "#e67e22",
-      "badge_txt": "CIERRE PARCIAL",
-      "lat": 21.02,
-      "lon": -101.26
-    },
     {
       "id": "beb7f9d0",
       "tipo": "cierre_total",
