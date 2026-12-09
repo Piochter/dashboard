@@ -1,51 +1,12 @@
 {
-  "ultima_actualizacion": "2026-12-08T14:21:40.793964-06:00",
-  "ultima_actualizacion_legible": "8 de diciembre de 2026 · 14:21 CST",
-  "total": 1,
+  "ultima_actualizacion": "2026-12-08T22:56:38.041531-06:00",
+  "ultima_actualizacion_legible": "8 de diciembre de 2026 · 22:56 CST",
+  "total": 0,
   "ventana": "ultimos 720 minutos",
   "fuentes": [
     "Google News"
   ],
-  "grupos": [
-    {
-      "tipo": "cierre_total",
-      "color": "rojo",
-      "icono": "🔴",
-      "label": "CIERRE TOTAL",
-      "col2": false,
-      "alertas": [
-        {
-          "id": "a12f82d3",
-          "tipo": "cierre_total",
-          "ruta": "Accidente en la México-Toluca Hoy: Choque y Volcadura Provocan Caos…",
-          "descripcion": "Accidente en la México-Toluca Hoy: Choque y Volcadura Provocan Caos Vial en Cuajimalpa - N+. Accidente en la México-Toluca Hoy: Choque y Volcadura Provocan Caos Vial en Cuajimalpa N+",
-          "recomendacion": "",
-          "fecha": "8 diciembre 2026 · 06:25 CST",
-          "fecha_iso": "2026-12-08T06:25:00-06:00",
-          "fuente": "N+",
-          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPUWtNandxOHpBY0tVX05feHhyT3ZNVDlnd2dxM1JYeW9VVlNINkRLVENtRE55ekRrR0FxOFdnWXVuN0Z3UVB1YVdKbTd6VE1RMDNqMi1GRk9idTE1WkV6Y2ZfVVdkc0pwNXVxbk5OeGkyVm9tWXRTeEFlaDZqRWZuQlc2OUg5WDdiRzJzUkZhbEhCQWdMTWdPMVdaLThCR1psX1k4aF8teHFEemEwUDl5ZFh3TVkxc3lLNzVOOXJqTW5XbkdVd2x1MlREV0ZuU0lRZ0dFQ1VCRXJJb3FSQnBwQ3B2TTVUUkFPZFVsWkx0Q0daRk4wSnc?oc=5",
-          "dot_color": "#e74c3c",
-          "badge": "badge-cierre-total",
-          "badge_txt": "CIERRE TOTAL",
-          "lat": 19.29,
-          "lon": -99.66
-        }
-      ]
-    }
-  ],
-  "para_mapa": [
-    {
-      "id": "a12f82d3",
-      "tipo": "cierre_total",
-      "ruta": "Accidente en la México-Toluca Hoy: Choque y Volcadura Provocan Caos…",
-      "descripcion": "Accidente en la México-Toluca Hoy: Choque y Volcadura Provocan Caos Vial en Cuajimalpa - N+. Accidente en la México-Toluca Hoy: Choque y Volcadura Provocan Caos Vial en Cuajimalpa N+",
-      "fecha": "8 diciembre 2026 · 06:25 CST",
-      "fuente": "N+",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPUWtNandxOHpBY0tVX05feHhyT3ZNVDlnd2dxM1JYeW9VVlNINkRLVENtRE55ekRrR0FxOFdnWXVuN0Z3UVB1YVdKbTd6VE1RMDNqMi1GRk9idTE1WkV6Y2ZfVVdkc0pwNXVxbk5OeGkyVm9tWXRTeEFlaDZqRWZuQlc2OUg5WDdiRzJzUkZhbEhCQWdMTWdPMVdaLThCR1psX1k4aF8teHFEemEwUDl5ZFh3TVkxc3lLNzVOOXJqTW5XbkdVd2x1MlREV0ZuU0lRZ0dFQ1VCRXJJb3FSQnBwQ3B2TTVUUkFPZFVsWkx0Q0daRk4wSnc?oc=5",
-      "dot_color": "#e74c3c",
-      "badge_txt": "CIERRE TOTAL",
-      "lat": 19.29,
-      "lon": -99.66
-    }
-  ]
+  "grupos": [],
+  "para_mapa": [],
+  "nota": "Sin alertas activas en la ventana de tiempo configurada."
 }
