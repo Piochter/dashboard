@@ -1,12 +1,105 @@
 {
-  "ultima_actualizacion": "2026-12-08T22:56:38.041531-06:00",
-  "ultima_actualizacion_legible": "8 de diciembre de 2026 · 22:56 CST",
-  "total": 0,
+  "ultima_actualizacion": "2026-12-09T12:37:15.684425-06:00",
+  "ultima_actualizacion_legible": "9 de diciembre de 2026 · 12:37 CST",
+  "total": 3,
   "ventana": "ultimos 720 minutos",
   "fuentes": [
-    "Google News"
+    "Medios nacionales",
+    "Medios regionales",
+    "Telegram"
   ],
-  "grupos": [],
-  "para_mapa": [],
-  "nota": "Sin alertas activas en la ventana de tiempo configurada."
+  "grupos": [
+    {
+      "tipo": "cierre_parcial",
+      "color": "amarillo",
+      "icono": "🟡",
+      "label": "CIERRE PARCIAL / ACCIDENTES",
+      "col2": true,
+      "alertas": [
+        {
+          "id": "98c57deb",
+          "tipo": "cierre_parcial",
+          "ruta": "Cierres viales, ley seca y accesos restringidos: lo que debes…",
+          "descripcion": "Cierres viales, ley seca y accesos restringidos: lo que debes saber del Operativo Basílica 2026 en la GAM. La alcaldía Gustavo A. Madero mantiene activos cortes a la circulación y filtros para residentes hasta el 13 de diciembre ante el arribo de millones de feligreses",
+          "recomendacion": "",
+          "fecha": "9 diciembre 2026 · 06:32 CST",
+          "fecha_iso": "2026-12-09T06:32:00-06:00",
+          "fuente": "El Sol de Mexico",
+          "url": "https://oem.com.mx/elsoldemexico/metropoli/cierres-viales-ley-seca-y-accesos-restringidos-lo-que-debes-saber-del-operativo-basilica-2026-en-la-gam-33509958",
+          "dot_color": "#e67e22",
+          "badge": "badge-cierre-parcial",
+          "badge_txt": "CIERRE PARCIAL"
+        }
+      ]
+    },
+    {
+      "tipo": "clima",
+      "color": "azul",
+      "icono": "🌧",
+      "label": "ALERTA METEOROLOGICA",
+      "col2": false,
+      "alertas": [
+        {
+          "id": "b8d30d55",
+          "tipo": "clima",
+          "ruta": "Lluvias causan inundaciones y daños a carreteras en Chiapas y…",
+          "descripcion": "Lluvias causan inundaciones y daños a carreteras en Chiapas y Tabasco\nhttps://www.jornada.com.mx/2026/12/09/estados/024n1est?partner=rss\n\nLas lluvias ocasionadas por el frente frío número 11 provocaron desbordamientos de ríos, inundaciones y daños a carreteras en municipios de la región norte de Chiapas, así como en 13 localidades de Teapa, Tabasco.",
+          "recomendacion": "",
+          "fecha": "9 diciembre 2026 · 12:10 CST",
+          "fecha_iso": "2026-12-09T12:10:00-06:00",
+          "fuente": "Telegram @NOTMEX",
+          "url": "https://t.me/NOTMEX/187729",
+          "dot_color": "#3498db",
+          "badge": "badge-clima",
+          "badge_txt": "ALERTA CLIMA",
+          "lat": 16.75,
+          "lon": -93.12
+        },
+        {
+          "id": "61858187",
+          "tipo": "clima",
+          "ruta": "Lluvias causan inundaciones y daños a carreteras en Chiapas y…",
+          "descripcion": "Lluvias causan inundaciones y daños a carreteras en Chiapas y Tabasco. Las lluvias ocasionadas por el frente frío número 11 provocaron desbordamientos de ríos, inundaciones y daños a carreteras en municipios de la región norte de Chiapas, así como en 13 localidades de Teapa, Tabasco.",
+          "recomendacion": "",
+          "fecha": "9 diciembre 2026 · 06:02 CST",
+          "fecha_iso": "2026-12-09T06:02:00-06:00",
+          "fuente": "La Jornada Estados",
+          "url": "https://www.jornada.com.mx/2026/12/09/estados/024n1est?partner=rss",
+          "dot_color": "#3498db",
+          "badge": "badge-clima",
+          "badge_txt": "ALERTA CLIMA",
+          "lat": 16.75,
+          "lon": -93.12
+        }
+      ]
+    }
+  ],
+  "para_mapa": [
+    {
+      "id": "b8d30d55",
+      "tipo": "clima",
+      "ruta": "Lluvias causan inundaciones y daños a carreteras en Chiapas y…",
+      "descripcion": "Lluvias causan inundaciones y daños a carreteras en Chiapas y Tabasco\nhttps://www.jornada.com.mx/2026/12/09/estados/024n1est?partner=rss\n\nLas lluvias ocasionadas por el frente frío número 11 provocaron desbordamientos de ríos, inundaciones y daños a carreteras en municipios de la región norte de Chiapas, así como en 13 localidades de Teapa, Tabasco.",
+      "fecha": "9 diciembre 2026 · 12:10 CST",
+      "fuente": "Telegram @NOTMEX",
+      "url": "https://t.me/NOTMEX/187729",
+      "dot_color": "#3498db",
+      "badge_txt": "ALERTA CLIMA",
+      "lat": 16.75,
+      "lon": -93.12
+    },
+    {
+      "id": "61858187",
+      "tipo": "clima",
+      "ruta": "Lluvias causan inundaciones y daños a carreteras en Chiapas y…",
+      "descripcion": "Lluvias causan inundaciones y daños a carreteras en Chiapas y Tabasco. Las lluvias ocasionadas por el frente frío número 11 provocaron desbordamientos de ríos, inundaciones y daños a carreteras en municipios de la región norte de Chiapas, así como en 13 localidades de Teapa, Tabasco.",
+      "fecha": "9 diciembre 2026 · 06:02 CST",
+      "fuente": "La Jornada Estados",
+      "url": "https://www.jornada.com.mx/2026/12/09/estados/024n1est?partner=rss",
+      "dot_color": "#3498db",
+      "badge_txt": "ALERTA CLIMA",
+      "lat": 16.75,
+      "lon": -93.12
+    }
+  ]
 }
