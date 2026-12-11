@@ -1,36 +1,13 @@
 {
-  "ultima_actualizacion": "2026-12-10T01:55:53.750903-06:00",
-  "ultima_actualizacion_legible": "10 de diciembre de 2026 · 01:55 CST",
-  "total": 3,
+  "ultima_actualizacion": "2026-12-10T18:53:01.771294-06:00",
+  "ultima_actualizacion_legible": "10 de diciembre de 2026 · 18:53 CST",
+  "total": 2,
   "ventana": "ultimos 720 minutos",
   "fuentes": [
-    "Google News",
-    "Quadratin + regionales"
+    "Quadratin + regionales",
+    "Telegram"
   ],
   "grupos": [
-    {
-      "tipo": "bloqueo",
-      "color": "rojo",
-      "icono": "⛔",
-      "label": "BLOQUEOS / MANIFESTACIONES",
-      "col2": false,
-      "alertas": [
-        {
-          "id": "e59d082c",
-          "tipo": "bloqueo",
-          "ruta": "Carreteras HOY: Accidentes, bloqueos, clima y obras provocan caos este…",
-          "descripcion": "Carreteras HOY: Accidentes, bloqueos, clima y obras provocan caos este 9 de diciembre 2026; reporte en vivo - TV Azteca. Carreteras HOY: Accidentes, bloqueos, clima y obras provocan caos este 9 de diciembre 2026; reporte en vivo TV Azteca",
-          "recomendacion": "",
-          "fecha": "9 diciembre 2026 · 18:53 CST",
-          "fecha_iso": "2026-12-09T18:53:00-06:00",
-          "fuente": "TV Azteca",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPN29TSmVFV3JyaGVhMlJGanZpVHhxQjZZdUhnOWxVSzRVY0c1QTFZSHJMT3dPUkVBdmFiOWY3dUNYTTNkNjMxa2RVVDBpN0RZR2ZvR1J5clAxLW9pRkEzMEFfcnBJQk41MjVFMDJPb1FVbUpTOFYweFdpd1RFUlliNGZFR0xvbEdEcXo4TG9Ha0RlZ0N3OFprYU5HcDJiN3FuUUd4Wl9ZZk9LOHgzcDY3cTlMT1JhYzhoNnI5ZnVHX3dzbXVLWmlJRUpaTWJlZnps?oc=5",
-          "dot_color": "#8e44ad",
-          "badge": "badge-bloqueo",
-          "badge_txt": "BLOQUEO"
-        }
-      ]
-    },
     {
       "tipo": "cierre_parcial",
       "color": "amarillo",
@@ -39,15 +16,15 @@
       "col2": true,
       "alertas": [
         {
-          "id": "1711f88f",
+          "id": "5e68338d",
           "tipo": "cierre_parcial",
-          "ruta": "Despliegan vigilancia por el paso de peregrinos en carreteras del…",
-          "descripcion": "Despliegan vigilancia por el paso de peregrinos en carreteras del Edomex. Ecatepec y La Paz preparan el paso de contingentes rumbo a la Basílica. En Ixtapaluca, un choque redujo carriles en la México-Puebla.",
+          "ruta": "Atropellan a peregrino en la México-Puebla y conductor escapa…",
+          "descripcion": "Atropellan a peregrino en la México-Puebla y conductor escapa. El accidente ocurrió a la altura de Tlapacoya, en Ixtapaluca; paramédicos de Capufe brindaron atención al lesionado.",
           "recomendacion": "",
-          "fecha": "9 diciembre 2026 · 21:00 CST",
-          "fecha_iso": "2026-12-09T21:00:00-06:00",
+          "fecha": "10 diciembre 2026 · 17:15 CST",
+          "fecha_iso": "2026-12-10T17:15:00-06:00",
           "fuente": "Quadratin EdoMex",
-          "url": "https://edomex.quadratin.com.mx/despliegan-vigilancia-por-el-paso-de-peregrinos-en-carreteras-del-edomex/",
+          "url": "https://edomex.quadratin.com.mx/atropellan-a-peregrino-en-la-mexico-puebla-y-conductor-escapa/",
           "dot_color": "#e67e22",
           "badge": "badge-cierre-parcial",
           "badge_txt": "CIERRE PARCIAL",
@@ -55,50 +32,50 @@
           "lon": -98.4
         },
         {
-          "id": "e5363a16",
+          "id": "5f2841f1",
           "tipo": "cierre_parcial",
-          "ruta": "Un Tráiler Volcó en la Autopista Cuacnopalan-Oaxaca: Reportan Cierre Parcial…",
-          "descripcion": "Un Tráiler Volcó en la Autopista Cuacnopalan-Oaxaca: Reportan Cierre Parcial - N+. Un Tráiler Volcó en la Autopista Cuacnopalan-Oaxaca: Reportan Cierre Parcial N+",
+          "ruta": "🚘 ¡Cuidado! Dos accid3nt3s afectan la circulación en la #México-#Toluca…",
+          "descripcion": "🚘 ¡Cuidado! Dos accid3nt3s afectan la circulación en la #México-#Toluca rumbo a #CDMX \n\nhttps://lajornadaestadodemexico.com/accidentes-en-la-mexico-toluca-jueves-10-diciembre/",
           "recomendacion": "",
-          "fecha": "9 diciembre 2026 · 16:28 CST",
-          "fecha_iso": "2026-12-09T16:28:00-06:00",
-          "fuente": "N+",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNVENxVDEtcWE2VEo1SGN0eXJ1WWhiSDFQTm9RaF80djFPTnNpRWhFdkxTdVNnRzZpZlhHNUNsSHFLR0VvcnlKMi1QTXNaZHl0dEwwQzl3UTllVWlVNGdDMnlyNThaNzQ0eUlUd0dMejlhMDZ1RFZ6V2g4VE1UZjJxeUxRMDdDRWxBSEdvdktsM2RGZlVoTEY3MTVaWnlUaThfQmRhdU8weko4Y01RcHB6Q2xPWWZ1US0tWElaRTROSC1KNUtVU2d1cmxzVEM?oc=5",
+          "fecha": "10 diciembre 2026 · 08:40 CST",
+          "fecha_iso": "2026-12-10T08:40:00-06:00",
+          "fuente": "Telegram @jornadaedomex",
+          "url": "https://t.me/jornadaedomex/12847",
           "dot_color": "#e67e22",
           "badge": "badge-cierre-parcial",
           "badge_txt": "CIERRE PARCIAL",
-          "lat": 17.06,
-          "lon": -96.72
+          "lat": 19.43,
+          "lon": -99.13
         }
       ]
     }
   ],
   "para_mapa": [
     {
-      "id": "1711f88f",
+      "id": "5e68338d",
       "tipo": "cierre_parcial",
-      "ruta": "Despliegan vigilancia por el paso de peregrinos en carreteras del…",
-      "descripcion": "Despliegan vigilancia por el paso de peregrinos en carreteras del Edomex. Ecatepec y La Paz preparan el paso de contingentes rumbo a la Basílica. En Ixtapaluca, un choque redujo carriles en la México-Puebla.",
-      "fecha": "9 diciembre 2026 · 21:00 CST",
+      "ruta": "Atropellan a peregrino en la México-Puebla y conductor escapa…",
+      "descripcion": "Atropellan a peregrino en la México-Puebla y conductor escapa. El accidente ocurrió a la altura de Tlapacoya, en Ixtapaluca; paramédicos de Capufe brindaron atención al lesionado.",
+      "fecha": "10 diciembre 2026 · 17:15 CST",
       "fuente": "Quadratin EdoMex",
-      "url": "https://edomex.quadratin.com.mx/despliegan-vigilancia-por-el-paso-de-peregrinos-en-carreteras-del-edomex/",
+      "url": "https://edomex.quadratin.com.mx/atropellan-a-peregrino-en-la-mexico-puebla-y-conductor-escapa/",
       "dot_color": "#e67e22",
       "badge_txt": "CIERRE PARCIAL",
       "lat": 19.35,
       "lon": -98.4
     },
     {
-      "id": "e5363a16",
+      "id": "5f2841f1",
       "tipo": "cierre_parcial",
-      "ruta": "Un Tráiler Volcó en la Autopista Cuacnopalan-Oaxaca: Reportan Cierre Parcial…",
-      "descripcion": "Un Tráiler Volcó en la Autopista Cuacnopalan-Oaxaca: Reportan Cierre Parcial - N+. Un Tráiler Volcó en la Autopista Cuacnopalan-Oaxaca: Reportan Cierre Parcial N+",
-      "fecha": "9 diciembre 2026 · 16:28 CST",
-      "fuente": "N+",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNVENxVDEtcWE2VEo1SGN0eXJ1WWhiSDFQTm9RaF80djFPTnNpRWhFdkxTdVNnRzZpZlhHNUNsSHFLR0VvcnlKMi1QTXNaZHl0dEwwQzl3UTllVWlVNGdDMnlyNThaNzQ0eUlUd0dMejlhMDZ1RFZ6V2g4VE1UZjJxeUxRMDdDRWxBSEdvdktsM2RGZlVoTEY3MTVaWnlUaThfQmRhdU8weko4Y01RcHB6Q2xPWWZ1US0tWElaRTROSC1KNUtVU2d1cmxzVEM?oc=5",
+      "ruta": "🚘 ¡Cuidado! Dos accid3nt3s afectan la circulación en la #México-#Toluca…",
+      "descripcion": "🚘 ¡Cuidado! Dos accid3nt3s afectan la circulación en la #México-#Toluca rumbo a #CDMX \n\nhttps://lajornadaestadodemexico.com/accidentes-en-la-mexico-toluca-jueves-10-diciembre/",
+      "fecha": "10 diciembre 2026 · 08:40 CST",
+      "fuente": "Telegram @jornadaedomex",
+      "url": "https://t.me/jornadaedomex/12847",
       "dot_color": "#e67e22",
       "badge_txt": "CIERRE PARCIAL",
-      "lat": 17.06,
-      "lon": -96.72
+      "lat": 19.43,
+      "lon": -99.13
     }
   ]
 }
