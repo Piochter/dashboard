@@ -1,13 +1,54 @@
 {
-  "ultima_actualizacion": "2026-12-10T18:53:01.771294-06:00",
-  "ultima_actualizacion_legible": "10 de diciembre de 2026 · 18:53 CST",
-  "total": 2,
+  "ultima_actualizacion": "2026-12-11T09:57:45.701499-06:00",
+  "ultima_actualizacion_legible": "11 de diciembre de 2026 · 09:57 CST",
+  "total": 3,
   "ventana": "ultimos 720 minutos",
   "fuentes": [
-    "Quadratin + regionales",
+    "Medios nacionales",
     "Telegram"
   ],
   "grupos": [
+    {
+      "tipo": "bloqueo",
+      "color": "rojo",
+      "icono": "⛔",
+      "label": "BLOQUEOS / MANIFESTACIONES",
+      "col2": false,
+      "alertas": [
+        {
+          "id": "65b46f0b",
+          "tipo": "bloqueo",
+          "ruta": "carretera federal 49",
+          "descripcion": "Exigen en Zacatecas abrir  centros de acopio de frijol\nhttps://www.jornada.com.mx/2026/12/11/estados/026n3est?partner=rss\n\nZacatecas, Zac., Decenas de campesinos del centro y norte de Zacatecas bloquearon ayer cinco horas los accesos de Alimentación para el Bienestar –antes Segalmex–, y cerraron el paso a la carretera federal 49, en protesta porque, como en 2025, hay retraso en el programa de acopio de frijol, anunciado por los gobiernos local y federal.",
+          "recomendacion": "",
+          "fecha": "11 diciembre 2026 · 08:02 CST",
+          "fecha_iso": "2026-12-11T08:02:00-06:00",
+          "fuente": "Telegram @NOTMEX",
+          "url": "https://t.me/NOTMEX/187757",
+          "dot_color": "#8e44ad",
+          "badge": "badge-bloqueo",
+          "badge_txt": "BLOQUEO",
+          "lat": 22.77,
+          "lon": -102.58
+        },
+        {
+          "id": "54377f8b",
+          "tipo": "bloqueo",
+          "ruta": "Exigen en Zacatecas abrir centros de acopio de frijol…",
+          "descripcion": "Exigen en Zacatecas abrir centros de acopio de frijol. Zacatecas, Zac., Decenas de campesinos del centro y norte de Zacatecas bloquearon ayer cinco horas los accesos de Alimentación para el Bienestar –antes Segalmex–, y cerraron el paso a la carretera federal 49, en protesta porque, como en 2025, hay retraso en el programa de acopio de frijol, anunciado por los gobiernos local y federal.",
+          "recomendacion": "",
+          "fecha": "11 diciembre 2026 · 04:01 CST",
+          "fecha_iso": "2026-12-11T04:01:00-06:00",
+          "fuente": "La Jornada Estados",
+          "url": "https://www.jornada.com.mx/2026/12/11/estados/026n3est?partner=rss",
+          "dot_color": "#8e44ad",
+          "badge": "badge-bloqueo",
+          "badge_txt": "BLOQUEO",
+          "lat": 22.77,
+          "lon": -102.58
+        }
+      ]
+    },
     {
       "tipo": "cierre_parcial",
       "color": "amarillo",
@@ -16,66 +57,63 @@
       "col2": true,
       "alertas": [
         {
-          "id": "5e68338d",
+          "id": "ce74f9d8",
           "tipo": "cierre_parcial",
-          "ruta": "Atropellan a peregrino en la México-Puebla y conductor escapa…",
-          "descripcion": "Atropellan a peregrino en la México-Puebla y conductor escapa. El accidente ocurrió a la altura de Tlapacoya, en Ixtapaluca; paramédicos de Capufe brindaron atención al lesionado.",
+          "ruta": "🚨Accid3nt3 en la #Toluca-#Zitácuaro moviliza a cuerpos de emergencia 👇…",
+          "descripcion": "🚨Accid3nt3 en la #Toluca-#Zitácuaro moviliza a cuerpos de emergencia 👇\n\nhttps://lajornadaestadodemexico.com/accidente-autopista-toluca-zitacuaro-dos-lesionados-villa-de-allende/",
           "recomendacion": "",
-          "fecha": "10 diciembre 2026 · 17:15 CST",
-          "fecha_iso": "2026-12-10T17:15:00-06:00",
-          "fuente": "Quadratin EdoMex",
-          "url": "https://edomex.quadratin.com.mx/atropellan-a-peregrino-en-la-mexico-puebla-y-conductor-escapa/",
-          "dot_color": "#e67e22",
-          "badge": "badge-cierre-parcial",
-          "badge_txt": "CIERRE PARCIAL",
-          "lat": 19.35,
-          "lon": -98.4
-        },
-        {
-          "id": "5f2841f1",
-          "tipo": "cierre_parcial",
-          "ruta": "🚘 ¡Cuidado! Dos accid3nt3s afectan la circulación en la #México-#Toluca…",
-          "descripcion": "🚘 ¡Cuidado! Dos accid3nt3s afectan la circulación en la #México-#Toluca rumbo a #CDMX \n\nhttps://lajornadaestadodemexico.com/accidentes-en-la-mexico-toluca-jueves-10-diciembre/",
-          "recomendacion": "",
-          "fecha": "10 diciembre 2026 · 08:40 CST",
-          "fecha_iso": "2026-12-10T08:40:00-06:00",
+          "fecha": "11 diciembre 2026 · 07:59 CST",
+          "fecha_iso": "2026-12-11T07:59:00-06:00",
           "fuente": "Telegram @jornadaedomex",
-          "url": "https://t.me/jornadaedomex/12847",
+          "url": "https://t.me/jornadaedomex/12857",
           "dot_color": "#e67e22",
           "badge": "badge-cierre-parcial",
           "badge_txt": "CIERRE PARCIAL",
-          "lat": 19.43,
-          "lon": -99.13
+          "lat": 19.29,
+          "lon": -99.66
         }
       ]
     }
   ],
   "para_mapa": [
     {
-      "id": "5e68338d",
-      "tipo": "cierre_parcial",
-      "ruta": "Atropellan a peregrino en la México-Puebla y conductor escapa…",
-      "descripcion": "Atropellan a peregrino en la México-Puebla y conductor escapa. El accidente ocurrió a la altura de Tlapacoya, en Ixtapaluca; paramédicos de Capufe brindaron atención al lesionado.",
-      "fecha": "10 diciembre 2026 · 17:15 CST",
-      "fuente": "Quadratin EdoMex",
-      "url": "https://edomex.quadratin.com.mx/atropellan-a-peregrino-en-la-mexico-puebla-y-conductor-escapa/",
-      "dot_color": "#e67e22",
-      "badge_txt": "CIERRE PARCIAL",
-      "lat": 19.35,
-      "lon": -98.4
+      "id": "65b46f0b",
+      "tipo": "bloqueo",
+      "ruta": "carretera federal 49",
+      "descripcion": "Exigen en Zacatecas abrir  centros de acopio de frijol\nhttps://www.jornada.com.mx/2026/12/11/estados/026n3est?partner=rss\n\nZacatecas, Zac., Decenas de campesinos del centro y norte de Zacatecas bloquearon ayer cinco horas los accesos de Alimentación para el Bienestar –antes Segalmex–, y cerraron el paso a la carretera federal 49, en protesta porque, como en 2025, hay retraso en el programa de acopio de frijol, anunciado por los gobiernos local y federal.",
+      "fecha": "11 diciembre 2026 · 08:02 CST",
+      "fuente": "Telegram @NOTMEX",
+      "url": "https://t.me/NOTMEX/187757",
+      "dot_color": "#8e44ad",
+      "badge_txt": "BLOQUEO",
+      "lat": 22.77,
+      "lon": -102.58
     },
     {
-      "id": "5f2841f1",
+      "id": "ce74f9d8",
       "tipo": "cierre_parcial",
-      "ruta": "🚘 ¡Cuidado! Dos accid3nt3s afectan la circulación en la #México-#Toluca…",
-      "descripcion": "🚘 ¡Cuidado! Dos accid3nt3s afectan la circulación en la #México-#Toluca rumbo a #CDMX \n\nhttps://lajornadaestadodemexico.com/accidentes-en-la-mexico-toluca-jueves-10-diciembre/",
-      "fecha": "10 diciembre 2026 · 08:40 CST",
+      "ruta": "🚨Accid3nt3 en la #Toluca-#Zitácuaro moviliza a cuerpos de emergencia 👇…",
+      "descripcion": "🚨Accid3nt3 en la #Toluca-#Zitácuaro moviliza a cuerpos de emergencia 👇\n\nhttps://lajornadaestadodemexico.com/accidente-autopista-toluca-zitacuaro-dos-lesionados-villa-de-allende/",
+      "fecha": "11 diciembre 2026 · 07:59 CST",
       "fuente": "Telegram @jornadaedomex",
-      "url": "https://t.me/jornadaedomex/12847",
+      "url": "https://t.me/jornadaedomex/12857",
       "dot_color": "#e67e22",
       "badge_txt": "CIERRE PARCIAL",
-      "lat": 19.43,
-      "lon": -99.13
+      "lat": 19.29,
+      "lon": -99.66
+    },
+    {
+      "id": "54377f8b",
+      "tipo": "bloqueo",
+      "ruta": "Exigen en Zacatecas abrir centros de acopio de frijol…",
+      "descripcion": "Exigen en Zacatecas abrir centros de acopio de frijol. Zacatecas, Zac., Decenas de campesinos del centro y norte de Zacatecas bloquearon ayer cinco horas los accesos de Alimentación para el Bienestar –antes Segalmex–, y cerraron el paso a la carretera federal 49, en protesta porque, como en 2025, hay retraso en el programa de acopio de frijol, anunciado por los gobiernos local y federal.",
+      "fecha": "11 diciembre 2026 · 04:01 CST",
+      "fuente": "La Jornada Estados",
+      "url": "https://www.jornada.com.mx/2026/12/11/estados/026n3est?partner=rss",
+      "dot_color": "#8e44ad",
+      "badge_txt": "BLOQUEO",
+      "lat": 22.77,
+      "lon": -102.58
     }
   ]
 }
