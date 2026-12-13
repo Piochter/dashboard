@@ -1,39 +1,13 @@
 {
-  "ultima_actualizacion": "2026-12-12T17:44:49.317416-06:00",
-  "ultima_actualizacion_legible": "12 de diciembre de 2026 · 17:44 CST",
-  "total": 4,
+  "ultima_actualizacion": "2026-12-13T04:18:55.857392-06:00",
+  "ultima_actualizacion_legible": "13 de diciembre de 2026 · 04:18 CST",
+  "total": 2,
   "ventana": "ultimos 720 minutos",
   "fuentes": [
-    "Google News",
     "Medios regionales",
     "Quadratin + regionales"
   ],
   "grupos": [
-    {
-      "tipo": "cierre_total",
-      "color": "rojo",
-      "icono": "🔴",
-      "label": "CIERRE TOTAL",
-      "col2": false,
-      "alertas": [
-        {
-          "id": "e919b9c8",
-          "tipo": "cierre_total",
-          "ruta": "Volcadura de Tractocamión Provoca Caos Vial en la Autopista México-Querétaro…",
-          "descripcion": "Volcadura de Tractocamión Provoca Caos Vial en la Autopista México-Querétaro - N+. Volcadura de Tractocamión Provoca Caos Vial en la Autopista México-Querétaro N+",
-          "recomendacion": "",
-          "fecha": "12 diciembre 2026 · 14:14 CST",
-          "fecha_iso": "2026-12-12T14:14:00-06:00",
-          "fuente": "N+",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOYi00TlI1NFZCZkZHaXFYdDY0MTVtRUFxamR4VnZPcDkyRDRpbzZOdGM2ZlJYUHFpbW8xVm82U2NERERJUF9WYWIxY2tsbWFlZlZDQWtBV29nd0NEVk9VaDF0N0RjNnhPRmFxUjZTSmk4b1pqVTdXSWdUUU1rSWJkaWdhZjdydTdSOTZ0M0s4ZzhkZnNhQ1BvbjVWUm9iMklma1hILXhBWlk3cEdHcFN2My1NbjF6ZndZUlB6aVZ5TWZ3SHNkWjFOUk1LM3JKYUhWbXhkSw?oc=5",
-          "dot_color": "#e74c3c",
-          "badge": "badge-cierre-total",
-          "badge_txt": "CIERRE TOTAL",
-          "lat": 20.1,
-          "lon": -99.5
-        }
-      ]
-    },
     {
       "tipo": "bloqueo",
       "color": "rojo",
@@ -42,15 +16,15 @@
       "col2": false,
       "alertas": [
         {
-          "id": "56f5d1a8",
+          "id": "8b2ef583",
           "tipo": "bloqueo",
-          "ruta": "Cinco detenidos en disturbios en manifestación contra el Gobierno de…",
-          "descripcion": "Cinco detenidos en disturbios en manifestación contra el Gobierno de Eisenkot en Tel Aviv. Cientos de manifestantes se desplazaron desde la cercana calle Kaplan hacia la autopista, que quedó cortada al tráfico en ambos sentidos",
+          "ruta": "Autopista del Sol por crimen de 2 alumnos de Ayotzinapa en 2011",
+          "descripcion": "Bloquean Autopista del Sol por crimen de 2 alumnos de Ayotzinapa en 2011. Estudiantes concluyen jornada de manifestaciones para exigir justicia a las autoridades",
           "recomendacion": "",
-          "fecha": "12 diciembre 2026 · 12:19 CST",
-          "fecha_iso": "2026-12-12T12:19:00-06:00",
-          "fuente": "El Sol de Mexico",
-          "url": "https://oem.com.mx/elsoldemexico/mundo/cinco-detenidos-en-disturbios-en-manifestacion-contra-el-gobierno-de-eisenkot-en-tel-aviv-33570317",
+          "fecha": "12 diciembre 2026 · 19:12 CST",
+          "fecha_iso": "2026-12-12T19:12:00-06:00",
+          "fuente": "Quadratin Guerrero",
+          "url": "https://guerrero.quadratin.com.mx/bloquean-autopista-del-sol-por-crimen-de-2-alumnos-de-ayotzinapa-en-2011/",
           "dot_color": "#8e44ad",
           "badge": "badge-bloqueo",
           "badge_txt": "BLOQUEO"
@@ -65,64 +39,37 @@
       "col2": true,
       "alertas": [
         {
-          "id": "a9c0ffee",
+          "id": "836db025",
           "tipo": "cierre_parcial",
-          "ruta": "Muere prensado señor de 80 años en choque automovilístico en…",
-          "descripcion": "Muere prensado señor de 80 años en choque automovilístico en Acapulco. El hecho, en la carretera Cayaco-Puerto Marqués",
+          "ruta": "Suma León 25 ciclistas muertos en menos de 2 años;…",
+          "descripcion": "Suma León 25 ciclistas muertos en menos de 2 años; el caso de Gabriel reaviva reclamo de justicia. Gabriel, de 19 años, murió en un accidente en el libramiento Morelos y bulevar Hidalgo; sus familiares exigen que localicen al conductor de una grúa roja.",
           "recomendacion": "",
-          "fecha": "12 diciembre 2026 · 16:29 CST",
-          "fecha_iso": "2026-12-12T16:29:00-06:00",
-          "fuente": "Quadratin Guerrero",
-          "url": "https://guerrero.quadratin.com.mx/muere-prensado-senor-de-80-anos-en-choque-automovilistico-en-acapulco/",
+          "fecha": "13 diciembre 2026 · 04:02 CST",
+          "fecha_iso": "2026-12-13T04:02:00-06:00",
+          "fuente": "AM Guanajuato",
+          "url": "https://www.am.com.mx/leon/2026/12/13/suma-leon-25-ciclistas-muertos-en-menos-de-2-anos-el-caso-de-gabriel-reaviva-reclamo-de-justicia-1876951.html",
           "dot_color": "#e67e22",
           "badge": "badge-cierre-parcial",
           "badge_txt": "CIERRE PARCIAL",
-          "lat": 16.86,
-          "lon": -99.88
-        },
-        {
-          "id": "902f1349",
-          "tipo": "cierre_parcial",
-          "ruta": "Carreteras Bloqueadas en México Hoy Sábado 12 de Diciembre de…",
-          "descripcion": "Carreteras Bloqueadas en México Hoy Sábado 12 de Diciembre de 2026 - N+. Carreteras Bloqueadas en México Hoy Sábado 12 de Diciembre de 2026 N+",
-          "recomendacion": "",
-          "fecha": "12 diciembre 2026 · 09:56 CST",
-          "fecha_iso": "2026-12-12T09:56:00-06:00",
-          "fuente": "N+",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQakItZkJMUGxxZGN1UEh0a1RwT09FRGF5ZGZoOGNscHJyTHc0UnVxVkcwMmhfWWFaYmRPbV9wNTA1WU9vUTNpRVF2SWhFcVVodXJ6VEU3c3JfYURxREtFV3h5b2EwZjRsZjk4M3BkZFFLRDJ4YWR2NDVYWGVkRG5GYy1WZFZvVDF6R0o3dFc1Y3paVFUzdlYxYnBuUDZjYzlqX2VR?oc=5",
-          "dot_color": "#e67e22",
-          "badge": "badge-cierre-parcial",
-          "badge_txt": "CIERRE PARCIAL"
+          "lat": 20.11,
+          "lon": -98.73
         }
       ]
     }
   ],
   "para_mapa": [
     {
-      "id": "a9c0ffee",
+      "id": "836db025",
       "tipo": "cierre_parcial",
-      "ruta": "Muere prensado señor de 80 años en choque automovilístico en…",
-      "descripcion": "Muere prensado señor de 80 años en choque automovilístico en Acapulco. El hecho, en la carretera Cayaco-Puerto Marqués",
-      "fecha": "12 diciembre 2026 · 16:29 CST",
-      "fuente": "Quadratin Guerrero",
-      "url": "https://guerrero.quadratin.com.mx/muere-prensado-senor-de-80-anos-en-choque-automovilistico-en-acapulco/",
+      "ruta": "Suma León 25 ciclistas muertos en menos de 2 años;…",
+      "descripcion": "Suma León 25 ciclistas muertos en menos de 2 años; el caso de Gabriel reaviva reclamo de justicia. Gabriel, de 19 años, murió en un accidente en el libramiento Morelos y bulevar Hidalgo; sus familiares exigen que localicen al conductor de una grúa roja.",
+      "fecha": "13 diciembre 2026 · 04:02 CST",
+      "fuente": "AM Guanajuato",
+      "url": "https://www.am.com.mx/leon/2026/12/13/suma-leon-25-ciclistas-muertos-en-menos-de-2-anos-el-caso-de-gabriel-reaviva-reclamo-de-justicia-1876951.html",
       "dot_color": "#e67e22",
       "badge_txt": "CIERRE PARCIAL",
-      "lat": 16.86,
-      "lon": -99.88
-    },
-    {
-      "id": "e919b9c8",
-      "tipo": "cierre_total",
-      "ruta": "Volcadura de Tractocamión Provoca Caos Vial en la Autopista México-Querétaro…",
-      "descripcion": "Volcadura de Tractocamión Provoca Caos Vial en la Autopista México-Querétaro - N+. Volcadura de Tractocamión Provoca Caos Vial en la Autopista México-Querétaro N+",
-      "fecha": "12 diciembre 2026 · 14:14 CST",
-      "fuente": "N+",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOYi00TlI1NFZCZkZHaXFYdDY0MTVtRUFxamR4VnZPcDkyRDRpbzZOdGM2ZlJYUHFpbW8xVm82U2NERERJUF9WYWIxY2tsbWFlZlZDQWtBV29nd0NEVk9VaDF0N0RjNnhPRmFxUjZTSmk4b1pqVTdXSWdUUU1rSWJkaWdhZjdydTdSOTZ0M0s4ZzhkZnNhQ1BvbjVWUm9iMklma1hILXhBWlk3cEdHcFN2My1NbjF6ZndZUlB6aVZ5TWZ3SHNkWjFOUk1LM3JKYUhWbXhkSw?oc=5",
-      "dot_color": "#e74c3c",
-      "badge_txt": "CIERRE TOTAL",
-      "lat": 20.1,
-      "lon": -99.5
+      "lat": 20.11,
+      "lon": -98.73
     }
   ]
 }
