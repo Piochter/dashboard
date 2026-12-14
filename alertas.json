@@ -1,33 +1,35 @@
 {
-  "ultima_actualizacion": "2026-12-13T04:18:55.857392-06:00",
-  "ultima_actualizacion_legible": "13 de diciembre de 2026 · 04:18 CST",
+  "ultima_actualizacion": "2026-12-13T20:04:51.857638-06:00",
+  "ultima_actualizacion_legible": "13 de diciembre de 2026 · 20:04 CST",
   "total": 2,
   "ventana": "ultimos 720 minutos",
   "fuentes": [
-    "Medios regionales",
-    "Quadratin + regionales"
+    "Quadratin + regionales",
+    "Telegram"
   ],
   "grupos": [
     {
-      "tipo": "bloqueo",
+      "tipo": "cierre_total",
       "color": "rojo",
-      "icono": "⛔",
-      "label": "BLOQUEOS / MANIFESTACIONES",
+      "icono": "🔴",
+      "label": "CIERRE TOTAL",
       "col2": false,
       "alertas": [
         {
-          "id": "8b2ef583",
-          "tipo": "bloqueo",
-          "ruta": "Autopista del Sol por crimen de 2 alumnos de Ayotzinapa en 2011",
-          "descripcion": "Bloquean Autopista del Sol por crimen de 2 alumnos de Ayotzinapa en 2011. Estudiantes concluyen jornada de manifestaciones para exigir justicia a las autoridades",
+          "id": "a0fec074",
+          "tipo": "cierre_total",
+          "ruta": "27",
+          "descripcion": "**Cacahoatán: 6,373 personas viven en zonas de lahares del volcán Tacaná**\n\nEstudio de la UNAM: 31 localidades de Cacahoatán están en zonas de lahares del Tacaná y 27 km de rutas de evacuación tienen peligro alto de deslave.\n\n[Leer la nota completa](https://alertachiapas.com/2026/12/13/cacahoatan-lahares-volcan-tacana-peligro-caminos/)",
           "recomendacion": "",
-          "fecha": "12 diciembre 2026 · 19:12 CST",
-          "fecha_iso": "2026-12-12T19:12:00-06:00",
-          "fuente": "Quadratin Guerrero",
-          "url": "https://guerrero.quadratin.com.mx/bloquean-autopista-del-sol-por-crimen-de-2-alumnos-de-ayotzinapa-en-2011/",
-          "dot_color": "#8e44ad",
-          "badge": "badge-bloqueo",
-          "badge_txt": "BLOQUEO"
+          "fecha": "13 diciembre 2026 · 15:20 CST",
+          "fecha_iso": "2026-12-13T15:20:00-06:00",
+          "fuente": "Telegram @AlertaChiapas",
+          "url": "https://t.me/AlertaChiapas/3851",
+          "dot_color": "#e74c3c",
+          "badge": "badge-cierre-total",
+          "badge_txt": "CIERRE TOTAL",
+          "lat": 16.75,
+          "lon": -93.12
         }
       ]
     },
@@ -39,37 +41,35 @@
       "col2": true,
       "alertas": [
         {
-          "id": "836db025",
+          "id": "66fa3bf8",
           "tipo": "cierre_parcial",
-          "ruta": "Suma León 25 ciclistas muertos en menos de 2 años;…",
-          "descripcion": "Suma León 25 ciclistas muertos en menos de 2 años; el caso de Gabriel reaviva reclamo de justicia. Gabriel, de 19 años, murió en un accidente en el libramiento Morelos y bulevar Hidalgo; sus familiares exigen que localicen al conductor de una grúa roja.",
+          "ruta": "Pierden la vida 2 jóvenes en accidente, en Zentla…",
+          "descripcion": "Pierden la vida 2 jóvenes en accidente, en Zentla. El automóvil en el que viajaban se salió de la carretera",
           "recomendacion": "",
-          "fecha": "13 diciembre 2026 · 04:02 CST",
-          "fecha_iso": "2026-12-13T04:02:00-06:00",
-          "fuente": "AM Guanajuato",
-          "url": "https://www.am.com.mx/leon/2026/12/13/suma-leon-25-ciclistas-muertos-en-menos-de-2-anos-el-caso-de-gabriel-reaviva-reclamo-de-justicia-1876951.html",
+          "fecha": "13 diciembre 2026 · 13:58 CST",
+          "fecha_iso": "2026-12-13T13:58:00-06:00",
+          "fuente": "Quadratin Veracruz",
+          "url": "https://veracruz.quadratin.com.mx/pierden-la-vida-2-jovenes-en-accidente-en-zentla/",
           "dot_color": "#e67e22",
           "badge": "badge-cierre-parcial",
-          "badge_txt": "CIERRE PARCIAL",
-          "lat": 20.11,
-          "lon": -98.73
+          "badge_txt": "CIERRE PARCIAL"
         }
       ]
     }
   ],
   "para_mapa": [
     {
-      "id": "836db025",
-      "tipo": "cierre_parcial",
-      "ruta": "Suma León 25 ciclistas muertos en menos de 2 años;…",
-      "descripcion": "Suma León 25 ciclistas muertos en menos de 2 años; el caso de Gabriel reaviva reclamo de justicia. Gabriel, de 19 años, murió en un accidente en el libramiento Morelos y bulevar Hidalgo; sus familiares exigen que localicen al conductor de una grúa roja.",
-      "fecha": "13 diciembre 2026 · 04:02 CST",
-      "fuente": "AM Guanajuato",
-      "url": "https://www.am.com.mx/leon/2026/12/13/suma-leon-25-ciclistas-muertos-en-menos-de-2-anos-el-caso-de-gabriel-reaviva-reclamo-de-justicia-1876951.html",
-      "dot_color": "#e67e22",
-      "badge_txt": "CIERRE PARCIAL",
-      "lat": 20.11,
-      "lon": -98.73
+      "id": "a0fec074",
+      "tipo": "cierre_total",
+      "ruta": "27",
+      "descripcion": "**Cacahoatán: 6,373 personas viven en zonas de lahares del volcán Tacaná**\n\nEstudio de la UNAM: 31 localidades de Cacahoatán están en zonas de lahares del Tacaná y 27 km de rutas de evacuación tienen peligro alto de deslave.\n\n[Leer la nota completa](https://alertachiapas.com/2026/12/13/cacahoatan-lahares-volcan-tacana-peligro-caminos/)",
+      "fecha": "13 diciembre 2026 · 15:20 CST",
+      "fuente": "Telegram @AlertaChiapas",
+      "url": "https://t.me/AlertaChiapas/3851",
+      "dot_color": "#e74c3c",
+      "badge_txt": "CIERRE TOTAL",
+      "lat": 16.75,
+      "lon": -93.12
     }
   ]
 }
