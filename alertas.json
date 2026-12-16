@@ -1,7 +1,7 @@
 {
-  "ultima_actualizacion": "2026-12-16T00:42:44.769404-06:00",
-  "ultima_actualizacion_legible": "16 de diciembre de 2026 · 00:42 CST",
-  "total": 2,
+  "ultima_actualizacion": "2026-12-16T11:37:27.537246-06:00",
+  "ultima_actualizacion_legible": "16 de diciembre de 2026 · 11:37 CST",
+  "total": 3,
   "ventana": "ultimos 720 minutos",
   "fuentes": [
     "Quadratin + regionales",
@@ -9,73 +9,96 @@
   ],
   "grupos": [
     {
-      "tipo": "cierre_total",
+      "tipo": "bloqueo",
       "color": "rojo",
-      "icono": "🔴",
-      "label": "CIERRE TOTAL",
+      "icono": "⛔",
+      "label": "BLOQUEOS / MANIFESTACIONES",
       "col2": false,
       "alertas": [
         {
-          "id": "8bbdd637",
-          "tipo": "cierre_total",
-          "ruta": "carretera 300 en San Juan del Río",
-          "descripcion": "Camión de volteo se recostó y bloqueó la carretera 300 en San Juan del Río. Exceso de velocidad habría provocado volcadura The post Camión de volteo se recostó y bloqueó la carretera 300 en San Juan del Río appeared first on Quadratin Querétaro.",
+          "id": "56dae250",
+          "tipo": "bloqueo",
+          "ruta": "autopista Córdoba-Orizaba",
+          "descripcion": "Continúa bloqueada la autopista Córdoba-Orizaba. En ambos sentidos por manifestación de conductores de DiDi",
           "recomendacion": "",
-          "fecha": "15 diciembre 2026 · 21:30 CST",
-          "fecha_iso": "2026-12-15T21:30:00-06:00",
-          "fuente": "Quadratin Queretaro",
-          "url": "https://queretaro.quadratin.com.mx/camion-de-volteo-se-recosto-y-bloqueo-la-carretera-300-en-san-juan-del-rio/",
-          "dot_color": "#e74c3c",
-          "badge": "badge-cierre-total",
-          "badge_txt": "CIERRE TOTAL",
-          "lat": 20.59,
-          "lon": -100.39
+          "fecha": "16 diciembre 2026 · 09:10 CST",
+          "fecha_iso": "2026-12-16T09:10:00-06:00",
+          "fuente": "Quadratin Veracruz",
+          "url": "https://veracruz.quadratin.com.mx/continua-bloqueada-la-autopista-cordoba-orizaba/",
+          "dot_color": "#8e44ad",
+          "badge": "badge-bloqueo",
+          "badge_txt": "BLOQUEO"
+        }
+      ]
+    },
+    {
+      "tipo": "cierre_parcial",
+      "color": "amarillo",
+      "icono": "🟡",
+      "label": "CIERRE PARCIAL / ACCIDENTES",
+      "col2": true,
+      "alertas": [
+        {
+          "id": "72a413c3",
+          "tipo": "cierre_parcial",
+          "ruta": "carretera México-Toluca",
+          "descripcion": "Choques complican circulación en la carretera México-Toluca. Los accidentes generan congestionamientos en ambos sentidos de la vialidad",
+          "recomendacion": "",
+          "fecha": "16 diciembre 2026 · 09:30 CST",
+          "fecha_iso": "2026-12-16T09:30:00-06:00",
+          "fuente": "Quadratin EdoMex",
+          "url": "https://edomex.quadratin.com.mx/choques-complican-circulacion-en-la-carretera-mexico-toluca/",
+          "dot_color": "#e67e22",
+          "badge": "badge-cierre-parcial",
+          "badge_txt": "CIERRE PARCIAL",
+          "lat": 19.29,
+          "lon": -99.66
         },
         {
-          "id": "526dc06e",
-          "tipo": "cierre_total",
-          "ruta": "**Cierre total en Puente Río Sabinal–Club Campestre de Tuxtla del…",
-          "descripcion": "**Cierre total en Puente Río Sabinal–Club Campestre de Tuxtla del 15 al 17 de diciembre**\n\nLa Seinfra cerrará por completo el tramo Puente Río Sabinal–Club Campestre, en Tuxtla, desde las 7 p. m. del 15 de diciembre hasta el jueves 17.\n\n[Leer la nota completa](https://alertachiapas.com/2026/12/15/cierre-total-puente-rio-sabinal-club-campestre-tuxtla/)",
+          "id": "8af17761",
+          "tipo": "cierre_parcial",
+          "ruta": "⚠️Caída de árbol y ch0qu3 en la #México-#Toluca complican la…",
+          "descripcion": "⚠️Caída de árbol y ch0qu3 en la #México-#Toluca complican la circulación 👇\n\nhttps://lajornadaestadodemexico.com/caida-de-arbol-y-choque-en-la-mexico-toluca/",
           "recomendacion": "",
-          "fecha": "15 diciembre 2026 · 16:50 CST",
-          "fecha_iso": "2026-12-15T16:50:00-06:00",
-          "fuente": "Telegram @AlertaChiapas",
-          "url": "https://t.me/AlertaChiapas/3931",
-          "dot_color": "#e74c3c",
-          "badge": "badge-cierre-total",
-          "badge_txt": "CIERRE TOTAL",
-          "lat": 21.0,
-          "lon": -104.0
+          "fecha": "16 diciembre 2026 · 08:12 CST",
+          "fecha_iso": "2026-12-16T08:12:00-06:00",
+          "fuente": "Telegram @jornadaedomex",
+          "url": "https://t.me/jornadaedomex/12898",
+          "dot_color": "#e67e22",
+          "badge": "badge-cierre-parcial",
+          "badge_txt": "CIERRE PARCIAL",
+          "lat": 19.29,
+          "lon": -99.66
         }
       ]
     }
   ],
   "para_mapa": [
     {
-      "id": "8bbdd637",
-      "tipo": "cierre_total",
-      "ruta": "carretera 300 en San Juan del Río",
-      "descripcion": "Camión de volteo se recostó y bloqueó la carretera 300 en San Juan del Río. Exceso de velocidad habría provocado volcadura The post Camión de volteo se recostó y bloqueó la carretera 300 en San Juan del Río appeared first on Quadratin Querétaro.",
-      "fecha": "15 diciembre 2026 · 21:30 CST",
-      "fuente": "Quadratin Queretaro",
-      "url": "https://queretaro.quadratin.com.mx/camion-de-volteo-se-recosto-y-bloqueo-la-carretera-300-en-san-juan-del-rio/",
-      "dot_color": "#e74c3c",
-      "badge_txt": "CIERRE TOTAL",
-      "lat": 20.59,
-      "lon": -100.39
+      "id": "72a413c3",
+      "tipo": "cierre_parcial",
+      "ruta": "carretera México-Toluca",
+      "descripcion": "Choques complican circulación en la carretera México-Toluca. Los accidentes generan congestionamientos en ambos sentidos de la vialidad",
+      "fecha": "16 diciembre 2026 · 09:30 CST",
+      "fuente": "Quadratin EdoMex",
+      "url": "https://edomex.quadratin.com.mx/choques-complican-circulacion-en-la-carretera-mexico-toluca/",
+      "dot_color": "#e67e22",
+      "badge_txt": "CIERRE PARCIAL",
+      "lat": 19.29,
+      "lon": -99.66
     },
     {
-      "id": "526dc06e",
-      "tipo": "cierre_total",
-      "ruta": "**Cierre total en Puente Río Sabinal–Club Campestre de Tuxtla del…",
-      "descripcion": "**Cierre total en Puente Río Sabinal–Club Campestre de Tuxtla del 15 al 17 de diciembre**\n\nLa Seinfra cerrará por completo el tramo Puente Río Sabinal–Club Campestre, en Tuxtla, desde las 7 p. m. del 15 de diciembre hasta el jueves 17.\n\n[Leer la nota completa](https://alertachiapas.com/2026/12/15/cierre-total-puente-rio-sabinal-club-campestre-tuxtla/)",
-      "fecha": "15 diciembre 2026 · 16:50 CST",
-      "fuente": "Telegram @AlertaChiapas",
-      "url": "https://t.me/AlertaChiapas/3931",
-      "dot_color": "#e74c3c",
-      "badge_txt": "CIERRE TOTAL",
-      "lat": 21.0,
-      "lon": -104.0
+      "id": "8af17761",
+      "tipo": "cierre_parcial",
+      "ruta": "⚠️Caída de árbol y ch0qu3 en la #México-#Toluca complican la…",
+      "descripcion": "⚠️Caída de árbol y ch0qu3 en la #México-#Toluca complican la circulación 👇\n\nhttps://lajornadaestadodemexico.com/caida-de-arbol-y-choque-en-la-mexico-toluca/",
+      "fecha": "16 diciembre 2026 · 08:12 CST",
+      "fuente": "Telegram @jornadaedomex",
+      "url": "https://t.me/jornadaedomex/12898",
+      "dot_color": "#e67e22",
+      "badge_txt": "CIERRE PARCIAL",
+      "lat": 19.29,
+      "lon": -99.66
     }
   ]
 }
