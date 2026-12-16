@@ -1,10 +1,11 @@
 {
-  "ultima_actualizacion": "2026-12-15T07:24:25.461062-06:00",
-  "ultima_actualizacion_legible": "15 de diciembre de 2026 · 07:24 CST",
+  "ultima_actualizacion": "2026-12-16T00:42:44.769404-06:00",
+  "ultima_actualizacion_legible": "16 de diciembre de 2026 · 00:42 CST",
   "total": 2,
   "ventana": "ultimos 720 minutos",
   "fuentes": [
-    "Quadratin + regionales"
+    "Quadratin + regionales",
+    "Telegram"
   ],
   "grupos": [
     {
@@ -15,75 +16,66 @@
       "col2": false,
       "alertas": [
         {
-          "id": "68dbe403",
+          "id": "8bbdd637",
           "tipo": "cierre_total",
-          "ruta": "carretera Calnali-Tochintlán",
-          "descripcion": "Reportan ayuntamiento de Calnali deslave en carretera Calnali-Tochintlán. CALNALI, Hgo., 14 de diciembre de 2026.- Se reportó un deslave sobre el tramo carretero Calnali–Tochintlán, antes de llegar al punto conocido como La Cumbre, por lo que cuerpos de emergencia pidieron a los automovilistas extremar precauciones al transitar por el sector. De acuerdo con el aviso preventivo, personal de Protección Civil acudió al sitio […] The post Reportan ayuntamiento de Calnali deslave en carretera Calnali",
+          "ruta": "carretera 300 en San Juan del Río",
+          "descripcion": "Camión de volteo se recostó y bloqueó la carretera 300 en San Juan del Río. Exceso de velocidad habría provocado volcadura The post Camión de volteo se recostó y bloqueó la carretera 300 en San Juan del Río appeared first on Quadratin Querétaro.",
           "recomendacion": "",
-          "fecha": "14 diciembre 2026 · 19:30 CST",
-          "fecha_iso": "2026-12-14T19:30:00-06:00",
-          "fuente": "Quadratin Hidalgo",
-          "url": "https://hidalgo.quadratin.com.mx/municipios/reportan-ayuntamiento-de-calnali-deslave-en-carretera-calnali-tochintlan/",
+          "fecha": "15 diciembre 2026 · 21:30 CST",
+          "fecha_iso": "2026-12-15T21:30:00-06:00",
+          "fuente": "Quadratin Queretaro",
+          "url": "https://queretaro.quadratin.com.mx/camion-de-volteo-se-recosto-y-bloqueo-la-carretera-300-en-san-juan-del-rio/",
           "dot_color": "#e74c3c",
           "badge": "badge-cierre-total",
           "badge_txt": "CIERRE TOTAL",
-          "lat": 20.11,
-          "lon": -98.73
-        }
-      ]
-    },
-    {
-      "tipo": "cierre_parcial",
-      "color": "amarillo",
-      "icono": "🟡",
-      "label": "CIERRE PARCIAL / ACCIDENTES",
-      "col2": true,
-      "alertas": [
-        {
-          "id": "aea7b084",
-          "tipo": "cierre_parcial",
-          "ruta": "autopista Apaseo-Querétaro",
-          "descripcion": "Mueren tres en autopista Apaseo-Querétaro. La autopista hacia Querétaro permaneció cerrada The post Mueren tres en autopista Apaseo-Querétaro appeared first on Quadratin Querétaro.",
-          "recomendacion": "",
-          "fecha": "14 diciembre 2026 · 21:40 CST",
-          "fecha_iso": "2026-12-14T21:40:00-06:00",
-          "fuente": "Quadratin Queretaro",
-          "url": "https://queretaro.quadratin.com.mx/mueren-tres-en-autopista-apaseo-queretaro/",
-          "dot_color": "#e67e22",
-          "badge": "badge-cierre-parcial",
-          "badge_txt": "CIERRE PARCIAL",
           "lat": 20.59,
           "lon": -100.39
+        },
+        {
+          "id": "526dc06e",
+          "tipo": "cierre_total",
+          "ruta": "**Cierre total en Puente Río Sabinal–Club Campestre de Tuxtla del…",
+          "descripcion": "**Cierre total en Puente Río Sabinal–Club Campestre de Tuxtla del 15 al 17 de diciembre**\n\nLa Seinfra cerrará por completo el tramo Puente Río Sabinal–Club Campestre, en Tuxtla, desde las 7 p. m. del 15 de diciembre hasta el jueves 17.\n\n[Leer la nota completa](https://alertachiapas.com/2026/12/15/cierre-total-puente-rio-sabinal-club-campestre-tuxtla/)",
+          "recomendacion": "",
+          "fecha": "15 diciembre 2026 · 16:50 CST",
+          "fecha_iso": "2026-12-15T16:50:00-06:00",
+          "fuente": "Telegram @AlertaChiapas",
+          "url": "https://t.me/AlertaChiapas/3931",
+          "dot_color": "#e74c3c",
+          "badge": "badge-cierre-total",
+          "badge_txt": "CIERRE TOTAL",
+          "lat": 21.0,
+          "lon": -104.0
         }
       ]
     }
   ],
   "para_mapa": [
     {
-      "id": "aea7b084",
-      "tipo": "cierre_parcial",
-      "ruta": "autopista Apaseo-Querétaro",
-      "descripcion": "Mueren tres en autopista Apaseo-Querétaro. La autopista hacia Querétaro permaneció cerrada The post Mueren tres en autopista Apaseo-Querétaro appeared first on Quadratin Querétaro.",
-      "fecha": "14 diciembre 2026 · 21:40 CST",
+      "id": "8bbdd637",
+      "tipo": "cierre_total",
+      "ruta": "carretera 300 en San Juan del Río",
+      "descripcion": "Camión de volteo se recostó y bloqueó la carretera 300 en San Juan del Río. Exceso de velocidad habría provocado volcadura The post Camión de volteo se recostó y bloqueó la carretera 300 en San Juan del Río appeared first on Quadratin Querétaro.",
+      "fecha": "15 diciembre 2026 · 21:30 CST",
       "fuente": "Quadratin Queretaro",
-      "url": "https://queretaro.quadratin.com.mx/mueren-tres-en-autopista-apaseo-queretaro/",
-      "dot_color": "#e67e22",
-      "badge_txt": "CIERRE PARCIAL",
+      "url": "https://queretaro.quadratin.com.mx/camion-de-volteo-se-recosto-y-bloqueo-la-carretera-300-en-san-juan-del-rio/",
+      "dot_color": "#e74c3c",
+      "badge_txt": "CIERRE TOTAL",
       "lat": 20.59,
       "lon": -100.39
     },
     {
-      "id": "68dbe403",
+      "id": "526dc06e",
       "tipo": "cierre_total",
-      "ruta": "carretera Calnali-Tochintlán",
-      "descripcion": "Reportan ayuntamiento de Calnali deslave en carretera Calnali-Tochintlán. CALNALI, Hgo., 14 de diciembre de 2026.- Se reportó un deslave sobre el tramo carretero Calnali–Tochintlán, antes de llegar al punto conocido como La Cumbre, por lo que cuerpos de emergencia pidieron a los automovilistas extremar precauciones al transitar por el sector. De acuerdo con el aviso preventivo, personal de Protección Civil acudió al sitio […] The post Reportan ayuntamiento de Calnali deslave en carretera Calnali",
-      "fecha": "14 diciembre 2026 · 19:30 CST",
-      "fuente": "Quadratin Hidalgo",
-      "url": "https://hidalgo.quadratin.com.mx/municipios/reportan-ayuntamiento-de-calnali-deslave-en-carretera-calnali-tochintlan/",
+      "ruta": "**Cierre total en Puente Río Sabinal–Club Campestre de Tuxtla del…",
+      "descripcion": "**Cierre total en Puente Río Sabinal–Club Campestre de Tuxtla del 15 al 17 de diciembre**\n\nLa Seinfra cerrará por completo el tramo Puente Río Sabinal–Club Campestre, en Tuxtla, desde las 7 p. m. del 15 de diciembre hasta el jueves 17.\n\n[Leer la nota completa](https://alertachiapas.com/2026/12/15/cierre-total-puente-rio-sabinal-club-campestre-tuxtla/)",
+      "fecha": "15 diciembre 2026 · 16:50 CST",
+      "fuente": "Telegram @AlertaChiapas",
+      "url": "https://t.me/AlertaChiapas/3931",
       "dot_color": "#e74c3c",
       "badge_txt": "CIERRE TOTAL",
-      "lat": 20.11,
-      "lon": -98.73
+      "lat": 21.0,
+      "lon": -104.0
     }
   ]
 }
