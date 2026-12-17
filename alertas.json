@@ -1,12 +1,57 @@
 {
-  "ultima_actualizacion": "2026-12-17T04:32:09.644087-06:00",
-  "ultima_actualizacion_legible": "17 de diciembre de 2026 · 04:32 CST",
-  "total": 1,
+  "ultima_actualizacion": "2026-12-17T10:56:39.843255-06:00",
+  "ultima_actualizacion_legible": "17 de diciembre de 2026 · 10:56 CST",
+  "total": 7,
   "ventana": "ultimos 720 minutos",
   "fuentes": [
-    "Medios regionales"
+    "Google News",
+    "Medios nacionales",
+    "Medios regionales",
+    "Quadratin + regionales",
+    "Telegram"
   ],
   "grupos": [
+    {
+      "tipo": "bloqueo",
+      "color": "rojo",
+      "icono": "⛔",
+      "label": "BLOQUEOS / MANIFESTACIONES",
+      "col2": false,
+      "alertas": [
+        {
+          "id": "92cddb2a",
+          "tipo": "bloqueo",
+          "ruta": "Reactivan corte y venta de aguacate en Michoacán https://www.jornada.com.mx/2026/12/17/estados/024n1est?partner=rss Morelia,…",
+          "descripcion": "Reactivan corte y venta de aguacate en Michoacán\nhttps://www.jornada.com.mx/2026/12/17/estados/024n1est?partner=rss\n\nMorelia, Mich., La cadena productiva de aguacate en Michoacán se reactivó ayer luego de que autoridades estatales y federales dialogaron con los grupos de agricultores que en los últimos días pararon labores y mantuvieron bloqueos en distintos tramos carreteros para exigir mejores condiciones de comercialización del fruto.",
+          "recomendacion": "",
+          "fecha": "17 diciembre 2026 · 07:58 CST",
+          "fecha_iso": "2026-12-17T07:58:00-06:00",
+          "fuente": "Telegram @NOTMEX",
+          "url": "https://t.me/NOTMEX/187867",
+          "dot_color": "#8e44ad",
+          "badge": "badge-bloqueo",
+          "badge_txt": "BLOQUEO",
+          "lat": 19.7,
+          "lon": -101.19
+        },
+        {
+          "id": "78e792d6",
+          "tipo": "bloqueo",
+          "ruta": "Reactivan corte y venta de aguacate en Michoacán…",
+          "descripcion": "Reactivan corte y venta de aguacate en Michoacán. Morelia, Mich., La cadena productiva de aguacate en Michoacán se reactivó ayer luego de que autoridades estatales y federales dialogaron con los grupos de agricultores que en los últimos días pararon labores y mantuvieron bloqueos en distintos tramos carreteros para exigir mejores condiciones de comercialización del fruto.",
+          "recomendacion": "",
+          "fecha": "17 diciembre 2026 · 03:32 CST",
+          "fecha_iso": "2026-12-17T03:32:00-06:00",
+          "fuente": "La Jornada Estados",
+          "url": "https://www.jornada.com.mx/2026/12/17/estados/024n1est?partner=rss",
+          "dot_color": "#8e44ad",
+          "badge": "badge-bloqueo",
+          "badge_txt": "BLOQUEO",
+          "lat": 19.7,
+          "lon": -101.19
+        }
+      ]
+    },
     {
       "tipo": "cierre_parcial",
       "color": "amarillo",
@@ -15,21 +60,173 @@
       "col2": true,
       "alertas": [
         {
-          "id": "c1471b3c",
+          "id": "47b8859b",
           "tipo": "cierre_parcial",
-          "ruta": "Celaya: Choque entre dos autos genera tráfico en bulevar López…",
-          "descripcion": "Celaya: Choque entre dos autos genera tráfico en bulevar López Mateos sin lesionados. El percance ocurrió cerca de las 8 de la noche en el cruce con Allende; agentes viales agilizaron la circulación y no hubo personas heridas.",
+          "ruta": "carretera de Pénjamo deja tres heridos graves",
+          "descripcion": "Ataque armado en carretera de Pénjamo deja tres heridos graves. Hombres que portaban equipo táctico y rifles de asalto bajaron de un vehículo y, a sangre fría, comenzaron a disparar sobre las tres víctimas.",
           "recomendacion": "",
-          "fecha": "16 diciembre 2026 · 23:53 CST",
-          "fecha_iso": "2026-12-16T23:53:00-06:00",
+          "fecha": "17 diciembre 2026 · 09:58 CST",
+          "fecha_iso": "2026-12-17T09:58:00-06:00",
           "fuente": "AM Guanajuato",
-          "url": "https://www.am.com.mx/celaya/2026/12/16/celaya-choque-entre-dos-autos-genera-trafico-en-bulevar-lopez-mateos-sin-lesionados-1878354.html",
+          "url": "https://www.am.com.mx/guanajuato-sur/2026/12/17/ataque-armado-en-carretera-de-penjamo-deja-tres-heridos-graves-1878413.html",
           "dot_color": "#e67e22",
           "badge": "badge-cierre-parcial",
           "badge_txt": "CIERRE PARCIAL"
+        },
+        {
+          "id": "b21b82c1",
+          "tipo": "cierre_parcial",
+          "ruta": "Provoca tráiler en llamas filas kilométricas en la México -Querétaro…",
+          "descripcion": "Provoca tráiler en llamas filas kilométricas en la México -Querétaro. Incendio en caja con catálogos cerca de caseta de Tepotzotlán obligó al cierre en la madrugada; ya hay dos carriles habilitados",
+          "recomendacion": "",
+          "fecha": "17 diciembre 2026 · 09:37 CST",
+          "fecha_iso": "2026-12-17T09:37:00-06:00",
+          "fuente": "Quadratin EdoMex",
+          "url": "https://edomex.quadratin.com.mx/provoca-trailer-en-llamas-filas-kilometricas-en-la-mexico-queretaro/",
+          "dot_color": "#e67e22",
+          "badge": "badge-cierre-parcial",
+          "badge_txt": "CIERRE PARCIAL",
+          "lat": 20.1,
+          "lon": -99.5
+        },
+        {
+          "id": "540b33f9",
+          "tipo": "cierre_parcial",
+          "ruta": "carretera Tula-San Marcos",
+          "descripcion": "Camioneta se estrella contra local en la carretera Tula-San Marcos. TULA DE ALLENDE, Hgo., 17 de diciembre de 2026.- Una camioneta particular se impactó contra la barda de un establecimiento comercial y la derribó por completo, la mañana de este jueves, sobre la carretera Tula-San Marcos, casi frente a una sucursal de Farmacias Similares. De acuerdo con vecinos, el accidente ocurrió prácticamente al mismo tiempo […] The post Camioneta se estrella contra local en la carretera Tula-San Marcos appe",
+          "recomendacion": "",
+          "fecha": "17 diciembre 2026 · 09:34 CST",
+          "fecha_iso": "2026-12-17T09:34:00-06:00",
+          "fuente": "Quadratin Hidalgo",
+          "url": "https://hidalgo.quadratin.com.mx/sucesos/camioneta-se-estrella-contra-local-en-la-carretera-tula-san-marcos/",
+          "dot_color": "#e67e22",
+          "badge": "badge-cierre-parcial",
+          "badge_txt": "CIERRE PARCIAL",
+          "lat": 20.11,
+          "lon": -98.73
+        },
+        {
+          "id": "feff4ebd",
+          "tipo": "cierre_parcial",
+          "ruta": "Autopista México-Puebla y Libramiento Cuernavaca - Eje Central",
+          "descripcion": "Carreteras hoy: cierre de carriles por accidentes en la Autopista México-Puebla y Libramiento Cuernavaca - Eje Central. Carreteras hoy: cierre de carriles por accidentes en la Autopista México-Puebla y Libramiento Cuernavaca Eje Central",
+          "recomendacion": "",
+          "fecha": "17 diciembre 2026 · 07:21 CST",
+          "fecha_iso": "2026-12-17T07:21:00-06:00",
+          "fuente": "Eje Central",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQbXFEdk9UNi1iWXBDRjJnZkotbVRiby1WRkZnVGlKdTdPeXFiME00SFhucUZZS3pucHlBcGpZbGZCNXZOd2xwWlZ1SDlseDNzVGJsN3hqMTJacE5QYjJJbFhCcWl0aXQtMUhLLVdpU3Jxc1dRX2thRU1WMFphdEJ6T3paa0JCYWNURENZamc4eXlGNkdJZldsWjNoR1RJbS1BUUpuQUtoTnRQQXpjSUVabXdaZTl0c2tCb2xwNXhScU5lWUNseGcwZFp0aE9SZ05tc21id195MzgtQzdSRFE?oc=5",
+          "dot_color": "#e67e22",
+          "badge": "badge-cierre-parcial",
+          "badge_txt": "CIERRE PARCIAL",
+          "lat": 19.35,
+          "lon": -98.4
+        }
+      ]
+    },
+    {
+      "tipo": "carga_vehicular",
+      "color": "azul",
+      "icono": "🚗",
+      "label": "CARGA VEHICULAR",
+      "col2": true,
+      "alertas": [
+        {
+          "id": "7e4a1846",
+          "tipo": "carga_vehicular",
+          "ruta": "carretera México-Querétaro en Tepeji por incendio de remolque",
+          "descripcion": "Colapsa carretera México-Querétaro en Tepeji por incendio de remolque. TEPOTZOTLÁN, Edomex., 17 de diciembre de 2026.- Un remolque se incendió durante la madrugada de este jueves sobre la autopista México-Querétaro, a la altura del kilómetro 44, con dirección a la Ciudad de México, lo que provocó el cierre temporal de la circulación. La emergencia movilizó a los servicios de emergencia, cuyos elementos realizaron las […] The post Colapsa carretera México-Querétaro en Tepeji por incendio de remol",
+          "recomendacion": "",
+          "fecha": "17 diciembre 2026 · 08:38 CST",
+          "fecha_iso": "2026-12-17T08:38:00-06:00",
+          "fuente": "Quadratin Hidalgo",
+          "url": "https://hidalgo.quadratin.com.mx/sucesos/colapsa-carretera-mexico-queretaro-en-tepeji-por-incendio-de-remolque/",
+          "dot_color": "#2980b9",
+          "badge": "badge-carga",
+          "badge_txt": "CARGA VEHICULAR",
+          "lat": 20.1,
+          "lon": -99.5
         }
       ]
     }
   ],
-  "para_mapa": []
+  "para_mapa": [
+    {
+      "id": "b21b82c1",
+      "tipo": "cierre_parcial",
+      "ruta": "Provoca tráiler en llamas filas kilométricas en la México -Querétaro…",
+      "descripcion": "Provoca tráiler en llamas filas kilométricas en la México -Querétaro. Incendio en caja con catálogos cerca de caseta de Tepotzotlán obligó al cierre en la madrugada; ya hay dos carriles habilitados",
+      "fecha": "17 diciembre 2026 · 09:37 CST",
+      "fuente": "Quadratin EdoMex",
+      "url": "https://edomex.quadratin.com.mx/provoca-trailer-en-llamas-filas-kilometricas-en-la-mexico-queretaro/",
+      "dot_color": "#e67e22",
+      "badge_txt": "CIERRE PARCIAL",
+      "lat": 20.1,
+      "lon": -99.5
+    },
+    {
+      "id": "540b33f9",
+      "tipo": "cierre_parcial",
+      "ruta": "carretera Tula-San Marcos",
+      "descripcion": "Camioneta se estrella contra local en la carretera Tula-San Marcos. TULA DE ALLENDE, Hgo., 17 de diciembre de 2026.- Una camioneta particular se impactó contra la barda de un establecimiento comercial y la derribó por completo, la mañana de este jueves, sobre la carretera Tula-San Marcos, casi frente a una sucursal de Farmacias Similares. De acuerdo con vecinos, el accidente ocurrió prácticamente al mismo tiempo […] The post Camioneta se estrella contra local en la carretera Tula-San Marcos appe",
+      "fecha": "17 diciembre 2026 · 09:34 CST",
+      "fuente": "Quadratin Hidalgo",
+      "url": "https://hidalgo.quadratin.com.mx/sucesos/camioneta-se-estrella-contra-local-en-la-carretera-tula-san-marcos/",
+      "dot_color": "#e67e22",
+      "badge_txt": "CIERRE PARCIAL",
+      "lat": 20.11,
+      "lon": -98.73
+    },
+    {
+      "id": "7e4a1846",
+      "tipo": "carga_vehicular",
+      "ruta": "carretera México-Querétaro en Tepeji por incendio de remolque",
+      "descripcion": "Colapsa carretera México-Querétaro en Tepeji por incendio de remolque. TEPOTZOTLÁN, Edomex., 17 de diciembre de 2026.- Un remolque se incendió durante la madrugada de este jueves sobre la autopista México-Querétaro, a la altura del kilómetro 44, con dirección a la Ciudad de México, lo que provocó el cierre temporal de la circulación. La emergencia movilizó a los servicios de emergencia, cuyos elementos realizaron las […] The post Colapsa carretera México-Querétaro en Tepeji por incendio de remol",
+      "fecha": "17 diciembre 2026 · 08:38 CST",
+      "fuente": "Quadratin Hidalgo",
+      "url": "https://hidalgo.quadratin.com.mx/sucesos/colapsa-carretera-mexico-queretaro-en-tepeji-por-incendio-de-remolque/",
+      "dot_color": "#2980b9",
+      "badge_txt": "CARGA VEHICULAR",
+      "lat": 20.1,
+      "lon": -99.5
+    },
+    {
+      "id": "92cddb2a",
+      "tipo": "bloqueo",
+      "ruta": "Reactivan corte y venta de aguacate en Michoacán https://www.jornada.com.mx/2026/12/17/estados/024n1est?partner=rss Morelia,…",
+      "descripcion": "Reactivan corte y venta de aguacate en Michoacán\nhttps://www.jornada.com.mx/2026/12/17/estados/024n1est?partner=rss\n\nMorelia, Mich., La cadena productiva de aguacate en Michoacán se reactivó ayer luego de que autoridades estatales y federales dialogaron con los grupos de agricultores que en los últimos días pararon labores y mantuvieron bloqueos en distintos tramos carreteros para exigir mejores condiciones de comercialización del fruto.",
+      "fecha": "17 diciembre 2026 · 07:58 CST",
+      "fuente": "Telegram @NOTMEX",
+      "url": "https://t.me/NOTMEX/187867",
+      "dot_color": "#8e44ad",
+      "badge_txt": "BLOQUEO",
+      "lat": 19.7,
+      "lon": -101.19
+    },
+    {
+      "id": "feff4ebd",
+      "tipo": "cierre_parcial",
+      "ruta": "Autopista México-Puebla y Libramiento Cuernavaca - Eje Central",
+      "descripcion": "Carreteras hoy: cierre de carriles por accidentes en la Autopista México-Puebla y Libramiento Cuernavaca - Eje Central. Carreteras hoy: cierre de carriles por accidentes en la Autopista México-Puebla y Libramiento Cuernavaca Eje Central",
+      "fecha": "17 diciembre 2026 · 07:21 CST",
+      "fuente": "Eje Central",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQbXFEdk9UNi1iWXBDRjJnZkotbVRiby1WRkZnVGlKdTdPeXFiME00SFhucUZZS3pucHlBcGpZbGZCNXZOd2xwWlZ1SDlseDNzVGJsN3hqMTJacE5QYjJJbFhCcWl0aXQtMUhLLVdpU3Jxc1dRX2thRU1WMFphdEJ6T3paa0JCYWNURENZamc4eXlGNkdJZldsWjNoR1RJbS1BUUpuQUtoTnRQQXpjSUVabXdaZTl0c2tCb2xwNXhScU5lWUNseGcwZFp0aE9SZ05tc21id195MzgtQzdSRFE?oc=5",
+      "dot_color": "#e67e22",
+      "badge_txt": "CIERRE PARCIAL",
+      "lat": 19.35,
+      "lon": -98.4
+    },
+    {
+      "id": "78e792d6",
+      "tipo": "bloqueo",
+      "ruta": "Reactivan corte y venta de aguacate en Michoacán…",
+      "descripcion": "Reactivan corte y venta de aguacate en Michoacán. Morelia, Mich., La cadena productiva de aguacate en Michoacán se reactivó ayer luego de que autoridades estatales y federales dialogaron con los grupos de agricultores que en los últimos días pararon labores y mantuvieron bloqueos en distintos tramos carreteros para exigir mejores condiciones de comercialización del fruto.",
+      "fecha": "17 diciembre 2026 · 03:32 CST",
+      "fuente": "La Jornada Estados",
+      "url": "https://www.jornada.com.mx/2026/12/17/estados/024n1est?partner=rss",
+      "dot_color": "#8e44ad",
+      "badge_txt": "BLOQUEO",
+      "lat": 19.7,
+      "lon": -101.19
+    }
+  ]
 }
