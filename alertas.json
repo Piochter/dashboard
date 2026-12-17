@@ -1,11 +1,10 @@
 {
-  "ultima_actualizacion": "2026-12-16T17:34:54.432673-06:00",
-  "ultima_actualizacion_legible": "16 de diciembre de 2026 · 17:34 CST",
-  "total": 2,
+  "ultima_actualizacion": "2026-12-16T21:32:29.747484-06:00",
+  "ultima_actualizacion_legible": "16 de diciembre de 2026 · 21:32 CST",
+  "total": 1,
   "ventana": "ultimos 720 minutos",
   "fuentes": [
-    "Medios nacionales",
-    "Telegram"
+    "Medios nacionales"
   ],
   "grupos": [
     {
@@ -32,31 +31,6 @@
           "lon": -98.2
         }
       ]
-    },
-    {
-      "tipo": "cierre_parcial",
-      "color": "amarillo",
-      "icono": "🟡",
-      "label": "CIERRE PARCIAL / ACCIDENTES",
-      "col2": true,
-      "alertas": [
-        {
-          "id": "8af17761",
-          "tipo": "cierre_parcial",
-          "ruta": "⚠️Caída de árbol y ch0qu3 en la #México-#Toluca complican la…",
-          "descripcion": "⚠️Caída de árbol y ch0qu3 en la #México-#Toluca complican la circulación 👇\n\nhttps://lajornadaestadodemexico.com/caida-de-arbol-y-choque-en-la-mexico-toluca/",
-          "recomendacion": "",
-          "fecha": "16 diciembre 2026 · 08:12 CST",
-          "fecha_iso": "2026-12-16T08:12:00-06:00",
-          "fuente": "Telegram @jornadaedomex",
-          "url": "https://t.me/jornadaedomex/12898",
-          "dot_color": "#e67e22",
-          "badge": "badge-cierre-parcial",
-          "badge_txt": "CIERRE PARCIAL",
-          "lat": 19.29,
-          "lon": -99.66
-        }
-      ]
     }
   ],
   "para_mapa": [
@@ -72,19 +46,6 @@
       "badge_txt": "ROBO",
       "lat": 19.04,
       "lon": -98.2
-    },
-    {
-      "id": "8af17761",
-      "tipo": "cierre_parcial",
-      "ruta": "⚠️Caída de árbol y ch0qu3 en la #México-#Toluca complican la…",
-      "descripcion": "⚠️Caída de árbol y ch0qu3 en la #México-#Toluca complican la circulación 👇\n\nhttps://lajornadaestadodemexico.com/caida-de-arbol-y-choque-en-la-mexico-toluca/",
-      "fecha": "16 diciembre 2026 · 08:12 CST",
-      "fuente": "Telegram @jornadaedomex",
-      "url": "https://t.me/jornadaedomex/12898",
-      "dot_color": "#e67e22",
-      "badge_txt": "CIERRE PARCIAL",
-      "lat": 19.29,
-      "lon": -99.66
     }
   ]
 }
