@@ -1,12 +1,10 @@
 {
-  "ultima_actualizacion": "2026-12-17T14:53:25.481142-06:00",
-  "ultima_actualizacion_legible": "17 de diciembre de 2026 · 14:53 CST",
-  "total": 10,
+  "ultima_actualizacion": "2026-12-17T18:02:47.526120-06:00",
+  "ultima_actualizacion_legible": "17 de diciembre de 2026 · 18:02 CST",
+  "total": 7,
   "ventana": "ultimos 720 minutos",
   "fuentes": [
     "Google News",
-    "Medios nacionales",
-    "Medios regionales",
     "Quadratin + regionales",
     "Telegram"
   ],
@@ -74,22 +72,6 @@
           "badge_txt": "BLOQUEO",
           "lat": 19.7,
           "lon": -101.19
-        },
-        {
-          "id": "78e792d6",
-          "tipo": "bloqueo",
-          "ruta": "Reactivan corte y venta de aguacate en Michoacán…",
-          "descripcion": "Reactivan corte y venta de aguacate en Michoacán. Morelia, Mich., La cadena productiva de aguacate en Michoacán se reactivó ayer luego de que autoridades estatales y federales dialogaron con los grupos de agricultores que en los últimos días pararon labores y mantuvieron bloqueos en distintos tramos carreteros para exigir mejores condiciones de comercialización del fruto.",
-          "recomendacion": "",
-          "fecha": "17 diciembre 2026 · 03:32 CST",
-          "fecha_iso": "2026-12-17T03:32:00-06:00",
-          "fuente": "La Jornada Estados",
-          "url": "https://www.jornada.com.mx/2026/12/17/estados/024n1est?partner=rss",
-          "dot_color": "#8e44ad",
-          "badge": "badge-bloqueo",
-          "badge_txt": "BLOQUEO",
-          "lat": 19.7,
-          "lon": -101.19
         }
       ]
     },
@@ -100,6 +82,22 @@
       "label": "CIERRE PARCIAL / ACCIDENTES",
       "col2": true,
       "alertas": [
+        {
+          "id": "98616a59",
+          "tipo": "cierre_parcial",
+          "ruta": "Provoca tráiler en llamas filas kilométricas en la México -Querétaro…",
+          "descripcion": "Provoca tráiler en llamas filas kilométricas en la México -Querétaro. Falla mecánica habría provocado incendio The post Provoca tráiler en llamas filas kilométricas en la México -Querétaro appeared first on Quadratin Querétaro.",
+          "recomendacion": "",
+          "fecha": "17 diciembre 2026 · 16:30 CST",
+          "fecha_iso": "2026-12-17T16:30:00-06:00",
+          "fuente": "Quadratin Queretaro",
+          "url": "https://queretaro.quadratin.com.mx/provoca-trailer-en-llamas-filas-kilometricas-en-la-mexico-queretaro/",
+          "dot_color": "#e67e22",
+          "badge": "badge-cierre-parcial",
+          "badge_txt": "CIERRE PARCIAL",
+          "lat": 20.1,
+          "lon": -99.5
+        },
         {
           "id": "eadff1dd",
           "tipo": "cierre_parcial",
@@ -133,36 +131,6 @@
           "lon": -99.5
         },
         {
-          "id": "681cb664",
-          "tipo": "cierre_parcial",
-          "ruta": "Accidente en León entre tráiler y auto deja un muerto…",
-          "descripcion": "Accidente en León entre tráiler y auto deja un muerto y dos heridos. Un choque entre un tráiler y un Versa frente al Parque Metropolitano dejó un muerto y dos heridos.",
-          "recomendacion": "",
-          "fecha": "17 diciembre 2026 · 12:44 CST",
-          "fecha_iso": "2026-12-17T12:44:00-06:00",
-          "fuente": "AM Guanajuato",
-          "url": "https://www.am.com.mx/leon/2026/12/17/accidente-en-leon-entre-trailer-y-auto-deja-un-muerto-y-dos-heridos-1878438.html",
-          "dot_color": "#e67e22",
-          "badge": "badge-cierre-parcial",
-          "badge_txt": "CIERRE PARCIAL"
-        },
-        {
-          "id": "540b33f9",
-          "tipo": "cierre_parcial",
-          "ruta": "carretera Tula-San Marcos",
-          "descripcion": "Camioneta se estrella contra local en la carretera Tula-San Marcos. TULA DE ALLENDE, Hgo., 17 de diciembre de 2026.- Una camioneta particular se impactó contra la barda de un establecimiento comercial y la derribó por completo, la mañana de este jueves, sobre la carretera Tula-San Marcos, casi frente a una sucursal de Farmacias Similares. De acuerdo con vecinos, el accidente ocurrió prácticamente al mismo tiempo […] The post Camioneta se estrella contra local en la carretera Tula-San Marcos appe",
-          "recomendacion": "",
-          "fecha": "17 diciembre 2026 · 09:34 CST",
-          "fecha_iso": "2026-12-17T09:34:00-06:00",
-          "fuente": "Quadratin Hidalgo",
-          "url": "https://hidalgo.quadratin.com.mx/sucesos/camioneta-se-estrella-contra-local-en-la-carretera-tula-san-marcos/",
-          "dot_color": "#e67e22",
-          "badge": "badge-cierre-parcial",
-          "badge_txt": "CIERRE PARCIAL",
-          "lat": 20.11,
-          "lon": -98.73
-        },
-        {
           "id": "feff4ebd",
           "tipo": "cierre_parcial",
           "ruta": "Autopista México-Puebla y Libramiento Cuernavaca - Eje Central",
@@ -179,34 +147,22 @@
           "lon": -98.4
         }
       ]
-    },
-    {
-      "tipo": "carga_vehicular",
-      "color": "azul",
-      "icono": "🚗",
-      "label": "CARGA VEHICULAR",
-      "col2": true,
-      "alertas": [
-        {
-          "id": "7e4a1846",
-          "tipo": "carga_vehicular",
-          "ruta": "carretera México-Querétaro en Tepeji por incendio de remolque",
-          "descripcion": "Colapsa carretera México-Querétaro en Tepeji por incendio de remolque. TEPOTZOTLÁN, Edomex., 17 de diciembre de 2026.- Un remolque se incendió durante la madrugada de este jueves sobre la autopista México-Querétaro, a la altura del kilómetro 44, con dirección a la Ciudad de México, lo que provocó el cierre temporal de la circulación. La emergencia movilizó a los servicios de emergencia, cuyos elementos realizaron las […] The post Colapsa carretera México-Querétaro en Tepeji por incendio de remol",
-          "recomendacion": "",
-          "fecha": "17 diciembre 2026 · 08:38 CST",
-          "fecha_iso": "2026-12-17T08:38:00-06:00",
-          "fuente": "Quadratin Hidalgo",
-          "url": "https://hidalgo.quadratin.com.mx/sucesos/colapsa-carretera-mexico-queretaro-en-tepeji-por-incendio-de-remolque/",
-          "dot_color": "#2980b9",
-          "badge": "badge-carga",
-          "badge_txt": "CARGA VEHICULAR",
-          "lat": 20.1,
-          "lon": -99.5
-        }
-      ]
     }
   ],
   "para_mapa": [
+    {
+      "id": "98616a59",
+      "tipo": "cierre_parcial",
+      "ruta": "Provoca tráiler en llamas filas kilométricas en la México -Querétaro…",
+      "descripcion": "Provoca tráiler en llamas filas kilométricas en la México -Querétaro. Falla mecánica habría provocado incendio The post Provoca tráiler en llamas filas kilométricas en la México -Querétaro appeared first on Quadratin Querétaro.",
+      "fecha": "17 diciembre 2026 · 16:30 CST",
+      "fuente": "Quadratin Queretaro",
+      "url": "https://queretaro.quadratin.com.mx/provoca-trailer-en-llamas-filas-kilometricas-en-la-mexico-queretaro/",
+      "dot_color": "#e67e22",
+      "badge_txt": "CIERRE PARCIAL",
+      "lat": 20.1,
+      "lon": -99.5
+    },
     {
       "id": "eadff1dd",
       "tipo": "cierre_parcial",
@@ -260,32 +216,6 @@
       "lon": -99.13
     },
     {
-      "id": "540b33f9",
-      "tipo": "cierre_parcial",
-      "ruta": "carretera Tula-San Marcos",
-      "descripcion": "Camioneta se estrella contra local en la carretera Tula-San Marcos. TULA DE ALLENDE, Hgo., 17 de diciembre de 2026.- Una camioneta particular se impactó contra la barda de un establecimiento comercial y la derribó por completo, la mañana de este jueves, sobre la carretera Tula-San Marcos, casi frente a una sucursal de Farmacias Similares. De acuerdo con vecinos, el accidente ocurrió prácticamente al mismo tiempo […] The post Camioneta se estrella contra local en la carretera Tula-San Marcos appe",
-      "fecha": "17 diciembre 2026 · 09:34 CST",
-      "fuente": "Quadratin Hidalgo",
-      "url": "https://hidalgo.quadratin.com.mx/sucesos/camioneta-se-estrella-contra-local-en-la-carretera-tula-san-marcos/",
-      "dot_color": "#e67e22",
-      "badge_txt": "CIERRE PARCIAL",
-      "lat": 20.11,
-      "lon": -98.73
-    },
-    {
-      "id": "7e4a1846",
-      "tipo": "carga_vehicular",
-      "ruta": "carretera México-Querétaro en Tepeji por incendio de remolque",
-      "descripcion": "Colapsa carretera México-Querétaro en Tepeji por incendio de remolque. TEPOTZOTLÁN, Edomex., 17 de diciembre de 2026.- Un remolque se incendió durante la madrugada de este jueves sobre la autopista México-Querétaro, a la altura del kilómetro 44, con dirección a la Ciudad de México, lo que provocó el cierre temporal de la circulación. La emergencia movilizó a los servicios de emergencia, cuyos elementos realizaron las […] The post Colapsa carretera México-Querétaro en Tepeji por incendio de remol",
-      "fecha": "17 diciembre 2026 · 08:38 CST",
-      "fuente": "Quadratin Hidalgo",
-      "url": "https://hidalgo.quadratin.com.mx/sucesos/colapsa-carretera-mexico-queretaro-en-tepeji-por-incendio-de-remolque/",
-      "dot_color": "#2980b9",
-      "badge_txt": "CARGA VEHICULAR",
-      "lat": 20.1,
-      "lon": -99.5
-    },
-    {
       "id": "92cddb2a",
       "tipo": "bloqueo",
       "ruta": "Reactivan corte y venta de aguacate en Michoacán https://www.jornada.com.mx/2026/12/17/estados/024n1est?partner=rss Morelia,…",
@@ -310,19 +240,6 @@
       "badge_txt": "CIERRE PARCIAL",
       "lat": 19.35,
       "lon": -98.4
-    },
-    {
-      "id": "78e792d6",
-      "tipo": "bloqueo",
-      "ruta": "Reactivan corte y venta de aguacate en Michoacán…",
-      "descripcion": "Reactivan corte y venta de aguacate en Michoacán. Morelia, Mich., La cadena productiva de aguacate en Michoacán se reactivó ayer luego de que autoridades estatales y federales dialogaron con los grupos de agricultores que en los últimos días pararon labores y mantuvieron bloqueos en distintos tramos carreteros para exigir mejores condiciones de comercialización del fruto.",
-      "fecha": "17 diciembre 2026 · 03:32 CST",
-      "fuente": "La Jornada Estados",
-      "url": "https://www.jornada.com.mx/2026/12/17/estados/024n1est?partner=rss",
-      "dot_color": "#8e44ad",
-      "badge_txt": "BLOQUEO",
-      "lat": 19.7,
-      "lon": -101.19
     }
   ]
 }
