@@ -1,12 +1,38 @@
 {
-  "ultima_actualizacion": "2026-12-18T05:16:06.341183-06:00",
-  "ultima_actualizacion_legible": "18 de diciembre de 2026 · 05:16 CST",
-  "total": 1,
+  "ultima_actualizacion": "2026-12-18T10:48:03.037332-06:00",
+  "ultima_actualizacion_legible": "18 de diciembre de 2026 · 10:48 CST",
+  "total": 2,
   "ventana": "ultimos 720 minutos",
   "fuentes": [
-    "Google News"
+    "Quadratin + regionales",
+    "Telegram"
   ],
   "grupos": [
+    {
+      "tipo": "cierre_total",
+      "color": "rojo",
+      "icono": "🔴",
+      "label": "CIERRE TOTAL",
+      "col2": false,
+      "alertas": [
+        {
+          "id": "6ea2e8c9",
+          "tipo": "cierre_total",
+          "ruta": "🚨🚧 Accid3nt3 de tráiler provoca cierre total en el #ArcoNorte…",
+          "descripcion": "🚨🚧 Accid3nt3 de tráiler provoca cierre total en el #ArcoNorte rumbo a #Atlacomulco \n\nhttps://lajornadaestadodemexico.com/accidente-trailer-cierre-arco-norte-atlacomulco/",
+          "recomendacion": "",
+          "fecha": "18 diciembre 2026 · 08:39 CST",
+          "fecha_iso": "2026-12-18T08:39:00-06:00",
+          "fuente": "Telegram @jornadaedomex",
+          "url": "https://t.me/jornadaedomex/12917",
+          "dot_color": "#e74c3c",
+          "badge": "badge-cierre-total",
+          "badge_txt": "CIERRE TOTAL",
+          "lat": 19.8,
+          "lon": -99.1
+        }
+      ]
+    },
     {
       "tipo": "cierre_parcial",
       "color": "amarillo",
@@ -15,37 +41,50 @@
       "col2": true,
       "alertas": [
         {
-          "id": "9ea70d2c",
+          "id": "6226d2e5",
           "tipo": "cierre_parcial",
-          "ruta": "Carreteras EN VIVO HOY: Pipa se incendia en Zacatecas y…",
-          "descripcion": "Carreteras EN VIVO HOY: Pipa se incendia en Zacatecas y otros accidentes en autopistas este 17 de diciembre 2026 - TV Azteca. Carreteras EN VIVO HOY: Pipa se incendia en Zacatecas y otros accidentes en autopistas este 17 de diciembre 2026 TV Azteca",
+          "ruta": "carretera Villahermosa-Frontera",
+          "descripcion": "Un peligro para automovilistas, tramo de carretera Villahermosa-Frontera. FRONTERA, Tab., 18 de diciembre de 2026.- En un peligro para automovilistas, que podría derivar en accidentes graves, se ha convertido de nueva cuenta la carretera Villahermosa-Frontera a la altura del tramo conocido como El Vado, que se ubica entre la entrada del poblado Simón Sarlat y el puente El Guao, en el municipio de […]",
           "recomendacion": "",
-          "fecha": "17 diciembre 2026 · 17:47 CST",
-          "fecha_iso": "2026-12-17T17:47:00-06:00",
-          "fuente": "TV Azteca",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbXM0ZkdnYlJ1Rno0N1ZWOFRZMEV4YlE0Y3pldy1Xb0UxZlcyenBDdk8tZlViSHR2Tm9WaXh1ZFd1NXZqTTFIelYwTVJuMjhBbGotTnVzaTNNRVNsWVBnTVJnY0tFUEpwR3JOYmxQbUYyX1lrYUZHbkU5dUw2VTVXa2FlTE9GWE9uTUZGSzY0S0lCVVo1V1R2UmUyNUpMZmlHVS1lMHBYZ2FlaUxjdElEcHZOaWpjZw?oc=5",
+          "fecha": "18 diciembre 2026 · 09:00 CST",
+          "fecha_iso": "2026-12-18T09:00:00-06:00",
+          "fuente": "Quadratin Tabasco",
+          "url": "https://tabasco.quadratin.com.mx/municipios/un-peligro-para-automovilistas-tramo-de-carretera-villahermosa-frontera/",
           "dot_color": "#e67e22",
           "badge": "badge-cierre-parcial",
           "badge_txt": "CIERRE PARCIAL",
-          "lat": 22.77,
-          "lon": -102.58
+          "lat": 17.99,
+          "lon": -92.93
         }
       ]
     }
   ],
   "para_mapa": [
     {
-      "id": "9ea70d2c",
+      "id": "6226d2e5",
       "tipo": "cierre_parcial",
-      "ruta": "Carreteras EN VIVO HOY: Pipa se incendia en Zacatecas y…",
-      "descripcion": "Carreteras EN VIVO HOY: Pipa se incendia en Zacatecas y otros accidentes en autopistas este 17 de diciembre 2026 - TV Azteca. Carreteras EN VIVO HOY: Pipa se incendia en Zacatecas y otros accidentes en autopistas este 17 de diciembre 2026 TV Azteca",
-      "fecha": "17 diciembre 2026 · 17:47 CST",
-      "fuente": "TV Azteca",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbXM0ZkdnYlJ1Rno0N1ZWOFRZMEV4YlE0Y3pldy1Xb0UxZlcyenBDdk8tZlViSHR2Tm9WaXh1ZFd1NXZqTTFIelYwTVJuMjhBbGotTnVzaTNNRVNsWVBnTVJnY0tFUEpwR3JOYmxQbUYyX1lrYUZHbkU5dUw2VTVXa2FlTE9GWE9uTUZGSzY0S0lCVVo1V1R2UmUyNUpMZmlHVS1lMHBYZ2FlaUxjdElEcHZOaWpjZw?oc=5",
+      "ruta": "carretera Villahermosa-Frontera",
+      "descripcion": "Un peligro para automovilistas, tramo de carretera Villahermosa-Frontera. FRONTERA, Tab., 18 de diciembre de 2026.- En un peligro para automovilistas, que podría derivar en accidentes graves, se ha convertido de nueva cuenta la carretera Villahermosa-Frontera a la altura del tramo conocido como El Vado, que se ubica entre la entrada del poblado Simón Sarlat y el puente El Guao, en el municipio de […]",
+      "fecha": "18 diciembre 2026 · 09:00 CST",
+      "fuente": "Quadratin Tabasco",
+      "url": "https://tabasco.quadratin.com.mx/municipios/un-peligro-para-automovilistas-tramo-de-carretera-villahermosa-frontera/",
       "dot_color": "#e67e22",
       "badge_txt": "CIERRE PARCIAL",
-      "lat": 22.77,
-      "lon": -102.58
+      "lat": 17.99,
+      "lon": -92.93
+    },
+    {
+      "id": "6ea2e8c9",
+      "tipo": "cierre_total",
+      "ruta": "🚨🚧 Accid3nt3 de tráiler provoca cierre total en el #ArcoNorte…",
+      "descripcion": "🚨🚧 Accid3nt3 de tráiler provoca cierre total en el #ArcoNorte rumbo a #Atlacomulco \n\nhttps://lajornadaestadodemexico.com/accidente-trailer-cierre-arco-norte-atlacomulco/",
+      "fecha": "18 diciembre 2026 · 08:39 CST",
+      "fuente": "Telegram @jornadaedomex",
+      "url": "https://t.me/jornadaedomex/12917",
+      "dot_color": "#e74c3c",
+      "badge_txt": "CIERRE TOTAL",
+      "lat": 19.8,
+      "lon": -99.1
     }
   ]
 }
