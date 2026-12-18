@@ -1,40 +1,12 @@
 {
-  "ultima_actualizacion": "2026-12-17T23:12:05.756418-06:00",
-  "ultima_actualizacion_legible": "17 de diciembre de 2026 · 23:12 CST",
-  "total": 7,
+  "ultima_actualizacion": "2026-12-18T05:16:06.341183-06:00",
+  "ultima_actualizacion_legible": "18 de diciembre de 2026 · 05:16 CST",
+  "total": 1,
   "ventana": "ultimos 720 minutos",
   "fuentes": [
-    "Google News",
-    "Medios nacionales",
-    "Medios regionales",
-    "Telegram"
+    "Google News"
   ],
   "grupos": [
-    {
-      "tipo": "cierre_total",
-      "color": "rojo",
-      "icono": "🔴",
-      "label": "CIERRE TOTAL",
-      "col2": false,
-      "alertas": [
-        {
-          "id": "99481d37",
-          "tipo": "cierre_total",
-          "ruta": "🚨 Volcadura de camión en la #México-#Toluca genera tráfico rumbo…",
-          "descripcion": "🚨 Volcadura de camión en la #México-#Toluca genera tráfico rumbo a #CDMX \n\nhttps://lajornadaestadodemexico.com/volcadura-de-camion-en-la-mexico-toluca/",
-          "recomendacion": "",
-          "fecha": "17 diciembre 2026 · 13:11 CST",
-          "fecha_iso": "2026-12-17T13:11:00-06:00",
-          "fuente": "Telegram @jornadaedomex",
-          "url": "https://t.me/jornadaedomex/12912",
-          "dot_color": "#e74c3c",
-          "badge": "badge-cierre-total",
-          "badge_txt": "CIERRE TOTAL",
-          "lat": 19.43,
-          "lon": -99.13
-        }
-      ]
-    },
     {
       "tipo": "cierre_parcial",
       "color": "amarillo",
@@ -42,20 +14,6 @@
       "label": "CIERRE PARCIAL / ACCIDENTES",
       "col2": true,
       "alertas": [
-        {
-          "id": "11a40489",
-          "tipo": "cierre_parcial",
-          "ruta": "carretera Purísima-Manuel Doblado",
-          "descripcion": "Muere joven motociclista al chocar con auto en la carretera Purísima-Manuel Doblado. El motociclista fue identificado como Heriberto de 22 años y originario de León; el percance se registró en el acceso a la comunidad El Carmen. Los dos tripulantes del auto fueron trasladados a un hospital.",
-          "recomendacion": "",
-          "fecha": "17 diciembre 2026 · 21:35 CST",
-          "fecha_iso": "2026-12-17T21:35:00-06:00",
-          "fuente": "AM Guanajuato",
-          "url": "https://www.am.com.mx/guanajuato/2026/12/17/muere-joven-motociclista-al-chocar-con-auto-en-la-carretera-purisima-manuel-doblado-1878719.html",
-          "dot_color": "#e67e22",
-          "badge": "badge-cierre-parcial",
-          "badge_txt": "CIERRE PARCIAL"
-        },
         {
           "id": "9ea70d2c",
           "tipo": "cierre_parcial",
@@ -71,95 +29,11 @@
           "badge_txt": "CIERRE PARCIAL",
           "lat": 22.77,
           "lon": -102.58
-        },
-        {
-          "id": "eadff1dd",
-          "tipo": "cierre_parcial",
-          "ruta": "🚧 🔥 Incendio de tractocamión en la #México-#Querétaro provoca más…",
-          "descripcion": "🚧 🔥 Incendio de tractocamión en la #México-#Querétaro provoca más de siete horas de caos vial 😱👇\n\nhttps://lajornadaestadodemexico.com/incendio-de-tractocamion-mexico-queretaro/",
-          "recomendacion": "",
-          "fecha": "17 diciembre 2026 · 13:40 CST",
-          "fecha_iso": "2026-12-17T13:40:00-06:00",
-          "fuente": "Telegram @jornadaedomex",
-          "url": "https://t.me/jornadaedomex/12913",
-          "dot_color": "#e67e22",
-          "badge": "badge-cierre-parcial",
-          "badge_txt": "CIERRE PARCIAL",
-          "lat": 20.1,
-          "lon": -99.5
-        },
-        {
-          "id": "37981564",
-          "tipo": "cierre_parcial",
-          "ruta": "Caos Vial en la México-Querétaro Hoy: Doble Accidente Provoca Largas…",
-          "descripcion": "Caos Vial en la México-Querétaro Hoy: Doble Accidente Provoca Largas Filas de Autos - N+. Caos Vial en la México-Querétaro Hoy: Doble Accidente Provoca Largas Filas de Autos N+",
-          "recomendacion": "",
-          "fecha": "17 diciembre 2026 · 13:11 CST",
-          "fecha_iso": "2026-12-17T13:11:00-06:00",
-          "fuente": "N+",
-          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOZG5YRklRT2J4ZXlsVDJoZ3hGMFlpWFhoaXdBSERnNEFzWkVQME9vMVNpT0JWc3N6cUFORXpORW1vczdkUHNQX3NSZVpfQ2FJNkNwckVaa3IzZEt0bEVQWmFDSTFueHpqa3Q2a1VuMTlhUkdfcWpYSFRjSzlsblczS2Uza01HMUlnWTNWSTcxT2pXMm1NcFQyWjZsdzZBRk5FalczN2RESWpHYmxLMmprU1gxWVJJVnF5bEVBNldJaGoxRFB2NUtlZjQtMHI2Y1VsWldOajhqRlI3emxpM0xTZWFCMWNESjQ?oc=5",
-          "dot_color": "#e67e22",
-          "badge": "badge-cierre-parcial",
-          "badge_txt": "CIERRE PARCIAL",
-          "lat": 20.1,
-          "lon": -99.5
-        },
-        {
-          "id": "3c9b8d95",
-          "tipo": "cierre_parcial",
-          "ruta": "autopista en Nogales afectada por accidente de tráiler hoy 17 de diciembre - La Silla Rota",
-          "descripcion": "Tras 5 horas, abren autopista en Nogales afectada por accidente de tráiler hoy 17 de diciembre - La Silla Rota. Tras 5 horas, abren autopista en Nogales afectada por accidente de tráiler hoy 17 de diciembre La Silla Rota",
-          "recomendacion": "",
-          "fecha": "17 diciembre 2026 · 12:23 CST",
-          "fecha_iso": "2026-12-17T12:23:00-06:00",
-          "fuente": "La Silla Rota",
-          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPaGdQLXBvbkFmUmpvN3dMTThyMTBmUy10NGNGajYyaFktUXdsN2V1Z3p1SGotWmtHaV9HbkRMS1ZraUxhZUowQTI4X0tEVkpsbG83Z2NoQndUdWV6TnNTWUpfOC1HTnZPMTV2MF9HVmtPaDhheS1McmRpWmdXeV80d3ZvOXBNNGdiZ0w5WExUTXR1WXFSZ2RWQ3BKUUY0bFFGOWlSY2xjWDBSQjBOVFdZdWZLMk5HX3RZQmhRQ0dvM2JkZm5kb0Itbk9RTWFma1ZyTnpUVGcycjl2Wm5YOWdUb2RHRUl1eUIwSUhwZA?oc=5",
-          "dot_color": "#e67e22",
-          "badge": "badge-cierre-parcial",
-          "badge_txt": "CIERRE PARCIAL"
-        }
-      ]
-    },
-    {
-      "tipo": "clima",
-      "color": "azul",
-      "icono": "🌧",
-      "label": "ALERTA METEOROLOGICA",
-      "col2": false,
-      "alertas": [
-        {
-          "id": "f14fa2d0",
-          "tipo": "clima",
-          "ruta": "60",
-          "descripcion": "Frente frío 13 llegará a Yucatán con vientos de hasta 60 km/h y oleaje elevado. Protección Civil pronostica lluvias, descenso de temperaturas y cierres de puertos en cuatro municipios costeros",
-          "recomendacion": "",
-          "fecha": "17 diciembre 2026 · 18:10 CST",
-          "fecha_iso": "2026-12-17T18:10:00-06:00",
-          "fuente": "24 Horas",
-          "url": "https://24-horas.mx/estados/frente-frio-13-yucatan-vientos-lluvias-puertos-cerrados/",
-          "dot_color": "#3498db",
-          "badge": "badge-clima",
-          "badge_txt": "ALERTA CLIMA",
-          "lat": 20.97,
-          "lon": -89.62
         }
       ]
     }
   ],
   "para_mapa": [
-    {
-      "id": "f14fa2d0",
-      "tipo": "clima",
-      "ruta": "60",
-      "descripcion": "Frente frío 13 llegará a Yucatán con vientos de hasta 60 km/h y oleaje elevado. Protección Civil pronostica lluvias, descenso de temperaturas y cierres de puertos en cuatro municipios costeros",
-      "fecha": "17 diciembre 2026 · 18:10 CST",
-      "fuente": "24 Horas",
-      "url": "https://24-horas.mx/estados/frente-frio-13-yucatan-vientos-lluvias-puertos-cerrados/",
-      "dot_color": "#3498db",
-      "badge_txt": "ALERTA CLIMA",
-      "lat": 20.97,
-      "lon": -89.62
-    },
     {
       "id": "9ea70d2c",
       "tipo": "cierre_parcial",
@@ -172,45 +46,6 @@
       "badge_txt": "CIERRE PARCIAL",
       "lat": 22.77,
       "lon": -102.58
-    },
-    {
-      "id": "eadff1dd",
-      "tipo": "cierre_parcial",
-      "ruta": "🚧 🔥 Incendio de tractocamión en la #México-#Querétaro provoca más…",
-      "descripcion": "🚧 🔥 Incendio de tractocamión en la #México-#Querétaro provoca más de siete horas de caos vial 😱👇\n\nhttps://lajornadaestadodemexico.com/incendio-de-tractocamion-mexico-queretaro/",
-      "fecha": "17 diciembre 2026 · 13:40 CST",
-      "fuente": "Telegram @jornadaedomex",
-      "url": "https://t.me/jornadaedomex/12913",
-      "dot_color": "#e67e22",
-      "badge_txt": "CIERRE PARCIAL",
-      "lat": 20.1,
-      "lon": -99.5
-    },
-    {
-      "id": "37981564",
-      "tipo": "cierre_parcial",
-      "ruta": "Caos Vial en la México-Querétaro Hoy: Doble Accidente Provoca Largas…",
-      "descripcion": "Caos Vial en la México-Querétaro Hoy: Doble Accidente Provoca Largas Filas de Autos - N+. Caos Vial en la México-Querétaro Hoy: Doble Accidente Provoca Largas Filas de Autos N+",
-      "fecha": "17 diciembre 2026 · 13:11 CST",
-      "fuente": "N+",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOZG5YRklRT2J4ZXlsVDJoZ3hGMFlpWFhoaXdBSERnNEFzWkVQME9vMVNpT0JWc3N6cUFORXpORW1vczdkUHNQX3NSZVpfQ2FJNkNwckVaa3IzZEt0bEVQWmFDSTFueHpqa3Q2a1VuMTlhUkdfcWpYSFRjSzlsblczS2Uza01HMUlnWTNWSTcxT2pXMm1NcFQyWjZsdzZBRk5FalczN2RESWpHYmxLMmprU1gxWVJJVnF5bEVBNldJaGoxRFB2NUtlZjQtMHI2Y1VsWldOajhqRlI3emxpM0xTZWFCMWNESjQ?oc=5",
-      "dot_color": "#e67e22",
-      "badge_txt": "CIERRE PARCIAL",
-      "lat": 20.1,
-      "lon": -99.5
-    },
-    {
-      "id": "99481d37",
-      "tipo": "cierre_total",
-      "ruta": "🚨 Volcadura de camión en la #México-#Toluca genera tráfico rumbo…",
-      "descripcion": "🚨 Volcadura de camión en la #México-#Toluca genera tráfico rumbo a #CDMX \n\nhttps://lajornadaestadodemexico.com/volcadura-de-camion-en-la-mexico-toluca/",
-      "fecha": "17 diciembre 2026 · 13:11 CST",
-      "fuente": "Telegram @jornadaedomex",
-      "url": "https://t.me/jornadaedomex/12912",
-      "dot_color": "#e74c3c",
-      "badge_txt": "CIERRE TOTAL",
-      "lat": 19.43,
-      "lon": -99.13
     }
   ]
 }
