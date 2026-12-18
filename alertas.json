@@ -1,11 +1,12 @@
 {
-  "ultima_actualizacion": "2026-12-17T18:02:47.526120-06:00",
-  "ultima_actualizacion_legible": "17 de diciembre de 2026 · 18:02 CST",
+  "ultima_actualizacion": "2026-12-17T23:12:05.756418-06:00",
+  "ultima_actualizacion_legible": "17 de diciembre de 2026 · 23:12 CST",
   "total": 7,
   "ventana": "ultimos 720 minutos",
   "fuentes": [
     "Google News",
-    "Quadratin + regionales",
+    "Medios nacionales",
+    "Medios regionales",
     "Telegram"
   ],
   "grupos": [
@@ -35,47 +36,6 @@
       ]
     },
     {
-      "tipo": "bloqueo",
-      "color": "rojo",
-      "icono": "⛔",
-      "label": "BLOQUEOS / MANIFESTACIONES",
-      "col2": false,
-      "alertas": [
-        {
-          "id": "fbff381d",
-          "tipo": "bloqueo",
-          "ruta": "Por adeudos, anuncian paro de labores en obras del tren…",
-          "descripcion": "Por adeudos, anuncian paro de labores en obras del tren México–Querétaro. TULA DE ALLENDE, Hgo., 17 de diciembre de 2026.- Una posible paro de labores podría afectar el seguimiento de las obras del tren México–Querétaro en el frente 5, de Tula, luego de que trabajadores anunciaran un paro de labores para este viernes 18 de diciembre, ante presuntos adeudos y pendientes administrativos. La inconformidad corresponde a […] The post Por adeudos, anuncian paro de labores en obras del tren México–Quer",
-          "recomendacion": "",
-          "fecha": "17 diciembre 2026 · 13:35 CST",
-          "fecha_iso": "2026-12-17T13:35:00-06:00",
-          "fuente": "Quadratin Hidalgo",
-          "url": "https://hidalgo.quadratin.com.mx/municipios/por-adeudos-anuncian-paro-de-labores-en-obras-del-tren-mexico-queretaro/",
-          "dot_color": "#8e44ad",
-          "badge": "badge-bloqueo",
-          "badge_txt": "BLOQUEO",
-          "lat": 20.1,
-          "lon": -99.5
-        },
-        {
-          "id": "92cddb2a",
-          "tipo": "bloqueo",
-          "ruta": "Reactivan corte y venta de aguacate en Michoacán https://www.jornada.com.mx/2026/12/17/estados/024n1est?partner=rss Morelia,…",
-          "descripcion": "Reactivan corte y venta de aguacate en Michoacán\nhttps://www.jornada.com.mx/2026/12/17/estados/024n1est?partner=rss\n\nMorelia, Mich., La cadena productiva de aguacate en Michoacán se reactivó ayer luego de que autoridades estatales y federales dialogaron con los grupos de agricultores que en los últimos días pararon labores y mantuvieron bloqueos en distintos tramos carreteros para exigir mejores condiciones de comercialización del fruto.",
-          "recomendacion": "",
-          "fecha": "17 diciembre 2026 · 07:58 CST",
-          "fecha_iso": "2026-12-17T07:58:00-06:00",
-          "fuente": "Telegram @NOTMEX",
-          "url": "https://t.me/NOTMEX/187867",
-          "dot_color": "#8e44ad",
-          "badge": "badge-bloqueo",
-          "badge_txt": "BLOQUEO",
-          "lat": 19.7,
-          "lon": -101.19
-        }
-      ]
-    },
-    {
       "tipo": "cierre_parcial",
       "color": "amarillo",
       "icono": "🟡",
@@ -83,20 +43,34 @@
       "col2": true,
       "alertas": [
         {
-          "id": "98616a59",
+          "id": "11a40489",
           "tipo": "cierre_parcial",
-          "ruta": "Provoca tráiler en llamas filas kilométricas en la México -Querétaro…",
-          "descripcion": "Provoca tráiler en llamas filas kilométricas en la México -Querétaro. Falla mecánica habría provocado incendio The post Provoca tráiler en llamas filas kilométricas en la México -Querétaro appeared first on Quadratin Querétaro.",
+          "ruta": "carretera Purísima-Manuel Doblado",
+          "descripcion": "Muere joven motociclista al chocar con auto en la carretera Purísima-Manuel Doblado. El motociclista fue identificado como Heriberto de 22 años y originario de León; el percance se registró en el acceso a la comunidad El Carmen. Los dos tripulantes del auto fueron trasladados a un hospital.",
           "recomendacion": "",
-          "fecha": "17 diciembre 2026 · 16:30 CST",
-          "fecha_iso": "2026-12-17T16:30:00-06:00",
-          "fuente": "Quadratin Queretaro",
-          "url": "https://queretaro.quadratin.com.mx/provoca-trailer-en-llamas-filas-kilometricas-en-la-mexico-queretaro/",
+          "fecha": "17 diciembre 2026 · 21:35 CST",
+          "fecha_iso": "2026-12-17T21:35:00-06:00",
+          "fuente": "AM Guanajuato",
+          "url": "https://www.am.com.mx/guanajuato/2026/12/17/muere-joven-motociclista-al-chocar-con-auto-en-la-carretera-purisima-manuel-doblado-1878719.html",
+          "dot_color": "#e67e22",
+          "badge": "badge-cierre-parcial",
+          "badge_txt": "CIERRE PARCIAL"
+        },
+        {
+          "id": "9ea70d2c",
+          "tipo": "cierre_parcial",
+          "ruta": "Carreteras EN VIVO HOY: Pipa se incendia en Zacatecas y…",
+          "descripcion": "Carreteras EN VIVO HOY: Pipa se incendia en Zacatecas y otros accidentes en autopistas este 17 de diciembre 2026 - TV Azteca. Carreteras EN VIVO HOY: Pipa se incendia en Zacatecas y otros accidentes en autopistas este 17 de diciembre 2026 TV Azteca",
+          "recomendacion": "",
+          "fecha": "17 diciembre 2026 · 17:47 CST",
+          "fecha_iso": "2026-12-17T17:47:00-06:00",
+          "fuente": "TV Azteca",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbXM0ZkdnYlJ1Rno0N1ZWOFRZMEV4YlE0Y3pldy1Xb0UxZlcyenBDdk8tZlViSHR2Tm9WaXh1ZFd1NXZqTTFIelYwTVJuMjhBbGotTnVzaTNNRVNsWVBnTVJnY0tFUEpwR3JOYmxQbUYyX1lrYUZHbkU5dUw2VTVXa2FlTE9GWE9uTUZGSzY0S0lCVVo1V1R2UmUyNUpMZmlHVS1lMHBYZ2FlaUxjdElEcHZOaWpjZw?oc=5",
           "dot_color": "#e67e22",
           "badge": "badge-cierre-parcial",
           "badge_txt": "CIERRE PARCIAL",
-          "lat": 20.1,
-          "lon": -99.5
+          "lat": 22.77,
+          "lon": -102.58
         },
         {
           "id": "eadff1dd",
@@ -131,37 +105,73 @@
           "lon": -99.5
         },
         {
-          "id": "feff4ebd",
+          "id": "3c9b8d95",
           "tipo": "cierre_parcial",
-          "ruta": "Autopista México-Puebla y Libramiento Cuernavaca - Eje Central",
-          "descripcion": "Carreteras hoy: cierre de carriles por accidentes en la Autopista México-Puebla y Libramiento Cuernavaca - Eje Central. Carreteras hoy: cierre de carriles por accidentes en la Autopista México-Puebla y Libramiento Cuernavaca Eje Central",
+          "ruta": "autopista en Nogales afectada por accidente de tráiler hoy 17 de diciembre - La Silla Rota",
+          "descripcion": "Tras 5 horas, abren autopista en Nogales afectada por accidente de tráiler hoy 17 de diciembre - La Silla Rota. Tras 5 horas, abren autopista en Nogales afectada por accidente de tráiler hoy 17 de diciembre La Silla Rota",
           "recomendacion": "",
-          "fecha": "17 diciembre 2026 · 07:21 CST",
-          "fecha_iso": "2026-12-17T07:21:00-06:00",
-          "fuente": "Eje Central",
-          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQbXFEdk9UNi1iWXBDRjJnZkotbVRiby1WRkZnVGlKdTdPeXFiME00SFhucUZZS3pucHlBcGpZbGZCNXZOd2xwWlZ1SDlseDNzVGJsN3hqMTJacE5QYjJJbFhCcWl0aXQtMUhLLVdpU3Jxc1dRX2thRU1WMFphdEJ6T3paa0JCYWNURENZamc4eXlGNkdJZldsWjNoR1RJbS1BUUpuQUtoTnRQQXpjSUVabXdaZTl0c2tCb2xwNXhScU5lWUNseGcwZFp0aE9SZ05tc21id195MzgtQzdSRFE?oc=5",
+          "fecha": "17 diciembre 2026 · 12:23 CST",
+          "fecha_iso": "2026-12-17T12:23:00-06:00",
+          "fuente": "La Silla Rota",
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPaGdQLXBvbkFmUmpvN3dMTThyMTBmUy10NGNGajYyaFktUXdsN2V1Z3p1SGotWmtHaV9HbkRMS1ZraUxhZUowQTI4X0tEVkpsbG83Z2NoQndUdWV6TnNTWUpfOC1HTnZPMTV2MF9HVmtPaDhheS1McmRpWmdXeV80d3ZvOXBNNGdiZ0w5WExUTXR1WXFSZ2RWQ3BKUUY0bFFGOWlSY2xjWDBSQjBOVFdZdWZLMk5HX3RZQmhRQ0dvM2JkZm5kb0Itbk9RTWFma1ZyTnpUVGcycjl2Wm5YOWdUb2RHRUl1eUIwSUhwZA?oc=5",
           "dot_color": "#e67e22",
           "badge": "badge-cierre-parcial",
-          "badge_txt": "CIERRE PARCIAL",
-          "lat": 19.35,
-          "lon": -98.4
+          "badge_txt": "CIERRE PARCIAL"
+        }
+      ]
+    },
+    {
+      "tipo": "clima",
+      "color": "azul",
+      "icono": "🌧",
+      "label": "ALERTA METEOROLOGICA",
+      "col2": false,
+      "alertas": [
+        {
+          "id": "f14fa2d0",
+          "tipo": "clima",
+          "ruta": "60",
+          "descripcion": "Frente frío 13 llegará a Yucatán con vientos de hasta 60 km/h y oleaje elevado. Protección Civil pronostica lluvias, descenso de temperaturas y cierres de puertos en cuatro municipios costeros",
+          "recomendacion": "",
+          "fecha": "17 diciembre 2026 · 18:10 CST",
+          "fecha_iso": "2026-12-17T18:10:00-06:00",
+          "fuente": "24 Horas",
+          "url": "https://24-horas.mx/estados/frente-frio-13-yucatan-vientos-lluvias-puertos-cerrados/",
+          "dot_color": "#3498db",
+          "badge": "badge-clima",
+          "badge_txt": "ALERTA CLIMA",
+          "lat": 20.97,
+          "lon": -89.62
         }
       ]
     }
   ],
   "para_mapa": [
     {
-      "id": "98616a59",
+      "id": "f14fa2d0",
+      "tipo": "clima",
+      "ruta": "60",
+      "descripcion": "Frente frío 13 llegará a Yucatán con vientos de hasta 60 km/h y oleaje elevado. Protección Civil pronostica lluvias, descenso de temperaturas y cierres de puertos en cuatro municipios costeros",
+      "fecha": "17 diciembre 2026 · 18:10 CST",
+      "fuente": "24 Horas",
+      "url": "https://24-horas.mx/estados/frente-frio-13-yucatan-vientos-lluvias-puertos-cerrados/",
+      "dot_color": "#3498db",
+      "badge_txt": "ALERTA CLIMA",
+      "lat": 20.97,
+      "lon": -89.62
+    },
+    {
+      "id": "9ea70d2c",
       "tipo": "cierre_parcial",
-      "ruta": "Provoca tráiler en llamas filas kilométricas en la México -Querétaro…",
-      "descripcion": "Provoca tráiler en llamas filas kilométricas en la México -Querétaro. Falla mecánica habría provocado incendio The post Provoca tráiler en llamas filas kilométricas en la México -Querétaro appeared first on Quadratin Querétaro.",
-      "fecha": "17 diciembre 2026 · 16:30 CST",
-      "fuente": "Quadratin Queretaro",
-      "url": "https://queretaro.quadratin.com.mx/provoca-trailer-en-llamas-filas-kilometricas-en-la-mexico-queretaro/",
+      "ruta": "Carreteras EN VIVO HOY: Pipa se incendia en Zacatecas y…",
+      "descripcion": "Carreteras EN VIVO HOY: Pipa se incendia en Zacatecas y otros accidentes en autopistas este 17 de diciembre 2026 - TV Azteca. Carreteras EN VIVO HOY: Pipa se incendia en Zacatecas y otros accidentes en autopistas este 17 de diciembre 2026 TV Azteca",
+      "fecha": "17 diciembre 2026 · 17:47 CST",
+      "fuente": "TV Azteca",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbXM0ZkdnYlJ1Rno0N1ZWOFRZMEV4YlE0Y3pldy1Xb0UxZlcyenBDdk8tZlViSHR2Tm9WaXh1ZFd1NXZqTTFIelYwTVJuMjhBbGotTnVzaTNNRVNsWVBnTVJnY0tFUEpwR3JOYmxQbUYyX1lrYUZHbkU5dUw2VTVXa2FlTE9GWE9uTUZGSzY0S0lCVVo1V1R2UmUyNUpMZmlHVS1lMHBYZ2FlaUxjdElEcHZOaWpjZw?oc=5",
       "dot_color": "#e67e22",
       "badge_txt": "CIERRE PARCIAL",
-      "lat": 20.1,
-      "lon": -99.5
+      "lat": 22.77,
+      "lon": -102.58
     },
     {
       "id": "eadff1dd",
@@ -173,19 +183,6 @@
       "url": "https://t.me/jornadaedomex/12913",
       "dot_color": "#e67e22",
       "badge_txt": "CIERRE PARCIAL",
-      "lat": 20.1,
-      "lon": -99.5
-    },
-    {
-      "id": "fbff381d",
-      "tipo": "bloqueo",
-      "ruta": "Por adeudos, anuncian paro de labores en obras del tren…",
-      "descripcion": "Por adeudos, anuncian paro de labores en obras del tren México–Querétaro. TULA DE ALLENDE, Hgo., 17 de diciembre de 2026.- Una posible paro de labores podría afectar el seguimiento de las obras del tren México–Querétaro en el frente 5, de Tula, luego de que trabajadores anunciaran un paro de labores para este viernes 18 de diciembre, ante presuntos adeudos y pendientes administrativos. La inconformidad corresponde a […] The post Por adeudos, anuncian paro de labores en obras del tren México–Quer",
-      "fecha": "17 diciembre 2026 · 13:35 CST",
-      "fuente": "Quadratin Hidalgo",
-      "url": "https://hidalgo.quadratin.com.mx/municipios/por-adeudos-anuncian-paro-de-labores-en-obras-del-tren-mexico-queretaro/",
-      "dot_color": "#8e44ad",
-      "badge_txt": "BLOQUEO",
       "lat": 20.1,
       "lon": -99.5
     },
@@ -214,32 +211,6 @@
       "badge_txt": "CIERRE TOTAL",
       "lat": 19.43,
       "lon": -99.13
-    },
-    {
-      "id": "92cddb2a",
-      "tipo": "bloqueo",
-      "ruta": "Reactivan corte y venta de aguacate en Michoacán https://www.jornada.com.mx/2026/12/17/estados/024n1est?partner=rss Morelia,…",
-      "descripcion": "Reactivan corte y venta de aguacate en Michoacán\nhttps://www.jornada.com.mx/2026/12/17/estados/024n1est?partner=rss\n\nMorelia, Mich., La cadena productiva de aguacate en Michoacán se reactivó ayer luego de que autoridades estatales y federales dialogaron con los grupos de agricultores que en los últimos días pararon labores y mantuvieron bloqueos en distintos tramos carreteros para exigir mejores condiciones de comercialización del fruto.",
-      "fecha": "17 diciembre 2026 · 07:58 CST",
-      "fuente": "Telegram @NOTMEX",
-      "url": "https://t.me/NOTMEX/187867",
-      "dot_color": "#8e44ad",
-      "badge_txt": "BLOQUEO",
-      "lat": 19.7,
-      "lon": -101.19
-    },
-    {
-      "id": "feff4ebd",
-      "tipo": "cierre_parcial",
-      "ruta": "Autopista México-Puebla y Libramiento Cuernavaca - Eje Central",
-      "descripcion": "Carreteras hoy: cierre de carriles por accidentes en la Autopista México-Puebla y Libramiento Cuernavaca - Eje Central. Carreteras hoy: cierre de carriles por accidentes en la Autopista México-Puebla y Libramiento Cuernavaca Eje Central",
-      "fecha": "17 diciembre 2026 · 07:21 CST",
-      "fuente": "Eje Central",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQbXFEdk9UNi1iWXBDRjJnZkotbVRiby1WRkZnVGlKdTdPeXFiME00SFhucUZZS3pucHlBcGpZbGZCNXZOd2xwWlZ1SDlseDNzVGJsN3hqMTJacE5QYjJJbFhCcWl0aXQtMUhLLVdpU3Jxc1dRX2thRU1WMFphdEJ6T3paa0JCYWNURENZamc4eXlGNkdJZldsWjNoR1RJbS1BUUpuQUtoTnRQQXpjSUVabXdaZTl0c2tCb2xwNXhScU5lWUNseGcwZFp0aE9SZ05tc21id195MzgtQzdSRFE?oc=5",
-      "dot_color": "#e67e22",
-      "badge_txt": "CIERRE PARCIAL",
-      "lat": 19.35,
-      "lon": -98.4
     }
   ]
 }
