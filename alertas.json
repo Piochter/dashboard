@@ -1,10 +1,12 @@
 {
-  "ultima_actualizacion": "2026-12-19T04:14:26.478780-06:00",
-  "ultima_actualizacion_legible": "19 de diciembre de 2026 · 04:14 CST",
+  "ultima_actualizacion": "2026-12-19T09:29:01.451239-06:00",
+  "ultima_actualizacion_legible": "19 de diciembre de 2026 · 09:29 CST",
   "total": 3,
   "ventana": "ultimos 720 minutos",
   "fuentes": [
-    "Quadratin + regionales"
+    "Medios nacionales",
+    "Quadratin + regionales",
+    "Telegram"
   ],
   "grupos": [
     {
@@ -14,6 +16,38 @@
       "label": "CIERRE PARCIAL / ACCIDENTES",
       "col2": true,
       "alertas": [
+        {
+          "id": "c5924646",
+          "tipo": "cierre_parcial",
+          "ruta": "carretera federal número 54 que comunica a Saltillo",
+          "descripcion": "Choque de autobús contra tráiler deja 5 muertos y 15 heridos en Zacatecas\nhttps://www.jornada.com.mx/2026/12/19/estados/022n2est?partner=rss\n\nZacatecas, Zac., Cinco personas murieron y 15 resultaron heridas de gravedad luego de que un autobús de la línea Futura se impactó ayer contra la parte trasera de un tráiler de caja doble articulada en la carretera federal número 54 que comunica a Saltillo, Coahuila, con Zacatecas, a la altura del municipio de Villa de Cos. La unidad cubría la ruta de Mata",
+          "recomendacion": "",
+          "fecha": "19 diciembre 2026 · 08:08 CST",
+          "fecha_iso": "2026-12-19T08:08:00-06:00",
+          "fuente": "Telegram @NOTMEX",
+          "url": "https://t.me/NOTMEX/187887",
+          "dot_color": "#e67e22",
+          "badge": "badge-cierre-parcial",
+          "badge_txt": "CIERRE PARCIAL",
+          "lat": 21.0,
+          "lon": -104.0
+        },
+        {
+          "id": "6c769396",
+          "tipo": "cierre_parcial",
+          "ruta": "Incendio de automóvil provoca caos vial en la México-Puebla…",
+          "descripcion": "Incendio de automóvil provoca caos vial en la México-Puebla. Las llamas consumieron por completo el vehículo a la altura de La Virgen.",
+          "recomendacion": "",
+          "fecha": "19 diciembre 2026 · 07:27 CST",
+          "fecha_iso": "2026-12-19T07:27:00-06:00",
+          "fuente": "Quadratin EdoMex",
+          "url": "https://edomex.quadratin.com.mx/incendio-de-automovil-provoca-caos-vial-en-la-mexico-puebla/",
+          "dot_color": "#e67e22",
+          "badge": "badge-cierre-parcial",
+          "badge_txt": "CIERRE PARCIAL",
+          "lat": 19.35,
+          "lon": -98.4
+        },
         {
           "id": "38184938",
           "tipo": "cierre_parcial",
@@ -29,43 +63,37 @@
           "badge_txt": "CIERRE PARCIAL",
           "lat": 22.77,
           "lon": -102.58
-        },
-        {
-          "id": "dd6f9536",
-          "tipo": "cierre_parcial",
-          "ruta": "Piden transportistas en Veracruz respuesta rápida ante asaltos…",
-          "descripcion": "Piden transportistas en Veracruz respuesta rápida ante asaltos. La ANTAC pidió que la Guardia Nacional atienda las alertas del C4 Carretero",
-          "recomendacion": "",
-          "fecha": "18 diciembre 2026 · 18:37 CST",
-          "fecha_iso": "2026-12-18T18:37:00-06:00",
-          "fuente": "Quadratin Oaxaca",
-          "url": "https://oaxaca.quadratin.com.mx/piden-transportistas-en-veracruz-respuesta-rapida-ante-asaltos/",
-          "dot_color": "#e67e22",
-          "badge": "badge-cierre-parcial",
-          "badge_txt": "CIERRE PARCIAL",
-          "lat": 19.18,
-          "lon": -96.14
-        },
-        {
-          "id": "0053a1b7",
-          "tipo": "cierre_parcial",
-          "ruta": "Accidente de 3 tráileres y una grúa afecta la México-Querétaro…",
-          "descripcion": "Accidente de 3 tráileres y una grúa afecta la México-Querétaro en Tepeji. Al menos tres tráileres y un camión tipo grúa estuvieron involucrados en un accidente registrado esta tarde sobre la autopista México-Querétaro The post Accidente de 3 tráileres y una grúa afecta la México-Querétaro en Tepeji appeared first on Quadratin Hidalgo.",
-          "recomendacion": "",
-          "fecha": "18 diciembre 2026 · 16:28 CST",
-          "fecha_iso": "2026-12-18T16:28:00-06:00",
-          "fuente": "Quadratin Hidalgo",
-          "url": "https://hidalgo.quadratin.com.mx/sucesos/accidente-de-3-traileres-y-una-grua-afecta-la-mexico-queretaro-en-tepeji/",
-          "dot_color": "#e67e22",
-          "badge": "badge-cierre-parcial",
-          "badge_txt": "CIERRE PARCIAL",
-          "lat": 20.1,
-          "lon": -99.5
         }
       ]
     }
   ],
   "para_mapa": [
+    {
+      "id": "c5924646",
+      "tipo": "cierre_parcial",
+      "ruta": "carretera federal número 54 que comunica a Saltillo",
+      "descripcion": "Choque de autobús contra tráiler deja 5 muertos y 15 heridos en Zacatecas\nhttps://www.jornada.com.mx/2026/12/19/estados/022n2est?partner=rss\n\nZacatecas, Zac., Cinco personas murieron y 15 resultaron heridas de gravedad luego de que un autobús de la línea Futura se impactó ayer contra la parte trasera de un tráiler de caja doble articulada en la carretera federal número 54 que comunica a Saltillo, Coahuila, con Zacatecas, a la altura del municipio de Villa de Cos. La unidad cubría la ruta de Mata",
+      "fecha": "19 diciembre 2026 · 08:08 CST",
+      "fuente": "Telegram @NOTMEX",
+      "url": "https://t.me/NOTMEX/187887",
+      "dot_color": "#e67e22",
+      "badge_txt": "CIERRE PARCIAL",
+      "lat": 21.0,
+      "lon": -104.0
+    },
+    {
+      "id": "6c769396",
+      "tipo": "cierre_parcial",
+      "ruta": "Incendio de automóvil provoca caos vial en la México-Puebla…",
+      "descripcion": "Incendio de automóvil provoca caos vial en la México-Puebla. Las llamas consumieron por completo el vehículo a la altura de La Virgen.",
+      "fecha": "19 diciembre 2026 · 07:27 CST",
+      "fuente": "Quadratin EdoMex",
+      "url": "https://edomex.quadratin.com.mx/incendio-de-automovil-provoca-caos-vial-en-la-mexico-puebla/",
+      "dot_color": "#e67e22",
+      "badge_txt": "CIERRE PARCIAL",
+      "lat": 19.35,
+      "lon": -98.4
+    },
     {
       "id": "38184938",
       "tipo": "cierre_parcial",
@@ -78,32 +106,6 @@
       "badge_txt": "CIERRE PARCIAL",
       "lat": 22.77,
       "lon": -102.58
-    },
-    {
-      "id": "dd6f9536",
-      "tipo": "cierre_parcial",
-      "ruta": "Piden transportistas en Veracruz respuesta rápida ante asaltos…",
-      "descripcion": "Piden transportistas en Veracruz respuesta rápida ante asaltos. La ANTAC pidió que la Guardia Nacional atienda las alertas del C4 Carretero",
-      "fecha": "18 diciembre 2026 · 18:37 CST",
-      "fuente": "Quadratin Oaxaca",
-      "url": "https://oaxaca.quadratin.com.mx/piden-transportistas-en-veracruz-respuesta-rapida-ante-asaltos/",
-      "dot_color": "#e67e22",
-      "badge_txt": "CIERRE PARCIAL",
-      "lat": 19.18,
-      "lon": -96.14
-    },
-    {
-      "id": "0053a1b7",
-      "tipo": "cierre_parcial",
-      "ruta": "Accidente de 3 tráileres y una grúa afecta la México-Querétaro…",
-      "descripcion": "Accidente de 3 tráileres y una grúa afecta la México-Querétaro en Tepeji. Al menos tres tráileres y un camión tipo grúa estuvieron involucrados en un accidente registrado esta tarde sobre la autopista México-Querétaro The post Accidente de 3 tráileres y una grúa afecta la México-Querétaro en Tepeji appeared first on Quadratin Hidalgo.",
-      "fecha": "18 diciembre 2026 · 16:28 CST",
-      "fuente": "Quadratin Hidalgo",
-      "url": "https://hidalgo.quadratin.com.mx/sucesos/accidente-de-3-traileres-y-una-grua-afecta-la-mexico-queretaro-en-tepeji/",
-      "dot_color": "#e67e22",
-      "badge_txt": "CIERRE PARCIAL",
-      "lat": 20.1,
-      "lon": -99.5
     }
   ]
 }
