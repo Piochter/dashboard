@@ -1,12 +1,38 @@
 {
-  "ultima_actualizacion": "2026-12-20T05:24:25.150578-06:00",
-  "ultima_actualizacion_legible": "20 de diciembre de 2026 · 05:24 CST",
-  "total": 1,
+  "ultima_actualizacion": "2026-12-20T10:16:13.776386-06:00",
+  "ultima_actualizacion_legible": "20 de diciembre de 2026 · 10:16 CST",
+  "total": 3,
   "ventana": "ultimos 720 minutos",
   "fuentes": [
-    "Quadratin + regionales"
+    "Medios nacionales",
+    "Telegram"
   ],
   "grupos": [
+    {
+      "tipo": "cierre_total",
+      "color": "rojo",
+      "icono": "🔴",
+      "label": "CIERRE TOTAL",
+      "col2": false,
+      "alertas": [
+        {
+          "id": "cf9381a3",
+          "tipo": "cierre_total",
+          "ruta": "Siete muertos en Sonora por volcadura de autobús…",
+          "descripcion": "Siete muertos en Sonora por volcadura de autobús. Hermosillo, Son., Siete personas fallecieron, entre ellas dos menores, y unas 25 resultaron lesionadas ayer luego de la volcadura de un autobús de pasajeros de Ejecutivos Nayar en la carretera federal México 15, en el tramo Hermosillo-Guaymas, informaron autoridades.",
+          "recomendacion": "",
+          "fecha": "20 diciembre 2026 · 04:18 CST",
+          "fecha_iso": "2026-12-20T04:18:00-06:00",
+          "fuente": "La Jornada Estados",
+          "url": "https://www.jornada.com.mx/2026/12/20/estados/021n3est?partner=rss",
+          "dot_color": "#e74c3c",
+          "badge": "badge-cierre-total",
+          "badge_txt": "CIERRE TOTAL",
+          "lat": 21.0,
+          "lon": -104.0
+        }
+      ]
+    },
     {
       "tipo": "cierre_parcial",
       "color": "amarillo",
@@ -15,37 +41,79 @@
       "col2": true,
       "alertas": [
         {
-          "id": "8fa4e108",
+          "id": "cd0f6119",
           "tipo": "cierre_parcial",
-          "ruta": "Accidente en la Pachuca-Ciudad Sahagún deja 6 heridos; 4 son…",
-          "descripcion": "Accidente en la Pachuca-Ciudad Sahagún deja 6 heridos; 4 son menores. Un accidente vial registrado la tarde de este sábado sobre la carretera Pachuca-Ciudad Sahagún, a la altura del kilómetro 21 en el municipios The post Accidente en la Pachuca-Ciudad Sahagún deja 6 heridos; 4 son menores appeared first on Quadratin Hidalgo.",
+          "ruta": "Defensores del agua en Puebla liberan accesos de 7 carreteras…",
+          "descripcion": "Defensores del agua en Puebla liberan accesos de 7 carreteras\nhttps://www.jornada.com.mx/2026/12/20/estados/022n1est?partner=rss\n\nPuebla, Pue., Habitantes del municipio de Nealtican que se niegan a que sus pozos suministren a la capital del estado, mantienen tomados nueve de ellos, pero liberaron siete accesos carreteros que habían cerrado –entre ellos Paso del Águila, conocido como Paso de Cortés–, pese a que el gobierno estatal y el Sistema Operador de Agua Potable y Alcantarillado de Puebla (",
           "recomendacion": "",
-          "fecha": "19 diciembre 2026 · 17:26 CST",
-          "fecha_iso": "2026-12-19T17:26:00-06:00",
-          "fuente": "Quadratin Hidalgo",
-          "url": "https://hidalgo.quadratin.com.mx/municipios/accidente-en-la-pachuca-ciudad-sahagun-deja-6-heridos-4-son-menores/",
+          "fecha": "20 diciembre 2026 · 08:21 CST",
+          "fecha_iso": "2026-12-20T08:21:00-06:00",
+          "fuente": "Telegram @NOTMEX",
+          "url": "https://t.me/NOTMEX/187897",
           "dot_color": "#e67e22",
           "badge": "badge-cierre-parcial",
           "badge_txt": "CIERRE PARCIAL",
-          "lat": 20.11,
-          "lon": -98.73
+          "lat": 19.04,
+          "lon": -98.2
+        },
+        {
+          "id": "3b50bee8",
+          "tipo": "cierre_parcial",
+          "ruta": "Defensores del agua en Puebla liberan accesos de 7 carreteras…",
+          "descripcion": "Defensores del agua en Puebla liberan accesos de 7 carreteras. Puebla, Pue., Habitantes del municipio de Nealtican que se niegan a que sus pozos suministren a la capital del estado, mantienen tomados nueve de ellos, pero liberaron siete accesos carreteros que habían cerrado –entre ellos Paso del Águila, conocido como Paso de Cortés–, pese a que el gobierno estatal y el Sistema Operador de Agua Potable y Alcantarillado de Puebla (Soapap) no asistieron a una convocatoria de diálogo de este sábado.",
+          "recomendacion": "",
+          "fecha": "20 diciembre 2026 · 04:18 CST",
+          "fecha_iso": "2026-12-20T04:18:00-06:00",
+          "fuente": "La Jornada Estados",
+          "url": "https://www.jornada.com.mx/2026/12/20/estados/022n1est?partner=rss",
+          "dot_color": "#e67e22",
+          "badge": "badge-cierre-parcial",
+          "badge_txt": "CIERRE PARCIAL",
+          "lat": 19.04,
+          "lon": -98.2
         }
       ]
     }
   ],
   "para_mapa": [
     {
-      "id": "8fa4e108",
+      "id": "cd0f6119",
       "tipo": "cierre_parcial",
-      "ruta": "Accidente en la Pachuca-Ciudad Sahagún deja 6 heridos; 4 son…",
-      "descripcion": "Accidente en la Pachuca-Ciudad Sahagún deja 6 heridos; 4 son menores. Un accidente vial registrado la tarde de este sábado sobre la carretera Pachuca-Ciudad Sahagún, a la altura del kilómetro 21 en el municipios The post Accidente en la Pachuca-Ciudad Sahagún deja 6 heridos; 4 son menores appeared first on Quadratin Hidalgo.",
-      "fecha": "19 diciembre 2026 · 17:26 CST",
-      "fuente": "Quadratin Hidalgo",
-      "url": "https://hidalgo.quadratin.com.mx/municipios/accidente-en-la-pachuca-ciudad-sahagun-deja-6-heridos-4-son-menores/",
+      "ruta": "Defensores del agua en Puebla liberan accesos de 7 carreteras…",
+      "descripcion": "Defensores del agua en Puebla liberan accesos de 7 carreteras\nhttps://www.jornada.com.mx/2026/12/20/estados/022n1est?partner=rss\n\nPuebla, Pue., Habitantes del municipio de Nealtican que se niegan a que sus pozos suministren a la capital del estado, mantienen tomados nueve de ellos, pero liberaron siete accesos carreteros que habían cerrado –entre ellos Paso del Águila, conocido como Paso de Cortés–, pese a que el gobierno estatal y el Sistema Operador de Agua Potable y Alcantarillado de Puebla (",
+      "fecha": "20 diciembre 2026 · 08:21 CST",
+      "fuente": "Telegram @NOTMEX",
+      "url": "https://t.me/NOTMEX/187897",
       "dot_color": "#e67e22",
       "badge_txt": "CIERRE PARCIAL",
-      "lat": 20.11,
-      "lon": -98.73
+      "lat": 19.04,
+      "lon": -98.2
+    },
+    {
+      "id": "3b50bee8",
+      "tipo": "cierre_parcial",
+      "ruta": "Defensores del agua en Puebla liberan accesos de 7 carreteras…",
+      "descripcion": "Defensores del agua en Puebla liberan accesos de 7 carreteras. Puebla, Pue., Habitantes del municipio de Nealtican que se niegan a que sus pozos suministren a la capital del estado, mantienen tomados nueve de ellos, pero liberaron siete accesos carreteros que habían cerrado –entre ellos Paso del Águila, conocido como Paso de Cortés–, pese a que el gobierno estatal y el Sistema Operador de Agua Potable y Alcantarillado de Puebla (Soapap) no asistieron a una convocatoria de diálogo de este sábado.",
+      "fecha": "20 diciembre 2026 · 04:18 CST",
+      "fuente": "La Jornada Estados",
+      "url": "https://www.jornada.com.mx/2026/12/20/estados/022n1est?partner=rss",
+      "dot_color": "#e67e22",
+      "badge_txt": "CIERRE PARCIAL",
+      "lat": 19.04,
+      "lon": -98.2
+    },
+    {
+      "id": "cf9381a3",
+      "tipo": "cierre_total",
+      "ruta": "Siete muertos en Sonora por volcadura de autobús…",
+      "descripcion": "Siete muertos en Sonora por volcadura de autobús. Hermosillo, Son., Siete personas fallecieron, entre ellas dos menores, y unas 25 resultaron lesionadas ayer luego de la volcadura de un autobús de pasajeros de Ejecutivos Nayar en la carretera federal México 15, en el tramo Hermosillo-Guaymas, informaron autoridades.",
+      "fecha": "20 diciembre 2026 · 04:18 CST",
+      "fuente": "La Jornada Estados",
+      "url": "https://www.jornada.com.mx/2026/12/20/estados/021n3est?partner=rss",
+      "dot_color": "#e74c3c",
+      "badge_txt": "CIERRE TOTAL",
+      "lat": 21.0,
+      "lon": -104.0
     }
   ]
 }
