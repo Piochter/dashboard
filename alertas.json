@@ -1,10 +1,10 @@
 {
-  "ultima_actualizacion": "2026-12-19T16:08:41.202146-06:00",
-  "ultima_actualizacion_legible": "19 de diciembre de 2026 · 16:08 CST",
-  "total": 1,
+  "ultima_actualizacion": "2026-12-19T18:54:25.044081-06:00",
+  "ultima_actualizacion_legible": "19 de diciembre de 2026 · 18:54 CST",
+  "total": 2,
   "ventana": "ultimos 720 minutos",
   "fuentes": [
-    "Medios nacionales",
+    "Quadratin + regionales",
     "Telegram"
   ],
   "grupos": [
@@ -15,6 +15,22 @@
       "label": "CIERRE PARCIAL / ACCIDENTES",
       "col2": true,
       "alertas": [
+        {
+          "id": "8fa4e108",
+          "tipo": "cierre_parcial",
+          "ruta": "Accidente en la Pachuca-Ciudad Sahagún deja 6 heridos; 4 son…",
+          "descripcion": "Accidente en la Pachuca-Ciudad Sahagún deja 6 heridos; 4 son menores. Un accidente vial registrado la tarde de este sábado sobre la carretera Pachuca-Ciudad Sahagún, a la altura del kilómetro 21 en el municipios The post Accidente en la Pachuca-Ciudad Sahagún deja 6 heridos; 4 son menores appeared first on Quadratin Hidalgo.",
+          "recomendacion": "",
+          "fecha": "19 diciembre 2026 · 17:26 CST",
+          "fecha_iso": "2026-12-19T17:26:00-06:00",
+          "fuente": "Quadratin Hidalgo",
+          "url": "https://hidalgo.quadratin.com.mx/municipios/accidente-en-la-pachuca-ciudad-sahagun-deja-6-heridos-4-son-menores/",
+          "dot_color": "#e67e22",
+          "badge": "badge-cierre-parcial",
+          "badge_txt": "CIERRE PARCIAL",
+          "lat": 20.11,
+          "lon": -98.73
+        },
         {
           "id": "c5924646",
           "tipo": "cierre_parcial",
@@ -35,6 +51,19 @@
     }
   ],
   "para_mapa": [
+    {
+      "id": "8fa4e108",
+      "tipo": "cierre_parcial",
+      "ruta": "Accidente en la Pachuca-Ciudad Sahagún deja 6 heridos; 4 son…",
+      "descripcion": "Accidente en la Pachuca-Ciudad Sahagún deja 6 heridos; 4 son menores. Un accidente vial registrado la tarde de este sábado sobre la carretera Pachuca-Ciudad Sahagún, a la altura del kilómetro 21 en el municipios The post Accidente en la Pachuca-Ciudad Sahagún deja 6 heridos; 4 son menores appeared first on Quadratin Hidalgo.",
+      "fecha": "19 diciembre 2026 · 17:26 CST",
+      "fuente": "Quadratin Hidalgo",
+      "url": "https://hidalgo.quadratin.com.mx/municipios/accidente-en-la-pachuca-ciudad-sahagun-deja-6-heridos-4-son-menores/",
+      "dot_color": "#e67e22",
+      "badge_txt": "CIERRE PARCIAL",
+      "lat": 20.11,
+      "lon": -98.73
+    },
     {
       "id": "c5924646",
       "tipo": "cierre_parcial",
