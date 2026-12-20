@@ -1,11 +1,10 @@
 {
-  "ultima_actualizacion": "2026-12-19T18:54:25.044081-06:00",
-  "ultima_actualizacion_legible": "19 de diciembre de 2026 · 18:54 CST",
-  "total": 2,
+  "ultima_actualizacion": "2026-12-19T23:48:11.915297-06:00",
+  "ultima_actualizacion_legible": "19 de diciembre de 2026 · 23:48 CST",
+  "total": 1,
   "ventana": "ultimos 720 minutos",
   "fuentes": [
-    "Quadratin + regionales",
-    "Telegram"
+    "Quadratin + regionales"
   ],
   "grupos": [
     {
@@ -30,22 +29,6 @@
           "badge_txt": "CIERRE PARCIAL",
           "lat": 20.11,
           "lon": -98.73
-        },
-        {
-          "id": "c5924646",
-          "tipo": "cierre_parcial",
-          "ruta": "carretera federal número 54 que comunica a Saltillo",
-          "descripcion": "Choque de autobús contra tráiler deja 5 muertos y 15 heridos en Zacatecas\nhttps://www.jornada.com.mx/2026/12/19/estados/022n2est?partner=rss\n\nZacatecas, Zac., Cinco personas murieron y 15 resultaron heridas de gravedad luego de que un autobús de la línea Futura se impactó ayer contra la parte trasera de un tráiler de caja doble articulada en la carretera federal número 54 que comunica a Saltillo, Coahuila, con Zacatecas, a la altura del municipio de Villa de Cos. La unidad cubría la ruta de Mata",
-          "recomendacion": "",
-          "fecha": "19 diciembre 2026 · 08:08 CST",
-          "fecha_iso": "2026-12-19T08:08:00-06:00",
-          "fuente": "Telegram @NOTMEX",
-          "url": "https://t.me/NOTMEX/187887",
-          "dot_color": "#e67e22",
-          "badge": "badge-cierre-parcial",
-          "badge_txt": "CIERRE PARCIAL",
-          "lat": 21.0,
-          "lon": -104.0
         }
       ]
     }
@@ -63,19 +46,6 @@
       "badge_txt": "CIERRE PARCIAL",
       "lat": 20.11,
       "lon": -98.73
-    },
-    {
-      "id": "c5924646",
-      "tipo": "cierre_parcial",
-      "ruta": "carretera federal número 54 que comunica a Saltillo",
-      "descripcion": "Choque de autobús contra tráiler deja 5 muertos y 15 heridos en Zacatecas\nhttps://www.jornada.com.mx/2026/12/19/estados/022n2est?partner=rss\n\nZacatecas, Zac., Cinco personas murieron y 15 resultaron heridas de gravedad luego de que un autobús de la línea Futura se impactó ayer contra la parte trasera de un tráiler de caja doble articulada en la carretera federal número 54 que comunica a Saltillo, Coahuila, con Zacatecas, a la altura del municipio de Villa de Cos. La unidad cubría la ruta de Mata",
-      "fecha": "19 diciembre 2026 · 08:08 CST",
-      "fuente": "Telegram @NOTMEX",
-      "url": "https://t.me/NOTMEX/187887",
-      "dot_color": "#e67e22",
-      "badge_txt": "CIERRE PARCIAL",
-      "lat": 21.0,
-      "lon": -104.0
     }
   ]
 }
