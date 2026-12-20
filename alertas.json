@@ -1,38 +1,12 @@
 {
-  "ultima_actualizacion": "2026-12-20T14:13:10.008184-06:00",
-  "ultima_actualizacion_legible": "20 de diciembre de 2026 · 14:13 CST",
-  "total": 3,
+  "ultima_actualizacion": "2026-12-20T17:32:37.893502-06:00",
+  "ultima_actualizacion_legible": "20 de diciembre de 2026 · 17:32 CST",
+  "total": 1,
   "ventana": "ultimos 720 minutos",
   "fuentes": [
-    "Medios nacionales",
     "Telegram"
   ],
   "grupos": [
-    {
-      "tipo": "cierre_total",
-      "color": "rojo",
-      "icono": "🔴",
-      "label": "CIERRE TOTAL",
-      "col2": false,
-      "alertas": [
-        {
-          "id": "cf9381a3",
-          "tipo": "cierre_total",
-          "ruta": "Siete muertos en Sonora por volcadura de autobús…",
-          "descripcion": "Siete muertos en Sonora por volcadura de autobús. Hermosillo, Son., Siete personas fallecieron, entre ellas dos menores, y unas 25 resultaron lesionadas ayer luego de la volcadura de un autobús de pasajeros de Ejecutivos Nayar en la carretera federal México 15, en el tramo Hermosillo-Guaymas, informaron autoridades.",
-          "recomendacion": "",
-          "fecha": "20 diciembre 2026 · 04:18 CST",
-          "fecha_iso": "2026-12-20T04:18:00-06:00",
-          "fuente": "La Jornada Estados",
-          "url": "https://www.jornada.com.mx/2026/12/20/estados/021n3est?partner=rss",
-          "dot_color": "#e74c3c",
-          "badge": "badge-cierre-total",
-          "badge_txt": "CIERRE TOTAL",
-          "lat": 21.0,
-          "lon": -104.0
-        }
-      ]
-    },
     {
       "tipo": "cierre_parcial",
       "color": "amarillo",
@@ -55,22 +29,6 @@
           "badge_txt": "CIERRE PARCIAL",
           "lat": 19.04,
           "lon": -98.2
-        },
-        {
-          "id": "3b50bee8",
-          "tipo": "cierre_parcial",
-          "ruta": "Defensores del agua en Puebla liberan accesos de 7 carreteras…",
-          "descripcion": "Defensores del agua en Puebla liberan accesos de 7 carreteras. Puebla, Pue., Habitantes del municipio de Nealtican que se niegan a que sus pozos suministren a la capital del estado, mantienen tomados nueve de ellos, pero liberaron siete accesos carreteros que habían cerrado –entre ellos Paso del Águila, conocido como Paso de Cortés–, pese a que el gobierno estatal y el Sistema Operador de Agua Potable y Alcantarillado de Puebla (Soapap) no asistieron a una convocatoria de diálogo de este sábado.",
-          "recomendacion": "",
-          "fecha": "20 diciembre 2026 · 04:18 CST",
-          "fecha_iso": "2026-12-20T04:18:00-06:00",
-          "fuente": "La Jornada Estados",
-          "url": "https://www.jornada.com.mx/2026/12/20/estados/022n1est?partner=rss",
-          "dot_color": "#e67e22",
-          "badge": "badge-cierre-parcial",
-          "badge_txt": "CIERRE PARCIAL",
-          "lat": 19.04,
-          "lon": -98.2
         }
       ]
     }
@@ -88,32 +46,6 @@
       "badge_txt": "CIERRE PARCIAL",
       "lat": 19.04,
       "lon": -98.2
-    },
-    {
-      "id": "3b50bee8",
-      "tipo": "cierre_parcial",
-      "ruta": "Defensores del agua en Puebla liberan accesos de 7 carreteras…",
-      "descripcion": "Defensores del agua en Puebla liberan accesos de 7 carreteras. Puebla, Pue., Habitantes del municipio de Nealtican que se niegan a que sus pozos suministren a la capital del estado, mantienen tomados nueve de ellos, pero liberaron siete accesos carreteros que habían cerrado –entre ellos Paso del Águila, conocido como Paso de Cortés–, pese a que el gobierno estatal y el Sistema Operador de Agua Potable y Alcantarillado de Puebla (Soapap) no asistieron a una convocatoria de diálogo de este sábado.",
-      "fecha": "20 diciembre 2026 · 04:18 CST",
-      "fuente": "La Jornada Estados",
-      "url": "https://www.jornada.com.mx/2026/12/20/estados/022n1est?partner=rss",
-      "dot_color": "#e67e22",
-      "badge_txt": "CIERRE PARCIAL",
-      "lat": 19.04,
-      "lon": -98.2
-    },
-    {
-      "id": "cf9381a3",
-      "tipo": "cierre_total",
-      "ruta": "Siete muertos en Sonora por volcadura de autobús…",
-      "descripcion": "Siete muertos en Sonora por volcadura de autobús. Hermosillo, Son., Siete personas fallecieron, entre ellas dos menores, y unas 25 resultaron lesionadas ayer luego de la volcadura de un autobús de pasajeros de Ejecutivos Nayar en la carretera federal México 15, en el tramo Hermosillo-Guaymas, informaron autoridades.",
-      "fecha": "20 diciembre 2026 · 04:18 CST",
-      "fuente": "La Jornada Estados",
-      "url": "https://www.jornada.com.mx/2026/12/20/estados/021n3est?partner=rss",
-      "dot_color": "#e74c3c",
-      "badge_txt": "CIERRE TOTAL",
-      "lat": 21.0,
-      "lon": -104.0
     }
   ]
 }
