@@ -1,10 +1,10 @@
 {
-  "ultima_actualizacion": "2026-12-20T17:32:37.893502-06:00",
-  "ultima_actualizacion_legible": "20 de diciembre de 2026 · 17:32 CST",
-  "total": 1,
+  "ultima_actualizacion": "2026-12-20T20:39:47.176700-06:00",
+  "ultima_actualizacion_legible": "20 de diciembre de 2026 · 20:39 CST",
+  "total": 2,
   "ventana": "ultimos 720 minutos",
   "fuentes": [
-    "Telegram"
+    "Medios regionales"
   ],
   "grupos": [
     {
@@ -15,37 +15,51 @@
       "col2": true,
       "alertas": [
         {
-          "id": "cd0f6119",
+          "id": "4f570810",
           "tipo": "cierre_parcial",
-          "ruta": "Defensores del agua en Puebla liberan accesos de 7 carreteras…",
-          "descripcion": "Defensores del agua en Puebla liberan accesos de 7 carreteras\nhttps://www.jornada.com.mx/2026/12/20/estados/022n1est?partner=rss\n\nPuebla, Pue., Habitantes del municipio de Nealtican que se niegan a que sus pozos suministren a la capital del estado, mantienen tomados nueve de ellos, pero liberaron siete accesos carreteros que habían cerrado –entre ellos Paso del Águila, conocido como Paso de Cortés–, pese a que el gobierno estatal y el Sistema Operador de Agua Potable y Alcantarillado de Puebla (",
+          "ruta": "libramiento Morelos de León",
+          "descripcion": "Vinculan a proceso a 15 hombres por robo de cigarros en libramiento Morelos de León. Los acusados habrían sometido y amarrado a los guardias de seguridad para robar más de 350 cajas de cigarros en una bodega del libramiento Morelos.",
           "recomendacion": "",
-          "fecha": "20 diciembre 2026 · 08:21 CST",
-          "fecha_iso": "2026-12-20T08:21:00-06:00",
-          "fuente": "Telegram @NOTMEX",
-          "url": "https://t.me/NOTMEX/187897",
+          "fecha": "20 diciembre 2026 · 18:16 CST",
+          "fecha_iso": "2026-12-20T18:16:00-06:00",
+          "fuente": "AM Guanajuato",
+          "url": "https://www.am.com.mx/leon/2026/12/20/vinculan-a-proceso-a-15-hombres-por-robo-de-cigarros-en-libramiento-morelos-de-leon-1879643.html",
           "dot_color": "#e67e22",
           "badge": "badge-cierre-parcial",
           "badge_txt": "CIERRE PARCIAL",
-          "lat": 19.04,
-          "lon": -98.2
+          "lat": 21.0,
+          "lon": -104.0
+        },
+        {
+          "id": "e0b732e5",
+          "tipo": "cierre_parcial",
+          "ruta": "Proyectil causa incendio en buque granelero en Estrecho de Ormuz…",
+          "descripcion": "Proyectil causa incendio en buque granelero en Estrecho de Ormuz. La agencia británica de seguridad marítima UKMTO sugirió a otros barcos de la zona extremar precauciones",
+          "recomendacion": "",
+          "fecha": "20 diciembre 2026 · 14:28 CST",
+          "fecha_iso": "2026-12-20T14:28:00-06:00",
+          "fuente": "El Sol de Mexico",
+          "url": "https://oem.com.mx/elsoldemexico/mundo/proyectil-causa-incendio-en-buque-granelero-en-estrecho-de-ormuz-33684578",
+          "dot_color": "#e67e22",
+          "badge": "badge-cierre-parcial",
+          "badge_txt": "CIERRE PARCIAL"
         }
       ]
     }
   ],
   "para_mapa": [
     {
-      "id": "cd0f6119",
+      "id": "4f570810",
       "tipo": "cierre_parcial",
-      "ruta": "Defensores del agua en Puebla liberan accesos de 7 carreteras…",
-      "descripcion": "Defensores del agua en Puebla liberan accesos de 7 carreteras\nhttps://www.jornada.com.mx/2026/12/20/estados/022n1est?partner=rss\n\nPuebla, Pue., Habitantes del municipio de Nealtican que se niegan a que sus pozos suministren a la capital del estado, mantienen tomados nueve de ellos, pero liberaron siete accesos carreteros que habían cerrado –entre ellos Paso del Águila, conocido como Paso de Cortés–, pese a que el gobierno estatal y el Sistema Operador de Agua Potable y Alcantarillado de Puebla (",
-      "fecha": "20 diciembre 2026 · 08:21 CST",
-      "fuente": "Telegram @NOTMEX",
-      "url": "https://t.me/NOTMEX/187897",
+      "ruta": "libramiento Morelos de León",
+      "descripcion": "Vinculan a proceso a 15 hombres por robo de cigarros en libramiento Morelos de León. Los acusados habrían sometido y amarrado a los guardias de seguridad para robar más de 350 cajas de cigarros en una bodega del libramiento Morelos.",
+      "fecha": "20 diciembre 2026 · 18:16 CST",
+      "fuente": "AM Guanajuato",
+      "url": "https://www.am.com.mx/leon/2026/12/20/vinculan-a-proceso-a-15-hombres-por-robo-de-cigarros-en-libramiento-morelos-de-leon-1879643.html",
       "dot_color": "#e67e22",
       "badge_txt": "CIERRE PARCIAL",
-      "lat": 19.04,
-      "lon": -98.2
+      "lat": 21.0,
+      "lon": -104.0
     }
   ]
 }
