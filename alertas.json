@@ -1,10 +1,11 @@
 {
-  "ultima_actualizacion": "2026-12-21T03:39:47.786999-06:00",
-  "ultima_actualizacion_legible": "21 de diciembre de 2026 · 03:39 CST",
-  "total": 1,
+  "ultima_actualizacion": "2026-12-21T13:26:46.527022-06:00",
+  "ultima_actualizacion_legible": "21 de diciembre de 2026 · 13:26 CST",
+  "total": 2,
   "ventana": "ultimos 720 minutos",
   "fuentes": [
-    "Medios regionales"
+    "Google News",
+    "Quadratin + regionales"
   ],
   "grupos": [
     {
@@ -15,37 +16,35 @@
       "col2": true,
       "alertas": [
         {
-          "id": "4f570810",
+          "id": "e1db35d2",
           "tipo": "cierre_parcial",
-          "ruta": "libramiento Morelos de León",
-          "descripcion": "Vinculan a proceso a 15 hombres por robo de cigarros en libramiento Morelos de León. Los acusados habrían sometido y amarrado a los guardias de seguridad para robar más de 350 cajas de cigarros en una bodega del libramiento Morelos.",
+          "ruta": "Genera tráiler choque múltiple junto a Alameda Oriente y frena…",
+          "descripcion": "Genera tráiler choque múltiple junto a Alameda Oriente y frena tránsito. El accidente ocurrió sobre Calle 7, en los límites del Estado de México (EMX) y la Ciudad de México",
           "recomendacion": "",
-          "fecha": "20 diciembre 2026 · 18:16 CST",
-          "fecha_iso": "2026-12-20T18:16:00-06:00",
-          "fuente": "AM Guanajuato",
-          "url": "https://www.am.com.mx/leon/2026/12/20/vinculan-a-proceso-a-15-hombres-por-robo-de-cigarros-en-libramiento-morelos-de-leon-1879643.html",
+          "fecha": "21 diciembre 2026 · 09:20 CST",
+          "fecha_iso": "2026-12-21T09:20:00-06:00",
+          "fuente": "Quadratin EdoMex",
+          "url": "https://edomex.quadratin.com.mx/genera-trailer-choque-multiple-junto-a-alameda-oriente-y-frena-transito/",
           "dot_color": "#e67e22",
           "badge": "badge-cierre-parcial",
-          "badge_txt": "CIERRE PARCIAL",
-          "lat": 21.0,
-          "lon": -104.0
+          "badge_txt": "CIERRE PARCIAL"
+        },
+        {
+          "id": "0bb7f292",
+          "tipo": "cierre_parcial",
+          "ruta": "¿Sales de vacaciones esta Navidad? Estas son las carreteras con…",
+          "descripcion": "¿Sales de vacaciones esta Navidad? Estas son las carreteras con mayor incidencia de robos en 2026 - Grupo Animal. ¿Sales de vacaciones esta Navidad? Estas son las carreteras con mayor incidencia de robos en 2026 Grupo Animal",
+          "recomendacion": "",
+          "fecha": "21 diciembre 2026 · 05:29 CST",
+          "fecha_iso": "2026-12-21T05:29:00-06:00",
+          "fuente": "Grupo Animal",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOcUYybjdZWFlxeEpuZkYxRUFZeW1UZURDQ2duR2hoYnZacGdwMEpUMF9HajIyZzRLR3JoNjUwZjkyQjJ2V195eHVTSDhsXzEwTkFxaWJEVDdwckp4LWZPOE5IOVM4Sks4R0JiREx4cmVjZmJRZFdKVEdZZlFTZnNVTnZSc1h5MFR3VVM0dXFfdw?oc=5",
+          "dot_color": "#e67e22",
+          "badge": "badge-cierre-parcial",
+          "badge_txt": "CIERRE PARCIAL"
         }
       ]
     }
   ],
-  "para_mapa": [
-    {
-      "id": "4f570810",
-      "tipo": "cierre_parcial",
-      "ruta": "libramiento Morelos de León",
-      "descripcion": "Vinculan a proceso a 15 hombres por robo de cigarros en libramiento Morelos de León. Los acusados habrían sometido y amarrado a los guardias de seguridad para robar más de 350 cajas de cigarros en una bodega del libramiento Morelos.",
-      "fecha": "20 diciembre 2026 · 18:16 CST",
-      "fuente": "AM Guanajuato",
-      "url": "https://www.am.com.mx/leon/2026/12/20/vinculan-a-proceso-a-15-hombres-por-robo-de-cigarros-en-libramiento-morelos-de-leon-1879643.html",
-      "dot_color": "#e67e22",
-      "badge_txt": "CIERRE PARCIAL",
-      "lat": 21.0,
-      "lon": -104.0
-    }
-  ]
+  "para_mapa": []
 }
