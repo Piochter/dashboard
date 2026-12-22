@@ -1,13 +1,37 @@
 {
-  "ultima_actualizacion": "2026-12-21T13:26:46.527022-06:00",
-  "ultima_actualizacion_legible": "21 de diciembre de 2026 · 13:26 CST",
-  "total": 2,
+  "ultima_actualizacion": "2026-12-21T19:42:18.012860-06:00",
+  "ultima_actualizacion_legible": "21 de diciembre de 2026 · 19:42 CST",
+  "total": 3,
   "ventana": "ultimos 720 minutos",
   "fuentes": [
     "Google News",
-    "Quadratin + regionales"
+    "Quadratin + regionales",
+    "Telegram"
   ],
   "grupos": [
+    {
+      "tipo": "bloqueo",
+      "color": "rojo",
+      "icono": "⛔",
+      "label": "BLOQUEOS / MANIFESTACIONES",
+      "col2": false,
+      "alertas": [
+        {
+          "id": "637b4687",
+          "tipo": "bloqueo",
+          "ruta": "EN VIVO Bloqueos carreteras hoy lunes 21 de diciembre: ¿Qué…",
+          "descripcion": "EN VIVO Bloqueos carreteras hoy lunes 21 de diciembre: ¿Qué pasa en las autopistas de México? - TV Azteca. EN VIVO Bloqueos carreteras hoy lunes 21 de diciembre: ¿Qué pasa en las autopistas de México? TV Azteca",
+          "recomendacion": "",
+          "fecha": "21 diciembre 2026 · 16:32 CST",
+          "fecha_iso": "2026-12-21T16:32:00-06:00",
+          "fuente": "TV Azteca",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPNGVReTg3eERUQkxTbjlNX21pelNETHpIbFhxbjRnd2Nrd3ZDQVhyTUNLSVFoT2xERFlhOHFidXlWS3VjVG1fR0czOEo2aXgyYVFTd21lZjRSZG9fSExpMHZ4M1BzUHJnd3gwb2UySkVFZ1Y2ODFnNUdMVXNYZ1QxZDNTUTBSWGo3Q2kzWFI3ejhnTFNnZzlONU1FMm1fbC12cVpyVlBZX0trdGtveFZ6Sms2WlM5WFNqWDRydDZHaEV3RHNxQmNvUkZNdG1GY1lWWXJqMGE2ZHI?oc=5",
+          "dot_color": "#8e44ad",
+          "badge": "badge-bloqueo",
+          "badge_txt": "BLOQUEO"
+        }
+      ]
+    },
     {
       "tipo": "cierre_parcial",
       "color": "amarillo",
@@ -16,35 +40,51 @@
       "col2": true,
       "alertas": [
         {
-          "id": "e1db35d2",
+          "id": "0186f586",
           "tipo": "cierre_parcial",
-          "ruta": "Genera tráiler choque múltiple junto a Alameda Oriente y frena…",
-          "descripcion": "Genera tráiler choque múltiple junto a Alameda Oriente y frena tránsito. El accidente ocurrió sobre Calle 7, en los límites del Estado de México (EMX) y la Ciudad de México",
+          "ruta": "Choque en tramo Ocozocoautla-Malpaso deja 1 muerto y 28 personas…",
+          "descripcion": "Choque en tramo Ocozocoautla-Malpaso deja 1 muerto y 28 personas heridas. Elementos de la Guardia Estatal de Caminos de la Secretaría de Seguridad del Pueblo (SSP) acudieron al lugar para brindar auxilio",
           "recomendacion": "",
-          "fecha": "21 diciembre 2026 · 09:20 CST",
-          "fecha_iso": "2026-12-21T09:20:00-06:00",
-          "fuente": "Quadratin EdoMex",
-          "url": "https://edomex.quadratin.com.mx/genera-trailer-choque-multiple-junto-a-alameda-oriente-y-frena-transito/",
+          "fecha": "21 diciembre 2026 · 15:06 CST",
+          "fecha_iso": "2026-12-21T15:06:00-06:00",
+          "fuente": "Quadratin Chiapas",
+          "url": "https://chiapas.quadratin.com.mx/principal/choque-en-tramo-ocozocoautla-malpaso-deja-1-muerto-y-28-personas-heridas/",
           "dot_color": "#e67e22",
           "badge": "badge-cierre-parcial",
           "badge_txt": "CIERRE PARCIAL"
         },
         {
-          "id": "0bb7f292",
+          "id": "7927b72c",
           "tipo": "cierre_parcial",
-          "ruta": "¿Sales de vacaciones esta Navidad? Estas son las carreteras con…",
-          "descripcion": "¿Sales de vacaciones esta Navidad? Estas son las carreteras con mayor incidencia de robos en 2026 - Grupo Animal. ¿Sales de vacaciones esta Navidad? Estas son las carreteras con mayor incidencia de robos en 2026 Grupo Animal",
+          "ruta": "autopista Ocozocoautla-Las Choapas",
+          "descripcion": "**Choque por alcance entre autobús y tráiler deja un muerto y 28 heridos**\n\nUna persona fallecida y 28 más lesionadas dejó un choque entre un autobús de pasajeros y un tráiler registrado en la autopista Ocozocoautla-Las Choapas, a la altura del kilómetro 156,\n\n[Leer la nota completa](https://alertachiapas.com/2026/12/21/choque-por-alcance-entre-autobus-y-trailer-deja-un-muerto-y-28-heridos/)",
           "recomendacion": "",
-          "fecha": "21 diciembre 2026 · 05:29 CST",
-          "fecha_iso": "2026-12-21T05:29:00-06:00",
-          "fuente": "Grupo Animal",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOcUYybjdZWFlxeEpuZkYxRUFZeW1UZURDQ2duR2hoYnZacGdwMEpUMF9HajIyZzRLR3JoNjUwZjkyQjJ2V195eHVTSDhsXzEwTkFxaWJEVDdwckp4LWZPOE5IOVM4Sks4R0JiREx4cmVjZmJRZFdKVEdZZlFTZnNVTnZSc1h5MFR3VVM0dXFfdw?oc=5",
+          "fecha": "21 diciembre 2026 · 13:35 CST",
+          "fecha_iso": "2026-12-21T13:35:00-06:00",
+          "fuente": "Telegram @AlertaChiapas",
+          "url": "https://t.me/AlertaChiapas/4101",
           "dot_color": "#e67e22",
           "badge": "badge-cierre-parcial",
-          "badge_txt": "CIERRE PARCIAL"
+          "badge_txt": "CIERRE PARCIAL",
+          "lat": 21.0,
+          "lon": -104.0
         }
       ]
     }
   ],
-  "para_mapa": []
+  "para_mapa": [
+    {
+      "id": "7927b72c",
+      "tipo": "cierre_parcial",
+      "ruta": "autopista Ocozocoautla-Las Choapas",
+      "descripcion": "**Choque por alcance entre autobús y tráiler deja un muerto y 28 heridos**\n\nUna persona fallecida y 28 más lesionadas dejó un choque entre un autobús de pasajeros y un tráiler registrado en la autopista Ocozocoautla-Las Choapas, a la altura del kilómetro 156,\n\n[Leer la nota completa](https://alertachiapas.com/2026/12/21/choque-por-alcance-entre-autobus-y-trailer-deja-un-muerto-y-28-heridos/)",
+      "fecha": "21 diciembre 2026 · 13:35 CST",
+      "fuente": "Telegram @AlertaChiapas",
+      "url": "https://t.me/AlertaChiapas/4101",
+      "dot_color": "#e67e22",
+      "badge_txt": "CIERRE PARCIAL",
+      "lat": 21.0,
+      "lon": -104.0
+    }
+  ]
 }
