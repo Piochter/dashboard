@@ -1,12 +1,35 @@
 {
-  "ultima_actualizacion": "2026-12-22T09:30:42.464610-06:00",
-  "ultima_actualizacion_legible": "22 de diciembre de 2026 · 09:30 CST",
-  "total": 0,
+  "ultima_actualizacion": "2026-12-22T15:00:06.735192-06:00",
+  "ultima_actualizacion_legible": "22 de diciembre de 2026 · 15:00 CST",
+  "total": 1,
   "ventana": "ultimos 720 minutos",
   "fuentes": [
-    "Google News"
+    "Telegram"
   ],
-  "grupos": [],
-  "para_mapa": [],
-  "nota": "Sin alertas activas en la ventana de tiempo configurada."
+  "grupos": [
+    {
+      "tipo": "cierre_parcial",
+      "color": "amarillo",
+      "icono": "🟡",
+      "label": "CIERRE PARCIAL / ACCIDENTES",
+      "col2": true,
+      "alertas": [
+        {
+          "id": "5c56842c",
+          "tipo": "cierre_parcial",
+          "ruta": "🚧 Reportan un accid3nt3 en la #Tenancingo-#Tenango, antes del puente…",
+          "descripcion": "🚧 Reportan un accid3nt3 en la #Tenancingo-#Tenango, antes del puente del #Capulín, rumbo a #TenangoDelValle \n\nhttps://lajornadaestadodemexico.com/accidente-carretera-tenancingo-tenango-puente-capulin/",
+          "recomendacion": "",
+          "fecha": "22 diciembre 2026 · 10:54 CST",
+          "fecha_iso": "2026-12-22T10:54:00-06:00",
+          "fuente": "Telegram @jornadaedomex",
+          "url": "https://t.me/jornadaedomex/12943",
+          "dot_color": "#e67e22",
+          "badge": "badge-cierre-parcial",
+          "badge_txt": "CIERRE PARCIAL"
+        }
+      ]
+    }
+  ],
+  "para_mapa": []
 }
