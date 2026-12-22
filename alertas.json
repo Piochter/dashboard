@@ -1,12 +1,11 @@
 {
-  "ultima_actualizacion": "2026-12-21T19:42:18.012860-06:00",
-  "ultima_actualizacion_legible": "21 de diciembre de 2026 · 19:42 CST",
-  "total": 3,
+  "ultima_actualizacion": "2026-12-22T01:57:48.780079-06:00",
+  "ultima_actualizacion_legible": "22 de diciembre de 2026 · 01:57 CST",
+  "total": 2,
   "ventana": "ultimos 720 minutos",
   "fuentes": [
     "Google News",
-    "Quadratin + regionales",
-    "Telegram"
+    "Medios regionales"
   ],
   "grupos": [
     {
@@ -40,51 +39,21 @@
       "col2": true,
       "alertas": [
         {
-          "id": "0186f586",
+          "id": "86292d71",
           "tipo": "cierre_parcial",
-          "ruta": "Choque en tramo Ocozocoautla-Malpaso deja 1 muerto y 28 personas…",
-          "descripcion": "Choque en tramo Ocozocoautla-Malpaso deja 1 muerto y 28 personas heridas. Elementos de la Guardia Estatal de Caminos de la Secretaría de Seguridad del Pueblo (SSP) acudieron al lugar para brindar auxilio",
+          "ruta": "Choque entre moto y bicicleta deja un muerto y un…",
+          "descripcion": "Choque entre moto y bicicleta deja un muerto y un lesionado grave en Irapuato; cierran vía. El conductor de la moto resultó gravemente lesionado y fue trasladado a un hospital; autoridades cerraron la vialidad e iniciaron las diligencias.",
           "recomendacion": "",
-          "fecha": "21 diciembre 2026 · 15:06 CST",
-          "fecha_iso": "2026-12-21T15:06:00-06:00",
-          "fuente": "Quadratin Chiapas",
-          "url": "https://chiapas.quadratin.com.mx/principal/choque-en-tramo-ocozocoautla-malpaso-deja-1-muerto-y-28-personas-heridas/",
+          "fecha": "21 diciembre 2026 · 23:59 CST",
+          "fecha_iso": "2026-12-21T23:59:00-06:00",
+          "fuente": "AM Guanajuato",
+          "url": "https://www.am.com.mx/irapuato/2026/12/21/choque-entre-moto-y-bicicleta-deja-un-muerto-y-un-lesionado-grave-en-irapuato-cierran-via-1880164.html",
           "dot_color": "#e67e22",
           "badge": "badge-cierre-parcial",
           "badge_txt": "CIERRE PARCIAL"
-        },
-        {
-          "id": "7927b72c",
-          "tipo": "cierre_parcial",
-          "ruta": "autopista Ocozocoautla-Las Choapas",
-          "descripcion": "**Choque por alcance entre autobús y tráiler deja un muerto y 28 heridos**\n\nUna persona fallecida y 28 más lesionadas dejó un choque entre un autobús de pasajeros y un tráiler registrado en la autopista Ocozocoautla-Las Choapas, a la altura del kilómetro 156,\n\n[Leer la nota completa](https://alertachiapas.com/2026/12/21/choque-por-alcance-entre-autobus-y-trailer-deja-un-muerto-y-28-heridos/)",
-          "recomendacion": "",
-          "fecha": "21 diciembre 2026 · 13:35 CST",
-          "fecha_iso": "2026-12-21T13:35:00-06:00",
-          "fuente": "Telegram @AlertaChiapas",
-          "url": "https://t.me/AlertaChiapas/4101",
-          "dot_color": "#e67e22",
-          "badge": "badge-cierre-parcial",
-          "badge_txt": "CIERRE PARCIAL",
-          "lat": 21.0,
-          "lon": -104.0
         }
       ]
     }
   ],
-  "para_mapa": [
-    {
-      "id": "7927b72c",
-      "tipo": "cierre_parcial",
-      "ruta": "autopista Ocozocoautla-Las Choapas",
-      "descripcion": "**Choque por alcance entre autobús y tráiler deja un muerto y 28 heridos**\n\nUna persona fallecida y 28 más lesionadas dejó un choque entre un autobús de pasajeros y un tráiler registrado en la autopista Ocozocoautla-Las Choapas, a la altura del kilómetro 156,\n\n[Leer la nota completa](https://alertachiapas.com/2026/12/21/choque-por-alcance-entre-autobus-y-trailer-deja-un-muerto-y-28-heridos/)",
-      "fecha": "21 diciembre 2026 · 13:35 CST",
-      "fuente": "Telegram @AlertaChiapas",
-      "url": "https://t.me/AlertaChiapas/4101",
-      "dot_color": "#e67e22",
-      "badge_txt": "CIERRE PARCIAL",
-      "lat": 21.0,
-      "lon": -104.0
-    }
-  ]
+  "para_mapa": []
 }
