@@ -1,12 +1,10 @@
 {
-  "ultima_actualizacion": "2026-12-22T19:05:38.632740-06:00",
-  "ultima_actualizacion_legible": "22 de diciembre de 2026 · 19:05 CST",
-  "total": 3,
+  "ultima_actualizacion": "2026-12-23T01:12:28.545189-06:00",
+  "ultima_actualizacion_legible": "23 de diciembre de 2026 · 01:12 CST",
+  "total": 1,
   "ventana": "ultimos 720 minutos",
   "fuentes": [
-    "Medios regionales",
-    "Quadratin + regionales",
-    "Telegram"
+    "Quadratin + regionales"
   ],
   "grupos": [
     {
@@ -17,45 +15,15 @@
       "col2": true,
       "alertas": [
         {
-          "id": "175259ba",
+          "id": "dd853bcc",
           "tipo": "cierre_parcial",
-          "ruta": "libramiento en SJR",
-          "descripcion": "Fatal accidente en el macrolibramiento en SJR. La camioneta derrapó y se estrelló contra un tráiler The post Fatal accidente en el macrolibramiento en SJR appeared first on Quadratin Querétaro.",
+          "ruta": "WWE: Muere Centella, luchadora de AAA a los 25 años…",
+          "descripcion": "WWE: Muere Centella, luchadora de AAA a los 25 años en accidente de auto. En la carretera Zitácuaro-Tuzantla",
           "recomendacion": "",
-          "fecha": "22 diciembre 2026 · 18:30 CST",
-          "fecha_iso": "2026-12-22T18:30:00-06:00",
-          "fuente": "Quadratin Queretaro",
-          "url": "https://queretaro.quadratin.com.mx/fatal-accidente-en-el-macrolibramiento-en-sjr/",
-          "dot_color": "#e67e22",
-          "badge": "badge-cierre-parcial",
-          "badge_txt": "CIERRE PARCIAL",
-          "lat": 20.59,
-          "lon": -100.39
-        },
-        {
-          "id": "13045ad7",
-          "tipo": "cierre_parcial",
-          "ruta": "Cierre del Tren Ligero provoca largas filas de espera y…",
-          "descripcion": "Cierre del Tren Ligero provoca largas filas de espera y retrasos en Tasqueña. Las labores de mantenimiento en el tramo Las Torres-Tasqueña obligan a los pasajeros a utilizar unidades gratuitas de RTP para completar sus recorridos",
-          "recomendacion": "",
-          "fecha": "22 diciembre 2026 · 11:53 CST",
-          "fecha_iso": "2026-12-22T11:53:00-06:00",
-          "fuente": "El Sol de Mexico",
-          "url": "https://oem.com.mx/elsoldemexico/metropoli/cierre-del-tren-ligero-provoca-largas-filas-de-espera-y-retrasos-en-tasquena-33703658",
-          "dot_color": "#e67e22",
-          "badge": "badge-cierre-parcial",
-          "badge_txt": "CIERRE PARCIAL"
-        },
-        {
-          "id": "5c56842c",
-          "tipo": "cierre_parcial",
-          "ruta": "🚧 Reportan un accid3nt3 en la #Tenancingo-#Tenango, antes del puente…",
-          "descripcion": "🚧 Reportan un accid3nt3 en la #Tenancingo-#Tenango, antes del puente del #Capulín, rumbo a #TenangoDelValle \n\nhttps://lajornadaestadodemexico.com/accidente-carretera-tenancingo-tenango-puente-capulin/",
-          "recomendacion": "",
-          "fecha": "22 diciembre 2026 · 10:54 CST",
-          "fecha_iso": "2026-12-22T10:54:00-06:00",
-          "fuente": "Telegram @jornadaedomex",
-          "url": "https://t.me/jornadaedomex/12943",
+          "fecha": "22 diciembre 2026 · 21:12 CST",
+          "fecha_iso": "2026-12-22T21:12:00-06:00",
+          "fuente": "Quadratin Guerrero",
+          "url": "https://guerrero.quadratin.com.mx/wwe-muere-centella-luchadora-de-aaa-a-los-25-anos-en-accidente-de-auto/",
           "dot_color": "#e67e22",
           "badge": "badge-cierre-parcial",
           "badge_txt": "CIERRE PARCIAL"
@@ -63,19 +31,5 @@
       ]
     }
   ],
-  "para_mapa": [
-    {
-      "id": "175259ba",
-      "tipo": "cierre_parcial",
-      "ruta": "libramiento en SJR",
-      "descripcion": "Fatal accidente en el macrolibramiento en SJR. La camioneta derrapó y se estrelló contra un tráiler The post Fatal accidente en el macrolibramiento en SJR appeared first on Quadratin Querétaro.",
-      "fecha": "22 diciembre 2026 · 18:30 CST",
-      "fuente": "Quadratin Queretaro",
-      "url": "https://queretaro.quadratin.com.mx/fatal-accidente-en-el-macrolibramiento-en-sjr/",
-      "dot_color": "#e67e22",
-      "badge_txt": "CIERRE PARCIAL",
-      "lat": 20.59,
-      "lon": -100.39
-    }
-  ]
+  "para_mapa": []
 }
