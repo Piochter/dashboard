@@ -1,9 +1,10 @@
 {
-  "ultima_actualizacion": "2026-12-23T01:12:28.545189-06:00",
-  "ultima_actualizacion_legible": "23 de diciembre de 2026 · 01:12 CST",
-  "total": 1,
+  "ultima_actualizacion": "2026-12-23T08:52:00.482666-06:00",
+  "ultima_actualizacion_legible": "23 de diciembre de 2026 · 08:52 CST",
+  "total": 3,
   "ventana": "ultimos 720 minutos",
   "fuentes": [
+    "Google News",
     "Quadratin + regionales"
   ],
   "grupos": [
@@ -14,6 +15,36 @@
       "label": "CIERRE PARCIAL / ACCIDENTES",
       "col2": true,
       "alertas": [
+        {
+          "id": "65c5736c",
+          "tipo": "cierre_parcial",
+          "ruta": "Muere Centella, luchadora de AAA a los 25 años en…",
+          "descripcion": "Muere Centella, luchadora de AAA a los 25 años en accidente de auto. Falleció tras sufrir un accidente automovilístico en la carretera Zitácuaro-Tuzantla",
+          "recomendacion": "",
+          "fecha": "23 diciembre 2026 · 08:14 CST",
+          "fecha_iso": "2026-12-23T08:14:00-06:00",
+          "fuente": "Quadratin Oaxaca",
+          "url": "https://oaxaca.quadratin.com.mx/muere-centella-luchadora-de-aaa-a-los-25-anos-en-accidente-de-auto/",
+          "dot_color": "#e67e22",
+          "badge": "badge-cierre-parcial",
+          "badge_txt": "CIERRE PARCIAL"
+        },
+        {
+          "id": "63c4a11d",
+          "tipo": "cierre_parcial",
+          "ruta": "CAPUFE hoy 23 de diciembre: accidentes y tráfico en México-Querétaro,…",
+          "descripcion": "CAPUFE hoy 23 de diciembre: accidentes y tráfico en México-Querétaro, Córdoba-Veracruz y otras autopistas - Eje Central. CAPUFE hoy 23 de diciembre: accidentes y tráfico en México-Querétaro, Córdoba-Veracruz y otras autopistas Eje Central",
+          "recomendacion": "",
+          "fecha": "23 diciembre 2026 · 07:36 CST",
+          "fecha_iso": "2026-12-23T07:36:00-06:00",
+          "fuente": "Eje Central",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOM2stZVZTTXkxV1JmNlc0MnhicnFBWUFNLW1UNDdlN0JJU0ZYMlhtMUJsTUc1SHNQaDFfY0k3VmV0c1B2MHJDMlJfZWFtVGZ3STlQdDZwSkhsRnFMS3JOZzdqaG9YQmdIdElLMGVRZ0VFXzJHNFJBY3JxTUN2bG9FZnJWT0daVGZiRnBsUXEtNF9MejVyUV95eE9BQWhNM3NodVJwc2VqVXZBY21fOGFRc2QzemJhZzl1OG43SC11VzVoWG1aa2paQWFrYUFGMWRiMDk1cFo3LXI4YlBkUkE?oc=5",
+          "dot_color": "#e67e22",
+          "badge": "badge-cierre-parcial",
+          "badge_txt": "CIERRE PARCIAL",
+          "lat": 20.1,
+          "lon": -99.5
+        },
         {
           "id": "dd853bcc",
           "tipo": "cierre_parcial",
@@ -31,5 +62,19 @@
       ]
     }
   ],
-  "para_mapa": []
+  "para_mapa": [
+    {
+      "id": "63c4a11d",
+      "tipo": "cierre_parcial",
+      "ruta": "CAPUFE hoy 23 de diciembre: accidentes y tráfico en México-Querétaro,…",
+      "descripcion": "CAPUFE hoy 23 de diciembre: accidentes y tráfico en México-Querétaro, Córdoba-Veracruz y otras autopistas - Eje Central. CAPUFE hoy 23 de diciembre: accidentes y tráfico en México-Querétaro, Córdoba-Veracruz y otras autopistas Eje Central",
+      "fecha": "23 diciembre 2026 · 07:36 CST",
+      "fuente": "Eje Central",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOM2stZVZTTXkxV1JmNlc0MnhicnFBWUFNLW1UNDdlN0JJU0ZYMlhtMUJsTUc1SHNQaDFfY0k3VmV0c1B2MHJDMlJfZWFtVGZ3STlQdDZwSkhsRnFMS3JOZzdqaG9YQmdIdElLMGVRZ0VFXzJHNFJBY3JxTUN2bG9FZnJWT0daVGZiRnBsUXEtNF9MejVyUV95eE9BQWhNM3NodVJwc2VqVXZBY21fOGFRc2QzemJhZzl1OG43SC11VzVoWG1aa2paQWFrYUFGMWRiMDk1cFo3LXI4YlBkUkE?oc=5",
+      "dot_color": "#e67e22",
+      "badge_txt": "CIERRE PARCIAL",
+      "lat": 20.1,
+      "lon": -99.5
+    }
+  ]
 }
