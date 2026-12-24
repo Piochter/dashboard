@@ -1,110 +1,12 @@
 {
-  "ultima_actualizacion": "2026-12-23T18:34:46.117898-06:00",
-  "ultima_actualizacion_legible": "23 de diciembre de 2026 · 18:34 CST",
-  "total": 3,
+  "ultima_actualizacion": "2026-12-24T00:43:50.414556-06:00",
+  "ultima_actualizacion_legible": "24 de diciembre de 2026 · 00:43 CST",
+  "total": 0,
   "ventana": "ultimos 720 minutos",
   "fuentes": [
-    "Google News",
-    "Quadratin + regionales"
+    "Google News"
   ],
-  "grupos": [
-    {
-      "tipo": "cierre_parcial",
-      "color": "amarillo",
-      "icono": "🟡",
-      "label": "CIERRE PARCIAL / ACCIDENTES",
-      "col2": true,
-      "alertas": [
-        {
-          "id": "6a1ded03",
-          "tipo": "cierre_parcial",
-          "ruta": "carretera Veracruz-Xalapa",
-          "descripcion": "Cuatro fallecidos en accidente de autobuses en carretera Veracruz-Xalapa. Un saldo cuatro fallecidos y 30 lesionados",
-          "recomendacion": "",
-          "fecha": "23 diciembre 2026 · 12:42 CST",
-          "fecha_iso": "2026-12-23T12:42:00-06:00",
-          "fuente": "Quadratin Chiapas",
-          "url": "https://chiapas.quadratin.com.mx/sucesos/cuatro-fallecidos-en-accidente-de-autobuses-en-carretera-veracruz-xalapa/",
-          "dot_color": "#e67e22",
-          "badge": "badge-cierre-parcial",
-          "badge_txt": "CIERRE PARCIAL",
-          "lat": 19.18,
-          "lon": -96.14
-        },
-        {
-          "id": "788069ba",
-          "tipo": "cierre_parcial",
-          "ruta": "carretera Veracruz-Xalapa",
-          "descripcion": "Deja choque de autobuses 4 muertos en carretera Veracruz-Xalapa. Se reporta que siete personas lesionadas se trasladaron por sus propios medios.",
-          "recomendacion": "",
-          "fecha": "23 diciembre 2026 · 12:38 CST",
-          "fecha_iso": "2026-12-23T12:38:00-06:00",
-          "fuente": "Quadratin Oaxaca",
-          "url": "https://oaxaca.quadratin.com.mx/deja-choque-de-autobuses-4-muertos-en-carretera-veracruz-xalapa/",
-          "dot_color": "#e67e22",
-          "badge": "badge-cierre-parcial",
-          "badge_txt": "CIERRE PARCIAL",
-          "lat": 19.18,
-          "lon": -96.14
-        },
-        {
-          "id": "63c4a11d",
-          "tipo": "cierre_parcial",
-          "ruta": "CAPUFE hoy 23 de diciembre: accidentes y tráfico en México-Querétaro,…",
-          "descripcion": "CAPUFE hoy 23 de diciembre: accidentes y tráfico en México-Querétaro, Córdoba-Veracruz y otras autopistas - Eje Central. CAPUFE hoy 23 de diciembre: accidentes y tráfico en México-Querétaro, Córdoba-Veracruz y otras autopistas Eje Central",
-          "recomendacion": "",
-          "fecha": "23 diciembre 2026 · 07:36 CST",
-          "fecha_iso": "2026-12-23T07:36:00-06:00",
-          "fuente": "Eje Central",
-          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOM2stZVZTTXkxV1JmNlc0MnhicnFBWUFNLW1UNDdlN0JJU0ZYMlhtMUJsTUc1SHNQaDFfY0k3VmV0c1B2MHJDMlJfZWFtVGZ3STlQdDZwSkhsRnFMS3JOZzdqaG9YQmdIdElLMGVRZ0VFXzJHNFJBY3JxTUN2bG9FZnJWT0daVGZiRnBsUXEtNF9MejVyUV95eE9BQWhNM3NodVJwc2VqVXZBY21fOGFRc2QzemJhZzl1OG43SC11VzVoWG1aa2paQWFrYUFGMWRiMDk1cFo3LXI4YlBkUkE?oc=5",
-          "dot_color": "#e67e22",
-          "badge": "badge-cierre-parcial",
-          "badge_txt": "CIERRE PARCIAL",
-          "lat": 20.1,
-          "lon": -99.5
-        }
-      ]
-    }
-  ],
-  "para_mapa": [
-    {
-      "id": "6a1ded03",
-      "tipo": "cierre_parcial",
-      "ruta": "carretera Veracruz-Xalapa",
-      "descripcion": "Cuatro fallecidos en accidente de autobuses en carretera Veracruz-Xalapa. Un saldo cuatro fallecidos y 30 lesionados",
-      "fecha": "23 diciembre 2026 · 12:42 CST",
-      "fuente": "Quadratin Chiapas",
-      "url": "https://chiapas.quadratin.com.mx/sucesos/cuatro-fallecidos-en-accidente-de-autobuses-en-carretera-veracruz-xalapa/",
-      "dot_color": "#e67e22",
-      "badge_txt": "CIERRE PARCIAL",
-      "lat": 19.18,
-      "lon": -96.14
-    },
-    {
-      "id": "788069ba",
-      "tipo": "cierre_parcial",
-      "ruta": "carretera Veracruz-Xalapa",
-      "descripcion": "Deja choque de autobuses 4 muertos en carretera Veracruz-Xalapa. Se reporta que siete personas lesionadas se trasladaron por sus propios medios.",
-      "fecha": "23 diciembre 2026 · 12:38 CST",
-      "fuente": "Quadratin Oaxaca",
-      "url": "https://oaxaca.quadratin.com.mx/deja-choque-de-autobuses-4-muertos-en-carretera-veracruz-xalapa/",
-      "dot_color": "#e67e22",
-      "badge_txt": "CIERRE PARCIAL",
-      "lat": 19.18,
-      "lon": -96.14
-    },
-    {
-      "id": "63c4a11d",
-      "tipo": "cierre_parcial",
-      "ruta": "CAPUFE hoy 23 de diciembre: accidentes y tráfico en México-Querétaro,…",
-      "descripcion": "CAPUFE hoy 23 de diciembre: accidentes y tráfico en México-Querétaro, Córdoba-Veracruz y otras autopistas - Eje Central. CAPUFE hoy 23 de diciembre: accidentes y tráfico en México-Querétaro, Córdoba-Veracruz y otras autopistas Eje Central",
-      "fecha": "23 diciembre 2026 · 07:36 CST",
-      "fuente": "Eje Central",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOM2stZVZTTXkxV1JmNlc0MnhicnFBWUFNLW1UNDdlN0JJU0ZYMlhtMUJsTUc1SHNQaDFfY0k3VmV0c1B2MHJDMlJfZWFtVGZ3STlQdDZwSkhsRnFMS3JOZzdqaG9YQmdIdElLMGVRZ0VFXzJHNFJBY3JxTUN2bG9FZnJWT0daVGZiRnBsUXEtNF9MejVyUV95eE9BQWhNM3NodVJwc2VqVXZBY21fOGFRc2QzemJhZzl1OG43SC11VzVoWG1aa2paQWFrYUFGMWRiMDk1cFo3LXI4YlBkUkE?oc=5",
-      "dot_color": "#e67e22",
-      "badge_txt": "CIERRE PARCIAL",
-      "lat": 20.1,
-      "lon": -99.5
-    }
-  ]
+  "grupos": [],
+  "para_mapa": [],
+  "nota": "Sin alertas activas en la ventana de tiempo configurada."
 }
