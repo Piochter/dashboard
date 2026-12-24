@@ -1,12 +1,51 @@
 {
-  "ultima_actualizacion": "2026-12-24T00:43:50.414556-06:00",
-  "ultima_actualizacion_legible": "24 de diciembre de 2026 · 00:43 CST",
-  "total": 0,
+  "ultima_actualizacion": "2026-12-24T08:24:22.845504-06:00",
+  "ultima_actualizacion_legible": "24 de diciembre de 2026 · 08:24 CST",
+  "total": 1,
   "ventana": "ultimos 720 minutos",
   "fuentes": [
-    "Google News"
+    "Medios nacionales"
   ],
-  "grupos": [],
-  "para_mapa": [],
-  "nota": "Sin alertas activas en la ventana de tiempo configurada."
+  "grupos": [
+    {
+      "tipo": "bloqueo",
+      "color": "rojo",
+      "icono": "⛔",
+      "label": "BLOQUEOS / MANIFESTACIONES",
+      "col2": false,
+      "alertas": [
+        {
+          "id": "c482c240",
+          "tipo": "bloqueo",
+          "ruta": "Revive caudal del río Batán, tras el cierre de pozos…",
+          "descripcion": "Revive caudal del río Batán, tras el cierre de pozos que surten a Puebla. Acuexcomac, Pue., El caudal del río Batán, ubicado a unos tres kilómetros del centro de Santa María Acuexcomac, volvió a fluir luego de que pobladores de esta comunidad y de Nealtican cerraron nueve pozos que abastecían a colonias de la capital poblana.",
+          "recomendacion": "",
+          "fecha": "24 diciembre 2026 · 04:32 CST",
+          "fecha_iso": "2026-12-24T04:32:00-06:00",
+          "fuente": "La Jornada Estados",
+          "url": "https://www.jornada.com.mx/2026/12/24/estados/026n1est?partner=rss",
+          "dot_color": "#8e44ad",
+          "badge": "badge-bloqueo",
+          "badge_txt": "BLOQUEO",
+          "lat": 19.04,
+          "lon": -98.2
+        }
+      ]
+    }
+  ],
+  "para_mapa": [
+    {
+      "id": "c482c240",
+      "tipo": "bloqueo",
+      "ruta": "Revive caudal del río Batán, tras el cierre de pozos…",
+      "descripcion": "Revive caudal del río Batán, tras el cierre de pozos que surten a Puebla. Acuexcomac, Pue., El caudal del río Batán, ubicado a unos tres kilómetros del centro de Santa María Acuexcomac, volvió a fluir luego de que pobladores de esta comunidad y de Nealtican cerraron nueve pozos que abastecían a colonias de la capital poblana.",
+      "fecha": "24 diciembre 2026 · 04:32 CST",
+      "fuente": "La Jornada Estados",
+      "url": "https://www.jornada.com.mx/2026/12/24/estados/026n1est?partner=rss",
+      "dot_color": "#8e44ad",
+      "badge_txt": "BLOQUEO",
+      "lat": 19.04,
+      "lon": -98.2
+    }
+  ]
 }
