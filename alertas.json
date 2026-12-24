@@ -1,7 +1,7 @@
 {
-  "ultima_actualizacion": "2026-12-23T14:19:54.510444-06:00",
-  "ultima_actualizacion_legible": "23 de diciembre de 2026 · 14:19 CST",
-  "total": 6,
+  "ultima_actualizacion": "2026-12-23T18:34:46.117898-06:00",
+  "ultima_actualizacion_legible": "23 de diciembre de 2026 · 18:34 CST",
+  "total": 3,
   "ventana": "ultimos 720 minutos",
   "fuentes": [
     "Google News",
@@ -15,22 +15,6 @@
       "label": "CIERRE PARCIAL / ACCIDENTES",
       "col2": true,
       "alertas": [
-        {
-          "id": "4619afd0",
-          "tipo": "cierre_parcial",
-          "ruta": "carretera Veracruz-Xalapa",
-          "descripcion": "Suman 4 muertos por choque de autobuses en carretera Veracruz-Xalapa. Un bebé dentro de los fallecidos",
-          "recomendacion": "",
-          "fecha": "23 diciembre 2026 · 13:45 CST",
-          "fecha_iso": "2026-12-23T13:45:00-06:00",
-          "fuente": "Quadratin Tabasco",
-          "url": "https://tabasco.quadratin.com.mx/sucesos/suman-4-muertos-por-choque-de-autobuses-en-carretera-veracruz-xalapa/",
-          "dot_color": "#e67e22",
-          "badge": "badge-cierre-parcial",
-          "badge_txt": "CIERRE PARCIAL",
-          "lat": 19.18,
-          "lon": -96.14
-        },
         {
           "id": "6a1ded03",
           "tipo": "cierre_parcial",
@@ -64,38 +48,6 @@
           "lon": -96.14
         },
         {
-          "id": "a3c24c2e",
-          "tipo": "cierre_parcial",
-          "ruta": "autopista Córdoba-Veracruz",
-          "descripcion": "Se incendia tráiler en autopista Córdoba-Veracruz. Colisionó contra la infraestructura del puente",
-          "recomendacion": "",
-          "fecha": "23 diciembre 2026 · 12:01 CST",
-          "fecha_iso": "2026-12-23T12:01:00-06:00",
-          "fuente": "Quadratin Veracruz",
-          "url": "https://veracruz.quadratin.com.mx/se-incendia-trailer-en-autopista-cordoba-veracruz/",
-          "dot_color": "#e67e22",
-          "badge": "badge-cierre-parcial",
-          "badge_txt": "CIERRE PARCIAL",
-          "lat": 19.18,
-          "lon": -96.14
-        },
-        {
-          "id": "eac67184",
-          "tipo": "cierre_parcial",
-          "ruta": "carretera Veracruz-Xalapa",
-          "descripcion": "Choque deja 2 muertos y más de 30 heridos en carretera Veracruz-Xalapa. Se presume que la densa niebla provocó el percance",
-          "recomendacion": "",
-          "fecha": "23 diciembre 2026 · 11:45 CST",
-          "fecha_iso": "2026-12-23T11:45:00-06:00",
-          "fuente": "Quadratin Tabasco",
-          "url": "https://tabasco.quadratin.com.mx/sucesos/choque-deja-2-muertos-y-mas-de-30-heridos-en-carretera-veracruz-xalapa/",
-          "dot_color": "#e67e22",
-          "badge": "badge-cierre-parcial",
-          "badge_txt": "CIERRE PARCIAL",
-          "lat": 19.18,
-          "lon": -96.14
-        },
-        {
           "id": "63c4a11d",
           "tipo": "cierre_parcial",
           "ruta": "CAPUFE hoy 23 de diciembre: accidentes y tráfico en México-Querétaro,…",
@@ -115,19 +67,6 @@
     }
   ],
   "para_mapa": [
-    {
-      "id": "4619afd0",
-      "tipo": "cierre_parcial",
-      "ruta": "carretera Veracruz-Xalapa",
-      "descripcion": "Suman 4 muertos por choque de autobuses en carretera Veracruz-Xalapa. Un bebé dentro de los fallecidos",
-      "fecha": "23 diciembre 2026 · 13:45 CST",
-      "fuente": "Quadratin Tabasco",
-      "url": "https://tabasco.quadratin.com.mx/sucesos/suman-4-muertos-por-choque-de-autobuses-en-carretera-veracruz-xalapa/",
-      "dot_color": "#e67e22",
-      "badge_txt": "CIERRE PARCIAL",
-      "lat": 19.18,
-      "lon": -96.14
-    },
     {
       "id": "6a1ded03",
       "tipo": "cierre_parcial",
@@ -149,32 +88,6 @@
       "fecha": "23 diciembre 2026 · 12:38 CST",
       "fuente": "Quadratin Oaxaca",
       "url": "https://oaxaca.quadratin.com.mx/deja-choque-de-autobuses-4-muertos-en-carretera-veracruz-xalapa/",
-      "dot_color": "#e67e22",
-      "badge_txt": "CIERRE PARCIAL",
-      "lat": 19.18,
-      "lon": -96.14
-    },
-    {
-      "id": "a3c24c2e",
-      "tipo": "cierre_parcial",
-      "ruta": "autopista Córdoba-Veracruz",
-      "descripcion": "Se incendia tráiler en autopista Córdoba-Veracruz. Colisionó contra la infraestructura del puente",
-      "fecha": "23 diciembre 2026 · 12:01 CST",
-      "fuente": "Quadratin Veracruz",
-      "url": "https://veracruz.quadratin.com.mx/se-incendia-trailer-en-autopista-cordoba-veracruz/",
-      "dot_color": "#e67e22",
-      "badge_txt": "CIERRE PARCIAL",
-      "lat": 19.18,
-      "lon": -96.14
-    },
-    {
-      "id": "eac67184",
-      "tipo": "cierre_parcial",
-      "ruta": "carretera Veracruz-Xalapa",
-      "descripcion": "Choque deja 2 muertos y más de 30 heridos en carretera Veracruz-Xalapa. Se presume que la densa niebla provocó el percance",
-      "fecha": "23 diciembre 2026 · 11:45 CST",
-      "fuente": "Quadratin Tabasco",
-      "url": "https://tabasco.quadratin.com.mx/sucesos/choque-deja-2-muertos-y-mas-de-30-heridos-en-carretera-veracruz-xalapa/",
       "dot_color": "#e67e22",
       "badge_txt": "CIERRE PARCIAL",
       "lat": 19.18,
