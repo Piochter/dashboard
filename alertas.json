@@ -1,32 +1,32 @@
 {
-  "ultima_actualizacion": "2026-12-26T03:53:22.249288-06:00",
-  "ultima_actualizacion_legible": "26 de diciembre de 2026 · 03:53 CST",
+  "ultima_actualizacion": "2026-12-26T09:58:54.981119-06:00",
+  "ultima_actualizacion_legible": "26 de diciembre de 2026 · 09:58 CST",
   "total": 1,
   "ventana": "ultimos 720 minutos",
   "fuentes": [
-    "Google News"
+    "Medios regionales"
   ],
   "grupos": [
     {
-      "tipo": "cierre_parcial",
-      "color": "amarillo",
-      "icono": "🟡",
-      "label": "CIERRE PARCIAL / ACCIDENTES",
-      "col2": true,
+      "tipo": "bloqueo",
+      "color": "rojo",
+      "icono": "⛔",
+      "label": "BLOQUEOS / MANIFESTACIONES",
+      "col2": false,
       "alertas": [
         {
-          "id": "941ce43b",
-          "tipo": "cierre_parcial",
-          "ruta": "EN VIVO: Accidentes en carreteras HOY 25 de diciembre; reportan…",
-          "descripcion": "EN VIVO: Accidentes en carreteras HOY 25 de diciembre; reportan cierres y tráfico en estas vías - TV Azteca. EN VIVO: Accidentes en carreteras HOY 25 de diciembre; reportan cierres y tráfico en estas vías TV Azteca",
+          "id": "0197f6ce",
+          "tipo": "bloqueo",
+          "ruta": "Resumen 2026 | Operativo en Tapalpa: Cayó \"El Mencho\" el…",
+          "descripcion": "Resumen 2026 | Operativo en Tapalpa: Cayó \"El Mencho\" el 22 de febrero. Fuerzas Especiales del Ejército, la Fuerza Aérea y la Guardia Nacional participaron en la operación; el líder criminal murió durante su traslado a la Ciudad de México",
           "recomendacion": "",
-          "fecha": "25 diciembre 2026 · 16:32 CST",
-          "fecha_iso": "2026-12-25T16:32:00-06:00",
-          "fuente": "TV Azteca",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQdnl4U2lZODZYd3dpUFlnN0lvYzFnbGVjVzFucklTNkQ1WnRfY2M0ZWRGQU41NmVTVEhDQ1FXb3V1RXQ5czN6elRKdlo5aVM2UzVKdWdJQlVkS0Z1d1ZNaGpkajZQYWlqQjUzMVJYRTVkZFhsZ21xcXJTT256UnZtNy02YkR6Q081cGJVZmZ3N3dYdVRsQTByNFZwRnV2TFk2dEtUNUg5TjJQbVF2SGlqM0ZTSXFCQ3ZWSG1fakpkSWMybDBlSW51eGk2OA?oc=5",
-          "dot_color": "#e67e22",
-          "badge": "badge-cierre-parcial",
-          "badge_txt": "CIERRE PARCIAL"
+          "fecha": "26 diciembre 2026 · 09:05 CST",
+          "fecha_iso": "2026-12-26T09:05:00-06:00",
+          "fuente": "El Informador Jalisco",
+          "url": "https://www.informador.mx/jalisco/resumen-2026-operativo-en-tapalpa-cayo-el-mencho-el-22-de-febrero-20261222-0031.html",
+          "dot_color": "#8e44ad",
+          "badge": "badge-bloqueo",
+          "badge_txt": "BLOQUEO"
         }
       ]
     }
