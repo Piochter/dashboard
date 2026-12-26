@@ -1,6 +1,6 @@
 {
-  "ultima_actualizacion": "2026-12-26T09:58:54.981119-06:00",
-  "ultima_actualizacion_legible": "26 de diciembre de 2026 · 09:58 CST",
+  "ultima_actualizacion": "2026-12-26T13:58:47.368383-06:00",
+  "ultima_actualizacion_legible": "26 de diciembre de 2026 · 13:58 CST",
   "total": 1,
   "ventana": "ultimos 720 minutos",
   "fuentes": [
@@ -8,25 +8,25 @@
   ],
   "grupos": [
     {
-      "tipo": "bloqueo",
-      "color": "rojo",
-      "icono": "⛔",
-      "label": "BLOQUEOS / MANIFESTACIONES",
-      "col2": false,
+      "tipo": "cierre_parcial",
+      "color": "amarillo",
+      "icono": "🟡",
+      "label": "CIERRE PARCIAL / ACCIDENTES",
+      "col2": true,
       "alertas": [
         {
-          "id": "0197f6ce",
-          "tipo": "bloqueo",
-          "ruta": "Resumen 2026 | Operativo en Tapalpa: Cayó \"El Mencho\" el…",
-          "descripcion": "Resumen 2026 | Operativo en Tapalpa: Cayó \"El Mencho\" el 22 de febrero. Fuerzas Especiales del Ejército, la Fuerza Aérea y la Guardia Nacional participaron en la operación; el líder criminal murió durante su traslado a la Ciudad de México",
+          "id": "e341fb0a",
+          "tipo": "cierre_parcial",
+          "ruta": "Vuelca su camioneta a máxima velocidad y queda prensado en…",
+          "descripcion": "Vuelca su camioneta a máxima velocidad y queda prensado en la Acámbaro-Parácuaro. Fue en la carretera rural que comunica con la comunidad de Parácuaro. De manera preliminar, se señaló el exceso de velocidad como posible causa del accidente.",
           "recomendacion": "",
-          "fecha": "26 diciembre 2026 · 09:05 CST",
-          "fecha_iso": "2026-12-26T09:05:00-06:00",
-          "fuente": "El Informador Jalisco",
-          "url": "https://www.informador.mx/jalisco/resumen-2026-operativo-en-tapalpa-cayo-el-mencho-el-22-de-febrero-20261222-0031.html",
-          "dot_color": "#8e44ad",
-          "badge": "badge-bloqueo",
-          "badge_txt": "BLOQUEO"
+          "fecha": "26 diciembre 2026 · 11:03 CST",
+          "fecha_iso": "2026-12-26T11:03:00-06:00",
+          "fuente": "AM Guanajuato",
+          "url": "https://www.am.com.mx/guanajuato-sur/2026/12/26/volcadura-en-acambaro-paracuaro-deja-un-conductor-prensado-1881421.html",
+          "dot_color": "#e67e22",
+          "badge": "badge-cierre-parcial",
+          "badge_txt": "CIERRE PARCIAL"
         }
       ]
     }
