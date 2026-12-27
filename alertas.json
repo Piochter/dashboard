@@ -1,10 +1,12 @@
 {
-  "ultima_actualizacion": "2026-12-27T10:26:34.511165-06:00",
-  "ultima_actualizacion_legible": "27 de diciembre de 2026 · 10:26 CST",
-  "total": 1,
+  "ultima_actualizacion": "2026-12-27T14:51:39.157894-06:00",
+  "ultima_actualizacion_legible": "27 de diciembre de 2026 · 14:51 CST",
+  "total": 3,
   "ventana": "ultimos 720 minutos",
   "fuentes": [
-    "Medios nacionales"
+    "Medios nacionales",
+    "Medios regionales",
+    "Telegram"
   ],
   "grupos": [
     {
@@ -15,15 +17,15 @@
       "col2": false,
       "alertas": [
         {
-          "id": "1fdb1119",
+          "id": "a0e71574",
           "tipo": "cierre_total",
-          "ruta": "carretera por lluvias mantiene aisladas a comunidades del norte de Chiapas",
-          "descripcion": "Derrumbe en carretera por lluvias mantiene aisladas a comunidades del norte de Chiapas. Un derrumbe mantiene incomunicadas a diversas localidades entre los municipios de Pichucalco, Ixtacomitán y Solosuchiapa, en el norte de Chiapas, debido a las lluvias provocadas por el frente frío número 14, de acuerdo con un reporte de Protección Civil estatal.",
+          "ruta": "Derrumbe en carretera por lluvias mantiene aisladas a comunidades del…",
+          "descripcion": "Derrumbe en carretera por lluvias mantiene aisladas a comunidades del norte de Chiapas\nhttps://www.jornada.com.mx/2026/12/27/estados/021n2est?partner=rss\n\nUn derrumbe mantiene incomunicadas a diversas localidades entre los municipios de Pichucalco, Ixtacomitán y Solosuchiapa, en el norte de Chiapas, debido a las lluvias provocadas por el frente frío número 14, de acuerdo con un reporte de Protección Civil estatal.",
           "recomendacion": "",
-          "fecha": "27 diciembre 2026 · 04:55 CST",
-          "fecha_iso": "2026-12-27T04:55:00-06:00",
-          "fuente": "La Jornada Estados",
-          "url": "https://www.jornada.com.mx/2026/12/27/estados/021n2est?partner=rss",
+          "fecha": "27 diciembre 2026 · 12:22 CST",
+          "fecha_iso": "2026-12-27T12:22:00-06:00",
+          "fuente": "Telegram @NOTMEX",
+          "url": "https://t.me/NOTMEX/187981",
           "dot_color": "#e74c3c",
           "badge": "badge-cierre-total",
           "badge_txt": "CIERRE TOTAL",
@@ -31,17 +33,78 @@
           "lon": -93.12
         }
       ]
+    },
+    {
+      "tipo": "bloqueo",
+      "color": "rojo",
+      "icono": "⛔",
+      "label": "BLOQUEOS / MANIFESTACIONES",
+      "col2": false,
+      "alertas": [
+        {
+          "id": "bbcfeebd",
+          "tipo": "bloqueo",
+          "ruta": "Bloquean la México-Puebla para exigir búsqueda de Violeta Reyes, niña…",
+          "descripcion": "Bloquean la México-Puebla para exigir búsqueda de Violeta Reyes, niña desaparecida. Habitantes de Santa María Moyotzingo protestan en el kilómetro 93 para exigir avances en la localización de Violeta Reyes Orta, de 12 años",
+          "recomendacion": "",
+          "fecha": "27 diciembre 2026 · 14:02 CST",
+          "fecha_iso": "2026-12-27T14:02:00-06:00",
+          "fuente": "24 Horas",
+          "url": "https://24-horas.mx/estados/bloqueo-mexico-puebla-busqueda-violeta-reyes-orta/",
+          "dot_color": "#8e44ad",
+          "badge": "badge-bloqueo",
+          "badge_txt": "BLOQUEO",
+          "lat": 19.35,
+          "lon": -98.4
+        }
+      ]
+    },
+    {
+      "tipo": "cierre_parcial",
+      "color": "amarillo",
+      "icono": "🟡",
+      "label": "CIERRE PARCIAL / ACCIDENTES",
+      "col2": true,
+      "alertas": [
+        {
+          "id": "4e50c156",
+          "tipo": "cierre_parcial",
+          "ruta": "Jorge Uriel se niega a darle su moto a asaltantes…",
+          "descripcion": "Jorge Uriel se niega a darle su moto a asaltantes y lo matan a balazos en Irapuato. El crimen sucedió en una carretera entre comunidades rurales de Irapuato. Los asaltantes huyeron con su motocicleta tras quitarle la vida.",
+          "recomendacion": "",
+          "fecha": "27 diciembre 2026 · 10:38 CST",
+          "fecha_iso": "2026-12-27T10:38:00-06:00",
+          "fuente": "AM Guanajuato",
+          "url": "https://www.am.com.mx/irapuato/2026/12/27/asalto-en-irapuato-se-resiste-a-entregar-su-moto-y-lo-matan-1881682.html",
+          "dot_color": "#e67e22",
+          "badge": "badge-cierre-parcial",
+          "badge_txt": "CIERRE PARCIAL"
+        }
+      ]
     }
   ],
   "para_mapa": [
     {
-      "id": "1fdb1119",
+      "id": "bbcfeebd",
+      "tipo": "bloqueo",
+      "ruta": "Bloquean la México-Puebla para exigir búsqueda de Violeta Reyes, niña…",
+      "descripcion": "Bloquean la México-Puebla para exigir búsqueda de Violeta Reyes, niña desaparecida. Habitantes de Santa María Moyotzingo protestan en el kilómetro 93 para exigir avances en la localización de Violeta Reyes Orta, de 12 años",
+      "fecha": "27 diciembre 2026 · 14:02 CST",
+      "fuente": "24 Horas",
+      "url": "https://24-horas.mx/estados/bloqueo-mexico-puebla-busqueda-violeta-reyes-orta/",
+      "dot_color": "#8e44ad",
+      "badge_txt": "BLOQUEO",
+      "lat": 19.35,
+      "lon": -98.4
+    },
+    {
+      "id": "a0e71574",
       "tipo": "cierre_total",
-      "ruta": "carretera por lluvias mantiene aisladas a comunidades del norte de Chiapas",
-      "descripcion": "Derrumbe en carretera por lluvias mantiene aisladas a comunidades del norte de Chiapas. Un derrumbe mantiene incomunicadas a diversas localidades entre los municipios de Pichucalco, Ixtacomitán y Solosuchiapa, en el norte de Chiapas, debido a las lluvias provocadas por el frente frío número 14, de acuerdo con un reporte de Protección Civil estatal.",
-      "fecha": "27 diciembre 2026 · 04:55 CST",
-      "fuente": "La Jornada Estados",
-      "url": "https://www.jornada.com.mx/2026/12/27/estados/021n2est?partner=rss",
+      "ruta": "Derrumbe en carretera por lluvias mantiene aisladas a comunidades del…",
+      "descripcion": "Derrumbe en carretera por lluvias mantiene aisladas a comunidades del norte de Chiapas\nhttps://www.jornada.com.mx/2026/12/27/estados/021n2est?partner=rss\n\nUn derrumbe mantiene incomunicadas a diversas localidades entre los municipios de Pichucalco, Ixtacomitán y Solosuchiapa, en el norte de Chiapas, debido a las lluvias provocadas por el frente frío número 14, de acuerdo con un reporte de Protección Civil estatal.",
+      "fecha": "27 diciembre 2026 · 12:22 CST",
+      "fuente": "Telegram @NOTMEX",
+      "url": "https://t.me/NOTMEX/187981",
       "dot_color": "#e74c3c",
       "badge_txt": "CIERRE TOTAL",
       "lat": 16.75,
