@@ -1,12 +1,51 @@
 {
-  "ultima_actualizacion": "2026-12-27T03:26:39.981950-06:00",
-  "ultima_actualizacion_legible": "27 de diciembre de 2026 · 03:26 CST",
-  "total": 0,
+  "ultima_actualizacion": "2026-12-27T10:26:34.511165-06:00",
+  "ultima_actualizacion_legible": "27 de diciembre de 2026 · 10:26 CST",
+  "total": 1,
   "ventana": "ultimos 720 minutos",
   "fuentes": [
-    "Google News"
+    "Medios nacionales"
   ],
-  "grupos": [],
-  "para_mapa": [],
-  "nota": "Sin alertas activas en la ventana de tiempo configurada."
+  "grupos": [
+    {
+      "tipo": "cierre_total",
+      "color": "rojo",
+      "icono": "🔴",
+      "label": "CIERRE TOTAL",
+      "col2": false,
+      "alertas": [
+        {
+          "id": "1fdb1119",
+          "tipo": "cierre_total",
+          "ruta": "carretera por lluvias mantiene aisladas a comunidades del norte de Chiapas",
+          "descripcion": "Derrumbe en carretera por lluvias mantiene aisladas a comunidades del norte de Chiapas. Un derrumbe mantiene incomunicadas a diversas localidades entre los municipios de Pichucalco, Ixtacomitán y Solosuchiapa, en el norte de Chiapas, debido a las lluvias provocadas por el frente frío número 14, de acuerdo con un reporte de Protección Civil estatal.",
+          "recomendacion": "",
+          "fecha": "27 diciembre 2026 · 04:55 CST",
+          "fecha_iso": "2026-12-27T04:55:00-06:00",
+          "fuente": "La Jornada Estados",
+          "url": "https://www.jornada.com.mx/2026/12/27/estados/021n2est?partner=rss",
+          "dot_color": "#e74c3c",
+          "badge": "badge-cierre-total",
+          "badge_txt": "CIERRE TOTAL",
+          "lat": 16.75,
+          "lon": -93.12
+        }
+      ]
+    }
+  ],
+  "para_mapa": [
+    {
+      "id": "1fdb1119",
+      "tipo": "cierre_total",
+      "ruta": "carretera por lluvias mantiene aisladas a comunidades del norte de Chiapas",
+      "descripcion": "Derrumbe en carretera por lluvias mantiene aisladas a comunidades del norte de Chiapas. Un derrumbe mantiene incomunicadas a diversas localidades entre los municipios de Pichucalco, Ixtacomitán y Solosuchiapa, en el norte de Chiapas, debido a las lluvias provocadas por el frente frío número 14, de acuerdo con un reporte de Protección Civil estatal.",
+      "fecha": "27 diciembre 2026 · 04:55 CST",
+      "fuente": "La Jornada Estados",
+      "url": "https://www.jornada.com.mx/2026/12/27/estados/021n2est?partner=rss",
+      "dot_color": "#e74c3c",
+      "badge_txt": "CIERRE TOTAL",
+      "lat": 16.75,
+      "lon": -93.12
+    }
+  ]
 }
