@@ -1,51 +1,51 @@
 {
-  "ultima_actualizacion": "2026-12-28T01:08:01.666994-06:00",
-  "ultima_actualizacion_legible": "28 de diciembre de 2026 · 01:08 CST",
+  "ultima_actualizacion": "2026-12-28T11:43:06.721517-06:00",
+  "ultima_actualizacion_legible": "28 de diciembre de 2026 · 11:43 CST",
   "total": 1,
   "ventana": "ultimos 720 minutos",
   "fuentes": [
-    "Quadratin + regionales"
+    "Google News"
   ],
   "grupos": [
     {
-      "tipo": "bloqueo",
+      "tipo": "cierre_total",
       "color": "rojo",
-      "icono": "⛔",
-      "label": "BLOQUEOS / MANIFESTACIONES",
+      "icono": "🔴",
+      "label": "CIERRE TOTAL",
       "col2": false,
       "alertas": [
         {
-          "id": "b2e87c4f",
-          "tipo": "bloqueo",
-          "ruta": "Aparece Violeta tras bloqueo de la México-Puebla; niega estar secuestrada…",
-          "descripcion": "Aparece Violeta tras bloqueo de la México-Puebla; niega estar secuestrada. La Fiscalía General del Estado deberá verificar las condiciones en que se encuentra la menor y dar seguimiento al caso.",
+          "id": "fee0f8fd",
+          "tipo": "cierre_total",
+          "ruta": "CAPUFE alerta por cierres en carreteras HOY 28 de diciembre:…",
+          "descripcion": "CAPUFE alerta por cierres en carreteras HOY 28 de diciembre: volcadura en Acatzingo-Ciudad Mendoza y accidentes en Hidalgo, Coahuila y Nayarit - Eje Central. CAPUFE alerta por cierres en carreteras HOY 28 de diciembre: volcadura en Acatzingo-Ciudad Mendoza y accidentes en Hidalgo, Coahuila y Nayarit Eje Central",
           "recomendacion": "",
-          "fecha": "27 diciembre 2026 · 21:36 CST",
-          "fecha_iso": "2026-12-27T21:36:00-06:00",
-          "fuente": "Quadratin Puebla",
-          "url": "https://puebla.quadratin.com.mx/principal/aparece-violeta-tras-bloqueo-de-la-mexico-puebla-niega-estar-secuestrada/",
-          "dot_color": "#8e44ad",
-          "badge": "badge-bloqueo",
-          "badge_txt": "BLOQUEO",
-          "lat": 19.35,
-          "lon": -98.4
+          "fecha": "28 diciembre 2026 · 08:06 CST",
+          "fecha_iso": "2026-12-28T08:06:00-06:00",
+          "fuente": "Eje Central",
+          "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPcGtlejVETHBoTUJXV3VLS1FLTWtVOFdZV2Y4aU14WFYyaWxDUEhFMFlWZzMyeFUwTlNMUkRFVFYwWXRZUnBSanBGMHRTT3ZfbWV1NTl3RHBBRGdCclg5RS1wV0hIQlRmYzFMVnRuN0o0QUNKUTFQazNfOE1RaEJjUXZhS0pvcVptZVBJbk5IMzF3d2JFcDZ2TGNNbldpeEhKYWh4aHlycDQwQWR6bXJ4YnFQTks5aFdTVHVJRm9uem1nTm5lb2xQY2d2VzNwcjZjdVdjMWp0aV9La2s3Vl8xeE5OaGhtQTlLOGpRay1GTlNiUHFyYVhGbEJBQU9KbDBHUWJ6VUZUX2hfc19OMXVB?oc=5",
+          "dot_color": "#e74c3c",
+          "badge": "badge-cierre-total",
+          "badge_txt": "CIERRE TOTAL",
+          "lat": 20.11,
+          "lon": -98.73
         }
       ]
     }
   ],
   "para_mapa": [
     {
-      "id": "b2e87c4f",
-      "tipo": "bloqueo",
-      "ruta": "Aparece Violeta tras bloqueo de la México-Puebla; niega estar secuestrada…",
-      "descripcion": "Aparece Violeta tras bloqueo de la México-Puebla; niega estar secuestrada. La Fiscalía General del Estado deberá verificar las condiciones en que se encuentra la menor y dar seguimiento al caso.",
-      "fecha": "27 diciembre 2026 · 21:36 CST",
-      "fuente": "Quadratin Puebla",
-      "url": "https://puebla.quadratin.com.mx/principal/aparece-violeta-tras-bloqueo-de-la-mexico-puebla-niega-estar-secuestrada/",
-      "dot_color": "#8e44ad",
-      "badge_txt": "BLOQUEO",
-      "lat": 19.35,
-      "lon": -98.4
+      "id": "fee0f8fd",
+      "tipo": "cierre_total",
+      "ruta": "CAPUFE alerta por cierres en carreteras HOY 28 de diciembre:…",
+      "descripcion": "CAPUFE alerta por cierres en carreteras HOY 28 de diciembre: volcadura en Acatzingo-Ciudad Mendoza y accidentes en Hidalgo, Coahuila y Nayarit - Eje Central. CAPUFE alerta por cierres en carreteras HOY 28 de diciembre: volcadura en Acatzingo-Ciudad Mendoza y accidentes en Hidalgo, Coahuila y Nayarit Eje Central",
+      "fecha": "28 diciembre 2026 · 08:06 CST",
+      "fuente": "Eje Central",
+      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPcGtlejVETHBoTUJXV3VLS1FLTWtVOFdZV2Y4aU14WFYyaWxDUEhFMFlWZzMyeFUwTlNMUkRFVFYwWXRZUnBSanBGMHRTT3ZfbWV1NTl3RHBBRGdCclg5RS1wV0hIQlRmYzFMVnRuN0o0QUNKUTFQazNfOE1RaEJjUXZhS0pvcVptZVBJbk5IMzF3d2JFcDZ2TGNNbldpeEhKYWh4aHlycDQwQWR6bXJ4YnFQTks5aFdTVHVJRm9uem1nTm5lb2xQY2d2VzNwcjZjdVdjMWp0aV9La2s3Vl8xeE5OaGhtQTlLOGpRay1GTlNiUHFyYVhGbEJBQU9KbDBHUWJ6VUZUX2hfc19OMXVB?oc=5",
+      "dot_color": "#e74c3c",
+      "badge_txt": "CIERRE TOTAL",
+      "lat": 20.11,
+      "lon": -98.73
     }
   ]
 }
