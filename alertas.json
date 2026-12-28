@@ -1,6 +1,6 @@
 {
-  "ultima_actualizacion": "2026-12-27T14:51:39.157894-06:00",
-  "ultima_actualizacion_legible": "27 de diciembre de 2026 · 14:51 CST",
+  "ultima_actualizacion": "2026-12-27T18:26:26.887574-06:00",
+  "ultima_actualizacion_legible": "27 de diciembre de 2026 · 18:26 CST",
   "total": 3,
   "ventana": "ultimos 720 minutos",
   "fuentes": [
@@ -67,15 +67,15 @@
       "col2": true,
       "alertas": [
         {
-          "id": "4e50c156",
+          "id": "d2797710",
           "tipo": "cierre_parcial",
-          "ruta": "Jorge Uriel se niega a darle su moto a asaltantes…",
-          "descripcion": "Jorge Uriel se niega a darle su moto a asaltantes y lo matan a balazos en Irapuato. El crimen sucedió en una carretera entre comunidades rurales de Irapuato. Los asaltantes huyeron con su motocicleta tras quitarle la vida.",
+          "ruta": "carretera Uriangato-Yuriria por accidentes constantes",
+          "descripcion": "Conductores exigen ampliar carretera Uriangato-Yuriria por accidentes constantes. Piden ampliar la vía, instalar barreras de contención y reforzar la señalización. Movilidad señala que el tramo es federal y requiere gestiones ante la SICT.",
           "recomendacion": "",
-          "fecha": "27 diciembre 2026 · 10:38 CST",
-          "fecha_iso": "2026-12-27T10:38:00-06:00",
+          "fecha": "27 diciembre 2026 · 18:22 CST",
+          "fecha_iso": "2026-12-27T18:22:00-06:00",
           "fuente": "AM Guanajuato",
-          "url": "https://www.am.com.mx/irapuato/2026/12/27/asalto-en-irapuato-se-resiste-a-entregar-su-moto-y-lo-matan-1881682.html",
+          "url": "https://www.am.com.mx/guanajuato-sur/2026/12/27/conductores-exigen-ampliar-carretera-uriangato-yuriria-por-accidentes-constantes-1881785.html",
           "dot_color": "#e67e22",
           "badge": "badge-cierre-parcial",
           "badge_txt": "CIERRE PARCIAL"
