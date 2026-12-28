@@ -1,39 +1,12 @@
 {
-  "ultima_actualizacion": "2026-12-27T18:26:26.887574-06:00",
-  "ultima_actualizacion_legible": "27 de diciembre de 2026 · 18:26 CST",
-  "total": 3,
+  "ultima_actualizacion": "2026-12-28T01:08:01.666994-06:00",
+  "ultima_actualizacion_legible": "28 de diciembre de 2026 · 01:08 CST",
+  "total": 1,
   "ventana": "ultimos 720 minutos",
   "fuentes": [
-    "Medios nacionales",
-    "Medios regionales",
-    "Telegram"
+    "Quadratin + regionales"
   ],
   "grupos": [
-    {
-      "tipo": "cierre_total",
-      "color": "rojo",
-      "icono": "🔴",
-      "label": "CIERRE TOTAL",
-      "col2": false,
-      "alertas": [
-        {
-          "id": "a0e71574",
-          "tipo": "cierre_total",
-          "ruta": "Derrumbe en carretera por lluvias mantiene aisladas a comunidades del…",
-          "descripcion": "Derrumbe en carretera por lluvias mantiene aisladas a comunidades del norte de Chiapas\nhttps://www.jornada.com.mx/2026/12/27/estados/021n2est?partner=rss\n\nUn derrumbe mantiene incomunicadas a diversas localidades entre los municipios de Pichucalco, Ixtacomitán y Solosuchiapa, en el norte de Chiapas, debido a las lluvias provocadas por el frente frío número 14, de acuerdo con un reporte de Protección Civil estatal.",
-          "recomendacion": "",
-          "fecha": "27 diciembre 2026 · 12:22 CST",
-          "fecha_iso": "2026-12-27T12:22:00-06:00",
-          "fuente": "Telegram @NOTMEX",
-          "url": "https://t.me/NOTMEX/187981",
-          "dot_color": "#e74c3c",
-          "badge": "badge-cierre-total",
-          "badge_txt": "CIERRE TOTAL",
-          "lat": 16.75,
-          "lon": -93.12
-        }
-      ]
-    },
     {
       "tipo": "bloqueo",
       "color": "rojo",
@@ -42,15 +15,15 @@
       "col2": false,
       "alertas": [
         {
-          "id": "bbcfeebd",
+          "id": "b2e87c4f",
           "tipo": "bloqueo",
-          "ruta": "Bloquean la México-Puebla para exigir búsqueda de Violeta Reyes, niña…",
-          "descripcion": "Bloquean la México-Puebla para exigir búsqueda de Violeta Reyes, niña desaparecida. Habitantes de Santa María Moyotzingo protestan en el kilómetro 93 para exigir avances en la localización de Violeta Reyes Orta, de 12 años",
+          "ruta": "Aparece Violeta tras bloqueo de la México-Puebla; niega estar secuestrada…",
+          "descripcion": "Aparece Violeta tras bloqueo de la México-Puebla; niega estar secuestrada. La Fiscalía General del Estado deberá verificar las condiciones en que se encuentra la menor y dar seguimiento al caso.",
           "recomendacion": "",
-          "fecha": "27 diciembre 2026 · 14:02 CST",
-          "fecha_iso": "2026-12-27T14:02:00-06:00",
-          "fuente": "24 Horas",
-          "url": "https://24-horas.mx/estados/bloqueo-mexico-puebla-busqueda-violeta-reyes-orta/",
+          "fecha": "27 diciembre 2026 · 21:36 CST",
+          "fecha_iso": "2026-12-27T21:36:00-06:00",
+          "fuente": "Quadratin Puebla",
+          "url": "https://puebla.quadratin.com.mx/principal/aparece-violeta-tras-bloqueo-de-la-mexico-puebla-niega-estar-secuestrada/",
           "dot_color": "#8e44ad",
           "badge": "badge-bloqueo",
           "badge_txt": "BLOQUEO",
@@ -58,57 +31,21 @@
           "lon": -98.4
         }
       ]
-    },
-    {
-      "tipo": "cierre_parcial",
-      "color": "amarillo",
-      "icono": "🟡",
-      "label": "CIERRE PARCIAL / ACCIDENTES",
-      "col2": true,
-      "alertas": [
-        {
-          "id": "d2797710",
-          "tipo": "cierre_parcial",
-          "ruta": "carretera Uriangato-Yuriria por accidentes constantes",
-          "descripcion": "Conductores exigen ampliar carretera Uriangato-Yuriria por accidentes constantes. Piden ampliar la vía, instalar barreras de contención y reforzar la señalización. Movilidad señala que el tramo es federal y requiere gestiones ante la SICT.",
-          "recomendacion": "",
-          "fecha": "27 diciembre 2026 · 18:22 CST",
-          "fecha_iso": "2026-12-27T18:22:00-06:00",
-          "fuente": "AM Guanajuato",
-          "url": "https://www.am.com.mx/guanajuato-sur/2026/12/27/conductores-exigen-ampliar-carretera-uriangato-yuriria-por-accidentes-constantes-1881785.html",
-          "dot_color": "#e67e22",
-          "badge": "badge-cierre-parcial",
-          "badge_txt": "CIERRE PARCIAL"
-        }
-      ]
     }
   ],
   "para_mapa": [
     {
-      "id": "bbcfeebd",
+      "id": "b2e87c4f",
       "tipo": "bloqueo",
-      "ruta": "Bloquean la México-Puebla para exigir búsqueda de Violeta Reyes, niña…",
-      "descripcion": "Bloquean la México-Puebla para exigir búsqueda de Violeta Reyes, niña desaparecida. Habitantes de Santa María Moyotzingo protestan en el kilómetro 93 para exigir avances en la localización de Violeta Reyes Orta, de 12 años",
-      "fecha": "27 diciembre 2026 · 14:02 CST",
-      "fuente": "24 Horas",
-      "url": "https://24-horas.mx/estados/bloqueo-mexico-puebla-busqueda-violeta-reyes-orta/",
+      "ruta": "Aparece Violeta tras bloqueo de la México-Puebla; niega estar secuestrada…",
+      "descripcion": "Aparece Violeta tras bloqueo de la México-Puebla; niega estar secuestrada. La Fiscalía General del Estado deberá verificar las condiciones en que se encuentra la menor y dar seguimiento al caso.",
+      "fecha": "27 diciembre 2026 · 21:36 CST",
+      "fuente": "Quadratin Puebla",
+      "url": "https://puebla.quadratin.com.mx/principal/aparece-violeta-tras-bloqueo-de-la-mexico-puebla-niega-estar-secuestrada/",
       "dot_color": "#8e44ad",
       "badge_txt": "BLOQUEO",
       "lat": 19.35,
       "lon": -98.4
-    },
-    {
-      "id": "a0e71574",
-      "tipo": "cierre_total",
-      "ruta": "Derrumbe en carretera por lluvias mantiene aisladas a comunidades del…",
-      "descripcion": "Derrumbe en carretera por lluvias mantiene aisladas a comunidades del norte de Chiapas\nhttps://www.jornada.com.mx/2026/12/27/estados/021n2est?partner=rss\n\nUn derrumbe mantiene incomunicadas a diversas localidades entre los municipios de Pichucalco, Ixtacomitán y Solosuchiapa, en el norte de Chiapas, debido a las lluvias provocadas por el frente frío número 14, de acuerdo con un reporte de Protección Civil estatal.",
-      "fecha": "27 diciembre 2026 · 12:22 CST",
-      "fuente": "Telegram @NOTMEX",
-      "url": "https://t.me/NOTMEX/187981",
-      "dot_color": "#e74c3c",
-      "badge_txt": "CIERRE TOTAL",
-      "lat": 16.75,
-      "lon": -93.12
     }
   ]
 }
