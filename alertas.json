@@ -1,38 +1,14 @@
 {
-  "ultima_actualizacion": "2026-12-29T10:47:10.582362-06:00",
-  "ultima_actualizacion_legible": "29 de diciembre de 2026 · 10:47 CST",
+  "ultima_actualizacion": "2026-12-29T16:32:15.509854-06:00",
+  "ultima_actualizacion_legible": "29 de diciembre de 2026 · 16:32 CST",
   "total": 4,
   "ventana": "ultimos 720 minutos",
   "fuentes": [
-    "Quadratin + regionales",
+    "Google News",
+    "Medios nacionales",
     "Telegram"
   ],
   "grupos": [
-    {
-      "tipo": "cierre_total",
-      "color": "rojo",
-      "icono": "🔴",
-      "label": "CIERRE TOTAL",
-      "col2": false,
-      "alertas": [
-        {
-          "id": "910f181d",
-          "tipo": "cierre_total",
-          "ruta": "autopista México-Puebla",
-          "descripcion": "Provoca volcadura tráfico kilométrico en la autopista México-Puebla. Una camioneta que transportaba verduras volcó a la altura de Río Frío, lo que generó severas afectaciones a la circulación con dirección a Puebla.",
-          "recomendacion": "",
-          "fecha": "29 diciembre 2026 · 08:15 CST",
-          "fecha_iso": "2026-12-29T08:15:00-06:00",
-          "fuente": "Quadratin EdoMex",
-          "url": "https://edomex.quadratin.com.mx/provoca-volcadura-trafico-kilometrico-en-la-autopista-mexico-puebla/",
-          "dot_color": "#e74c3c",
-          "badge": "badge-cierre-total",
-          "badge_txt": "CIERRE TOTAL",
-          "lat": 19.35,
-          "lon": -98.4
-        }
-      ]
-    },
     {
       "tipo": "bloqueo",
       "color": "rojo",
@@ -40,6 +16,20 @@
       "label": "BLOQUEOS / MANIFESTACIONES",
       "col2": false,
       "alertas": [
+        {
+          "id": "e5a2f1fd",
+          "tipo": "bloqueo",
+          "ruta": "Bloqueos en carreteras hoy martes 29 de diciembre 2026: Tráfico…",
+          "descripcion": "Bloqueos en carreteras hoy martes 29 de diciembre 2026: Tráfico EN VIVO - TV Azteca. Bloqueos en carreteras hoy martes 29 de diciembre 2026: Tráfico EN VIVO TV Azteca",
+          "recomendacion": "",
+          "fecha": "29 diciembre 2026 · 16:20 CST",
+          "fecha_iso": "2026-12-29T16:20:00-06:00",
+          "fuente": "TV Azteca",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM09QQm5nSVRWMDZYZ1RheVJRWEVYYkdUdWkyMDRCM3VZQ0hiSml0N0tFaE40aFJCZEs0bzRFRDJfX1d6b0tDNGZjRzNQLTlESjBvV2FlSjJoX05oMnluV3Njek5OR0lrSHFyYjJBMjFmNjVsbkVCNHB3MFVxc1J3OGdRcVNaOTBrMHhCeGMwWGZkak42dDNsTks3QjhxYmFhai03SHJSS3lEUzBNYTdQU2Q0dDBsb0paWWhPelI5UW82UVlWT0dRY3d4ZExyOGtPdmFCUg?oc=5",
+          "dot_color": "#8e44ad",
+          "badge": "badge-bloqueo",
+          "badge_txt": "BLOQUEO"
+        },
         {
           "id": "e5b9c27d",
           "tipo": "bloqueo",
@@ -55,22 +45,6 @@
           "badge_txt": "BLOQUEO",
           "lat": 20.12,
           "lon": -98.73
-        },
-        {
-          "id": "4e3a3d96",
-          "tipo": "bloqueo",
-          "ruta": "Bloquean familiares de desaparecidos caseta de la México-Pachuca…",
-          "descripcion": "Bloquean familiares de desaparecidos caseta de la México-Pachuca. Manifestantes mantienen cerradas cinco de las seis garitas de cobro en San Cristóbal, Ecatepec, para exigir la localización de sus familiares.",
-          "recomendacion": "",
-          "fecha": "29 diciembre 2026 · 09:00 CST",
-          "fecha_iso": "2026-12-29T09:00:00-06:00",
-          "fuente": "Quadratin EdoMex",
-          "url": "https://edomex.quadratin.com.mx/bloquean-familiares-de-desaparecidos-caseta-de-la-mexico-pachuca/",
-          "dot_color": "#8e44ad",
-          "badge": "badge-bloqueo",
-          "badge_txt": "BLOQUEO",
-          "lat": 20.12,
-          "lon": -98.73
         }
       ]
     },
@@ -81,6 +55,20 @@
       "label": "CIERRE PARCIAL / ACCIDENTES",
       "col2": true,
       "alertas": [
+        {
+          "id": "94f307fb",
+          "tipo": "cierre_parcial",
+          "ruta": "AMHM pide promoción por región y carreteras seguras para impulsar…",
+          "descripcion": "AMHM pide promoción por región y carreteras seguras para impulsar turismo interno. Raúl Muñoz, líder nacional de los hoteleros, subraya que turismo nacional debe ser la apuesta más importante ante la reducción de asientos de avión",
+          "recomendacion": "",
+          "fecha": "29 diciembre 2026 · 13:10 CST",
+          "fecha_iso": "2026-12-29T13:10:00-06:00",
+          "fuente": "24 Horas",
+          "url": "https://24-horas.mx/estados/amhm-pide-promocion-por-region-y-carreteras-seguras-para-impulsar-turismo-interno-en-quintana-roo/",
+          "dot_color": "#e67e22",
+          "badge": "badge-cierre-parcial",
+          "badge_txt": "CIERRE PARCIAL"
+        },
         {
           "id": "bd61e411",
           "tipo": "cierre_parcial",
@@ -113,32 +101,6 @@
       "badge_txt": "BLOQUEO",
       "lat": 20.12,
       "lon": -98.73
-    },
-    {
-      "id": "4e3a3d96",
-      "tipo": "bloqueo",
-      "ruta": "Bloquean familiares de desaparecidos caseta de la México-Pachuca…",
-      "descripcion": "Bloquean familiares de desaparecidos caseta de la México-Pachuca. Manifestantes mantienen cerradas cinco de las seis garitas de cobro en San Cristóbal, Ecatepec, para exigir la localización de sus familiares.",
-      "fecha": "29 diciembre 2026 · 09:00 CST",
-      "fuente": "Quadratin EdoMex",
-      "url": "https://edomex.quadratin.com.mx/bloquean-familiares-de-desaparecidos-caseta-de-la-mexico-pachuca/",
-      "dot_color": "#8e44ad",
-      "badge_txt": "BLOQUEO",
-      "lat": 20.12,
-      "lon": -98.73
-    },
-    {
-      "id": "910f181d",
-      "tipo": "cierre_total",
-      "ruta": "autopista México-Puebla",
-      "descripcion": "Provoca volcadura tráfico kilométrico en la autopista México-Puebla. Una camioneta que transportaba verduras volcó a la altura de Río Frío, lo que generó severas afectaciones a la circulación con dirección a Puebla.",
-      "fecha": "29 diciembre 2026 · 08:15 CST",
-      "fuente": "Quadratin EdoMex",
-      "url": "https://edomex.quadratin.com.mx/provoca-volcadura-trafico-kilometrico-en-la-autopista-mexico-puebla/",
-      "dot_color": "#e74c3c",
-      "badge_txt": "CIERRE TOTAL",
-      "lat": 19.35,
-      "lon": -98.4
     },
     {
       "id": "bd61e411",
