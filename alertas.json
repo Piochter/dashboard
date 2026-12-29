@@ -1,10 +1,11 @@
 {
-  "ultima_actualizacion": "2026-12-28T11:43:06.721517-06:00",
-  "ultima_actualizacion_legible": "28 de diciembre de 2026 · 11:43 CST",
-  "total": 1,
+  "ultima_actualizacion": "2026-12-28T19:16:48.795552-06:00",
+  "ultima_actualizacion_legible": "28 de diciembre de 2026 · 19:16 CST",
+  "total": 3,
   "ventana": "ultimos 720 minutos",
   "fuentes": [
-    "Google News"
+    "Google News",
+    "Telegram"
   ],
   "grupos": [
     {
@@ -31,9 +32,85 @@
           "lon": -98.73
         }
       ]
+    },
+    {
+      "tipo": "bloqueo",
+      "color": "rojo",
+      "icono": "⛔",
+      "label": "BLOQUEOS / MANIFESTACIONES",
+      "col2": false,
+      "alertas": [
+        {
+          "id": "455c4039",
+          "tipo": "bloqueo",
+          "ruta": "Carreteras cerradas en plena semana de Año Nuevo: Capufe alerta…",
+          "descripcion": "Carreteras cerradas en plena semana de Año Nuevo: Capufe alerta de bloqueos y fuertes accidentes - ADN 40. Carreteras cerradas en plena semana de Año Nuevo: Capufe alerta de bloqueos y fuertes accidentes ADN 40",
+          "recomendacion": "",
+          "fecha": "28 diciembre 2026 · 08:49 CST",
+          "fecha_iso": "2026-12-28T08:49:00-06:00",
+          "fuente": "ADN 40",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOVS13QXQzbmJ0R0M4SmV0MkdUakZPYmw2MmdCUFpzMWdmQWZOd1FkZ1RHbUltVDdWci0tY0YwT0trbEFVNnhRdHRnb2p1VTByUmlMWC1QOWZuSXZKSERPc255SGg3WmU5dDBPZzBXQmtDY1Joc1RkYlRzZ2VUaHV4Z1FCNzB1M3Axajd5QlhFQTdhSjJDdlZJNTltMTN4RXpkWnRXLXBEQXp2dVdvdzQxX04wcFBPSnJQOTRiZHB3XzAyS0tLT3cwNkVHYVhsSHps?oc=5",
+          "dot_color": "#8e44ad",
+          "badge": "badge-bloqueo",
+          "badge_txt": "BLOQUEO",
+          "lat": 25.2,
+          "lon": -102.0
+        }
+      ]
+    },
+    {
+      "tipo": "clima",
+      "color": "azul",
+      "icono": "🌧",
+      "label": "ALERTA METEOROLOGICA",
+      "col2": false,
+      "alertas": [
+        {
+          "id": "c141f091",
+          "tipo": "clima",
+          "ruta": "El desazolve en 872 kilómetros de drenaje del Edomex equivalen…",
+          "descripcion": "El desazolve en 872 kilómetros de drenaje del Edomex equivalen a más de 12 viajes de Toluca a la CDMX.\n\n[https://lajornadaestadodemexico.com/edomex-desazolva-872-km-renaje-prevenir-inundaciones/](https://lajornadaestadodemexico.com/edomex-desazolva-872-km-renaje-prevenir-inundaciones/)",
+          "recomendacion": "",
+          "fecha": "28 diciembre 2026 · 18:45 CST",
+          "fecha_iso": "2026-12-28T18:45:00-06:00",
+          "fuente": "Telegram @jornadaedomex",
+          "url": "https://t.me/jornadaedomex/12994",
+          "dot_color": "#3498db",
+          "badge": "badge-clima",
+          "badge_txt": "ALERTA CLIMA",
+          "lat": 19.43,
+          "lon": -99.13
+        }
+      ]
     }
   ],
   "para_mapa": [
+    {
+      "id": "c141f091",
+      "tipo": "clima",
+      "ruta": "El desazolve en 872 kilómetros de drenaje del Edomex equivalen…",
+      "descripcion": "El desazolve en 872 kilómetros de drenaje del Edomex equivalen a más de 12 viajes de Toluca a la CDMX.\n\n[https://lajornadaestadodemexico.com/edomex-desazolva-872-km-renaje-prevenir-inundaciones/](https://lajornadaestadodemexico.com/edomex-desazolva-872-km-renaje-prevenir-inundaciones/)",
+      "fecha": "28 diciembre 2026 · 18:45 CST",
+      "fuente": "Telegram @jornadaedomex",
+      "url": "https://t.me/jornadaedomex/12994",
+      "dot_color": "#3498db",
+      "badge_txt": "ALERTA CLIMA",
+      "lat": 19.43,
+      "lon": -99.13
+    },
+    {
+      "id": "455c4039",
+      "tipo": "bloqueo",
+      "ruta": "Carreteras cerradas en plena semana de Año Nuevo: Capufe alerta…",
+      "descripcion": "Carreteras cerradas en plena semana de Año Nuevo: Capufe alerta de bloqueos y fuertes accidentes - ADN 40. Carreteras cerradas en plena semana de Año Nuevo: Capufe alerta de bloqueos y fuertes accidentes ADN 40",
+      "fecha": "28 diciembre 2026 · 08:49 CST",
+      "fuente": "ADN 40",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOVS13QXQzbmJ0R0M4SmV0MkdUakZPYmw2MmdCUFpzMWdmQWZOd1FkZ1RHbUltVDdWci0tY0YwT0trbEFVNnhRdHRnb2p1VTByUmlMWC1QOWZuSXZKSERPc255SGg3WmU5dDBPZzBXQmtDY1Joc1RkYlRzZ2VUaHV4Z1FCNzB1M3Axajd5QlhFQTdhSjJDdlZJNTltMTN4RXpkWnRXLXBEQXp2dVdvdzQxX04wcFBPSnJQOTRiZHB3XzAyS0tLT3cwNkVHYVhsSHps?oc=5",
+      "dot_color": "#8e44ad",
+      "badge_txt": "BLOQUEO",
+      "lat": 25.2,
+      "lon": -102.0
+    },
     {
       "id": "fee0f8fd",
       "tipo": "cierre_total",
