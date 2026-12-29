@@ -1,7 +1,7 @@
 {
-  "ultima_actualizacion": "2026-12-29T02:37:24.501702-06:00",
-  "ultima_actualizacion_legible": "29 de diciembre de 2026 · 02:37 CST",
-  "total": 3,
+  "ultima_actualizacion": "2026-12-29T10:47:10.582362-06:00",
+  "ultima_actualizacion_legible": "29 de diciembre de 2026 · 10:47 CST",
+  "total": 4,
   "ventana": "ultimos 720 minutos",
   "fuentes": [
     "Quadratin + regionales",
@@ -16,20 +16,20 @@
       "col2": false,
       "alertas": [
         {
-          "id": "b1c16f4f",
+          "id": "910f181d",
           "tipo": "cierre_total",
-          "ruta": "carretera federal de Chiapas",
-          "descripcion": "Atiende SICT deslave en carretera federal de Chiapas. La dependencia reportó 20% de avance en el retiro de rocas este lunes.",
+          "ruta": "autopista México-Puebla",
+          "descripcion": "Provoca volcadura tráfico kilométrico en la autopista México-Puebla. Una camioneta que transportaba verduras volcó a la altura de Río Frío, lo que generó severas afectaciones a la circulación con dirección a Puebla.",
           "recomendacion": "",
-          "fecha": "28 diciembre 2026 · 20:55 CST",
-          "fecha_iso": "2026-12-28T20:55:00-06:00",
-          "fuente": "Quadratin Oaxaca",
-          "url": "https://oaxaca.quadratin.com.mx/atiende-sict-deslave-en-carretera-federal-de-chiapas/",
+          "fecha": "29 diciembre 2026 · 08:15 CST",
+          "fecha_iso": "2026-12-29T08:15:00-06:00",
+          "fuente": "Quadratin EdoMex",
+          "url": "https://edomex.quadratin.com.mx/provoca-volcadura-trafico-kilometrico-en-la-autopista-mexico-puebla/",
           "dot_color": "#e74c3c",
           "badge": "badge-cierre-total",
           "badge_txt": "CIERRE TOTAL",
-          "lat": 16.75,
-          "lon": -93.12
+          "lat": 19.35,
+          "lon": -98.4
         }
       ]
     },
@@ -41,88 +41,117 @@
       "col2": false,
       "alertas": [
         {
-          "id": "ebad8732",
+          "id": "e5b9c27d",
           "tipo": "bloqueo",
-          "ruta": "carretera Oaxaca-Tehuantepec",
-          "descripcion": "Bloquean pobladores de Mazatlán la carretera Oaxaca-Tehuantepec. Protección Civil reportó el cierre en El Caracol, entre Jalapa del Marqués y Tehuantepec",
+          "ruta": "🚧 Familiares de Christian Aldahir Rodríguez Reyes, desaparecido en #Ecatepec…",
+          "descripcion": "🚧 Familiares de Christian Aldahir Rodríguez Reyes, desaparecido en #Ecatepec bloquearon durante unas horas la caseta de #SanCristóbal para exigir que intensifiquen su búsqueda.\n\nhttps://lajornadaestadodemexico.com/manifestantes-levantan-bloqueo-en-la-mexico-pachuca/",
           "recomendacion": "",
-          "fecha": "28 diciembre 2026 · 19:22 CST",
-          "fecha_iso": "2026-12-28T19:22:00-06:00",
-          "fuente": "Quadratin Oaxaca",
-          "url": "https://oaxaca.quadratin.com.mx/bloquean-pobladores-de-mazatlan-la-carretera-oaxaca-tehuantepec/",
+          "fecha": "29 diciembre 2026 · 10:26 CST",
+          "fecha_iso": "2026-12-29T10:26:00-06:00",
+          "fuente": "Telegram @jornadaedomex",
+          "url": "https://t.me/jornadaedomex/13001",
           "dot_color": "#8e44ad",
           "badge": "badge-bloqueo",
           "badge_txt": "BLOQUEO",
-          "lat": 17.06,
-          "lon": -96.72
+          "lat": 20.12,
+          "lon": -98.73
+        },
+        {
+          "id": "4e3a3d96",
+          "tipo": "bloqueo",
+          "ruta": "Bloquean familiares de desaparecidos caseta de la México-Pachuca…",
+          "descripcion": "Bloquean familiares de desaparecidos caseta de la México-Pachuca. Manifestantes mantienen cerradas cinco de las seis garitas de cobro en San Cristóbal, Ecatepec, para exigir la localización de sus familiares.",
+          "recomendacion": "",
+          "fecha": "29 diciembre 2026 · 09:00 CST",
+          "fecha_iso": "2026-12-29T09:00:00-06:00",
+          "fuente": "Quadratin EdoMex",
+          "url": "https://edomex.quadratin.com.mx/bloquean-familiares-de-desaparecidos-caseta-de-la-mexico-pachuca/",
+          "dot_color": "#8e44ad",
+          "badge": "badge-bloqueo",
+          "badge_txt": "BLOQUEO",
+          "lat": 20.12,
+          "lon": -98.73
         }
       ]
     },
     {
-      "tipo": "clima",
-      "color": "azul",
-      "icono": "🌧",
-      "label": "ALERTA METEOROLOGICA",
-      "col2": false,
+      "tipo": "cierre_parcial",
+      "color": "amarillo",
+      "icono": "🟡",
+      "label": "CIERRE PARCIAL / ACCIDENTES",
+      "col2": true,
       "alertas": [
         {
-          "id": "c141f091",
-          "tipo": "clima",
-          "ruta": "El desazolve en 872 kilómetros de drenaje del Edomex equivalen…",
-          "descripcion": "El desazolve en 872 kilómetros de drenaje del Edomex equivalen a más de 12 viajes de Toluca a la CDMX.\n\n[https://lajornadaestadodemexico.com/edomex-desazolva-872-km-renaje-prevenir-inundaciones/](https://lajornadaestadodemexico.com/edomex-desazolva-872-km-renaje-prevenir-inundaciones/)",
+          "id": "bd61e411",
+          "tipo": "cierre_parcial",
+          "ruta": "🚧 Accid3nt3 en la #México-#Toluca provoca tráfico antes de #PlazasOutletLerma…",
+          "descripcion": "🚧 Accid3nt3 en la #México-#Toluca provoca tráfico antes de #PlazasOutletLerma \n\nhttps://lajornadaestadodemexico.com/accidente-mexico-toluca-trafico-plazas-outlet-lerma/",
           "recomendacion": "",
-          "fecha": "28 diciembre 2026 · 18:45 CST",
-          "fecha_iso": "2026-12-28T18:45:00-06:00",
+          "fecha": "29 diciembre 2026 · 07:17 CST",
+          "fecha_iso": "2026-12-29T07:17:00-06:00",
           "fuente": "Telegram @jornadaedomex",
-          "url": "https://t.me/jornadaedomex/12994",
-          "dot_color": "#3498db",
-          "badge": "badge-clima",
-          "badge_txt": "ALERTA CLIMA",
-          "lat": 19.43,
-          "lon": -99.13
+          "url": "https://t.me/jornadaedomex/12998",
+          "dot_color": "#e67e22",
+          "badge": "badge-cierre-parcial",
+          "badge_txt": "CIERRE PARCIAL",
+          "lat": 19.29,
+          "lon": -99.66
         }
       ]
     }
   ],
   "para_mapa": [
     {
-      "id": "b1c16f4f",
-      "tipo": "cierre_total",
-      "ruta": "carretera federal de Chiapas",
-      "descripcion": "Atiende SICT deslave en carretera federal de Chiapas. La dependencia reportó 20% de avance en el retiro de rocas este lunes.",
-      "fecha": "28 diciembre 2026 · 20:55 CST",
-      "fuente": "Quadratin Oaxaca",
-      "url": "https://oaxaca.quadratin.com.mx/atiende-sict-deslave-en-carretera-federal-de-chiapas/",
-      "dot_color": "#e74c3c",
-      "badge_txt": "CIERRE TOTAL",
-      "lat": 16.75,
-      "lon": -93.12
-    },
-    {
-      "id": "ebad8732",
+      "id": "e5b9c27d",
       "tipo": "bloqueo",
-      "ruta": "carretera Oaxaca-Tehuantepec",
-      "descripcion": "Bloquean pobladores de Mazatlán la carretera Oaxaca-Tehuantepec. Protección Civil reportó el cierre en El Caracol, entre Jalapa del Marqués y Tehuantepec",
-      "fecha": "28 diciembre 2026 · 19:22 CST",
-      "fuente": "Quadratin Oaxaca",
-      "url": "https://oaxaca.quadratin.com.mx/bloquean-pobladores-de-mazatlan-la-carretera-oaxaca-tehuantepec/",
+      "ruta": "🚧 Familiares de Christian Aldahir Rodríguez Reyes, desaparecido en #Ecatepec…",
+      "descripcion": "🚧 Familiares de Christian Aldahir Rodríguez Reyes, desaparecido en #Ecatepec bloquearon durante unas horas la caseta de #SanCristóbal para exigir que intensifiquen su búsqueda.\n\nhttps://lajornadaestadodemexico.com/manifestantes-levantan-bloqueo-en-la-mexico-pachuca/",
+      "fecha": "29 diciembre 2026 · 10:26 CST",
+      "fuente": "Telegram @jornadaedomex",
+      "url": "https://t.me/jornadaedomex/13001",
       "dot_color": "#8e44ad",
       "badge_txt": "BLOQUEO",
-      "lat": 17.06,
-      "lon": -96.72
+      "lat": 20.12,
+      "lon": -98.73
     },
     {
-      "id": "c141f091",
-      "tipo": "clima",
-      "ruta": "El desazolve en 872 kilómetros de drenaje del Edomex equivalen…",
-      "descripcion": "El desazolve en 872 kilómetros de drenaje del Edomex equivalen a más de 12 viajes de Toluca a la CDMX.\n\n[https://lajornadaestadodemexico.com/edomex-desazolva-872-km-renaje-prevenir-inundaciones/](https://lajornadaestadodemexico.com/edomex-desazolva-872-km-renaje-prevenir-inundaciones/)",
-      "fecha": "28 diciembre 2026 · 18:45 CST",
+      "id": "4e3a3d96",
+      "tipo": "bloqueo",
+      "ruta": "Bloquean familiares de desaparecidos caseta de la México-Pachuca…",
+      "descripcion": "Bloquean familiares de desaparecidos caseta de la México-Pachuca. Manifestantes mantienen cerradas cinco de las seis garitas de cobro en San Cristóbal, Ecatepec, para exigir la localización de sus familiares.",
+      "fecha": "29 diciembre 2026 · 09:00 CST",
+      "fuente": "Quadratin EdoMex",
+      "url": "https://edomex.quadratin.com.mx/bloquean-familiares-de-desaparecidos-caseta-de-la-mexico-pachuca/",
+      "dot_color": "#8e44ad",
+      "badge_txt": "BLOQUEO",
+      "lat": 20.12,
+      "lon": -98.73
+    },
+    {
+      "id": "910f181d",
+      "tipo": "cierre_total",
+      "ruta": "autopista México-Puebla",
+      "descripcion": "Provoca volcadura tráfico kilométrico en la autopista México-Puebla. Una camioneta que transportaba verduras volcó a la altura de Río Frío, lo que generó severas afectaciones a la circulación con dirección a Puebla.",
+      "fecha": "29 diciembre 2026 · 08:15 CST",
+      "fuente": "Quadratin EdoMex",
+      "url": "https://edomex.quadratin.com.mx/provoca-volcadura-trafico-kilometrico-en-la-autopista-mexico-puebla/",
+      "dot_color": "#e74c3c",
+      "badge_txt": "CIERRE TOTAL",
+      "lat": 19.35,
+      "lon": -98.4
+    },
+    {
+      "id": "bd61e411",
+      "tipo": "cierre_parcial",
+      "ruta": "🚧 Accid3nt3 en la #México-#Toluca provoca tráfico antes de #PlazasOutletLerma…",
+      "descripcion": "🚧 Accid3nt3 en la #México-#Toluca provoca tráfico antes de #PlazasOutletLerma \n\nhttps://lajornadaestadodemexico.com/accidente-mexico-toluca-trafico-plazas-outlet-lerma/",
+      "fecha": "29 diciembre 2026 · 07:17 CST",
       "fuente": "Telegram @jornadaedomex",
-      "url": "https://t.me/jornadaedomex/12994",
-      "dot_color": "#3498db",
-      "badge_txt": "ALERTA CLIMA",
-      "lat": 19.43,
-      "lon": -99.13
+      "url": "https://t.me/jornadaedomex/12998",
+      "dot_color": "#e67e22",
+      "badge_txt": "CIERRE PARCIAL",
+      "lat": 19.29,
+      "lon": -99.66
     }
   ]
 }
