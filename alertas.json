@@ -1,10 +1,10 @@
 {
-  "ultima_actualizacion": "2026-12-28T19:16:48.795552-06:00",
-  "ultima_actualizacion_legible": "28 de diciembre de 2026 · 19:16 CST",
+  "ultima_actualizacion": "2026-12-29T02:37:24.501702-06:00",
+  "ultima_actualizacion_legible": "29 de diciembre de 2026 · 02:37 CST",
   "total": 3,
   "ventana": "ultimos 720 minutos",
   "fuentes": [
-    "Google News",
+    "Quadratin + regionales",
     "Telegram"
   ],
   "grupos": [
@@ -16,20 +16,20 @@
       "col2": false,
       "alertas": [
         {
-          "id": "fee0f8fd",
+          "id": "b1c16f4f",
           "tipo": "cierre_total",
-          "ruta": "CAPUFE alerta por cierres en carreteras HOY 28 de diciembre:…",
-          "descripcion": "CAPUFE alerta por cierres en carreteras HOY 28 de diciembre: volcadura en Acatzingo-Ciudad Mendoza y accidentes en Hidalgo, Coahuila y Nayarit - Eje Central. CAPUFE alerta por cierres en carreteras HOY 28 de diciembre: volcadura en Acatzingo-Ciudad Mendoza y accidentes en Hidalgo, Coahuila y Nayarit Eje Central",
+          "ruta": "carretera federal de Chiapas",
+          "descripcion": "Atiende SICT deslave en carretera federal de Chiapas. La dependencia reportó 20% de avance en el retiro de rocas este lunes.",
           "recomendacion": "",
-          "fecha": "28 diciembre 2026 · 08:06 CST",
-          "fecha_iso": "2026-12-28T08:06:00-06:00",
-          "fuente": "Eje Central",
-          "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPcGtlejVETHBoTUJXV3VLS1FLTWtVOFdZV2Y4aU14WFYyaWxDUEhFMFlWZzMyeFUwTlNMUkRFVFYwWXRZUnBSanBGMHRTT3ZfbWV1NTl3RHBBRGdCclg5RS1wV0hIQlRmYzFMVnRuN0o0QUNKUTFQazNfOE1RaEJjUXZhS0pvcVptZVBJbk5IMzF3d2JFcDZ2TGNNbldpeEhKYWh4aHlycDQwQWR6bXJ4YnFQTks5aFdTVHVJRm9uem1nTm5lb2xQY2d2VzNwcjZjdVdjMWp0aV9La2s3Vl8xeE5OaGhtQTlLOGpRay1GTlNiUHFyYVhGbEJBQU9KbDBHUWJ6VUZUX2hfc19OMXVB?oc=5",
+          "fecha": "28 diciembre 2026 · 20:55 CST",
+          "fecha_iso": "2026-12-28T20:55:00-06:00",
+          "fuente": "Quadratin Oaxaca",
+          "url": "https://oaxaca.quadratin.com.mx/atiende-sict-deslave-en-carretera-federal-de-chiapas/",
           "dot_color": "#e74c3c",
           "badge": "badge-cierre-total",
           "badge_txt": "CIERRE TOTAL",
-          "lat": 20.11,
-          "lon": -98.73
+          "lat": 16.75,
+          "lon": -93.12
         }
       ]
     },
@@ -41,20 +41,20 @@
       "col2": false,
       "alertas": [
         {
-          "id": "455c4039",
+          "id": "ebad8732",
           "tipo": "bloqueo",
-          "ruta": "Carreteras cerradas en plena semana de Año Nuevo: Capufe alerta…",
-          "descripcion": "Carreteras cerradas en plena semana de Año Nuevo: Capufe alerta de bloqueos y fuertes accidentes - ADN 40. Carreteras cerradas en plena semana de Año Nuevo: Capufe alerta de bloqueos y fuertes accidentes ADN 40",
+          "ruta": "carretera Oaxaca-Tehuantepec",
+          "descripcion": "Bloquean pobladores de Mazatlán la carretera Oaxaca-Tehuantepec. Protección Civil reportó el cierre en El Caracol, entre Jalapa del Marqués y Tehuantepec",
           "recomendacion": "",
-          "fecha": "28 diciembre 2026 · 08:49 CST",
-          "fecha_iso": "2026-12-28T08:49:00-06:00",
-          "fuente": "ADN 40",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOVS13QXQzbmJ0R0M4SmV0MkdUakZPYmw2MmdCUFpzMWdmQWZOd1FkZ1RHbUltVDdWci0tY0YwT0trbEFVNnhRdHRnb2p1VTByUmlMWC1QOWZuSXZKSERPc255SGg3WmU5dDBPZzBXQmtDY1Joc1RkYlRzZ2VUaHV4Z1FCNzB1M3Axajd5QlhFQTdhSjJDdlZJNTltMTN4RXpkWnRXLXBEQXp2dVdvdzQxX04wcFBPSnJQOTRiZHB3XzAyS0tLT3cwNkVHYVhsSHps?oc=5",
+          "fecha": "28 diciembre 2026 · 19:22 CST",
+          "fecha_iso": "2026-12-28T19:22:00-06:00",
+          "fuente": "Quadratin Oaxaca",
+          "url": "https://oaxaca.quadratin.com.mx/bloquean-pobladores-de-mazatlan-la-carretera-oaxaca-tehuantepec/",
           "dot_color": "#8e44ad",
           "badge": "badge-bloqueo",
           "badge_txt": "BLOQUEO",
-          "lat": 25.2,
-          "lon": -102.0
+          "lat": 17.06,
+          "lon": -96.72
         }
       ]
     },
@@ -86,6 +86,32 @@
   ],
   "para_mapa": [
     {
+      "id": "b1c16f4f",
+      "tipo": "cierre_total",
+      "ruta": "carretera federal de Chiapas",
+      "descripcion": "Atiende SICT deslave en carretera federal de Chiapas. La dependencia reportó 20% de avance en el retiro de rocas este lunes.",
+      "fecha": "28 diciembre 2026 · 20:55 CST",
+      "fuente": "Quadratin Oaxaca",
+      "url": "https://oaxaca.quadratin.com.mx/atiende-sict-deslave-en-carretera-federal-de-chiapas/",
+      "dot_color": "#e74c3c",
+      "badge_txt": "CIERRE TOTAL",
+      "lat": 16.75,
+      "lon": -93.12
+    },
+    {
+      "id": "ebad8732",
+      "tipo": "bloqueo",
+      "ruta": "carretera Oaxaca-Tehuantepec",
+      "descripcion": "Bloquean pobladores de Mazatlán la carretera Oaxaca-Tehuantepec. Protección Civil reportó el cierre en El Caracol, entre Jalapa del Marqués y Tehuantepec",
+      "fecha": "28 diciembre 2026 · 19:22 CST",
+      "fuente": "Quadratin Oaxaca",
+      "url": "https://oaxaca.quadratin.com.mx/bloquean-pobladores-de-mazatlan-la-carretera-oaxaca-tehuantepec/",
+      "dot_color": "#8e44ad",
+      "badge_txt": "BLOQUEO",
+      "lat": 17.06,
+      "lon": -96.72
+    },
+    {
       "id": "c141f091",
       "tipo": "clima",
       "ruta": "El desazolve en 872 kilómetros de drenaje del Edomex equivalen…",
@@ -97,32 +123,6 @@
       "badge_txt": "ALERTA CLIMA",
       "lat": 19.43,
       "lon": -99.13
-    },
-    {
-      "id": "455c4039",
-      "tipo": "bloqueo",
-      "ruta": "Carreteras cerradas en plena semana de Año Nuevo: Capufe alerta…",
-      "descripcion": "Carreteras cerradas en plena semana de Año Nuevo: Capufe alerta de bloqueos y fuertes accidentes - ADN 40. Carreteras cerradas en plena semana de Año Nuevo: Capufe alerta de bloqueos y fuertes accidentes ADN 40",
-      "fecha": "28 diciembre 2026 · 08:49 CST",
-      "fuente": "ADN 40",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOVS13QXQzbmJ0R0M4SmV0MkdUakZPYmw2MmdCUFpzMWdmQWZOd1FkZ1RHbUltVDdWci0tY0YwT0trbEFVNnhRdHRnb2p1VTByUmlMWC1QOWZuSXZKSERPc255SGg3WmU5dDBPZzBXQmtDY1Joc1RkYlRzZ2VUaHV4Z1FCNzB1M3Axajd5QlhFQTdhSjJDdlZJNTltMTN4RXpkWnRXLXBEQXp2dVdvdzQxX04wcFBPSnJQOTRiZHB3XzAyS0tLT3cwNkVHYVhsSHps?oc=5",
-      "dot_color": "#8e44ad",
-      "badge_txt": "BLOQUEO",
-      "lat": 25.2,
-      "lon": -102.0
-    },
-    {
-      "id": "fee0f8fd",
-      "tipo": "cierre_total",
-      "ruta": "CAPUFE alerta por cierres en carreteras HOY 28 de diciembre:…",
-      "descripcion": "CAPUFE alerta por cierres en carreteras HOY 28 de diciembre: volcadura en Acatzingo-Ciudad Mendoza y accidentes en Hidalgo, Coahuila y Nayarit - Eje Central. CAPUFE alerta por cierres en carreteras HOY 28 de diciembre: volcadura en Acatzingo-Ciudad Mendoza y accidentes en Hidalgo, Coahuila y Nayarit Eje Central",
-      "fecha": "28 diciembre 2026 · 08:06 CST",
-      "fuente": "Eje Central",
-      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPcGtlejVETHBoTUJXV3VLS1FLTWtVOFdZV2Y4aU14WFYyaWxDUEhFMFlWZzMyeFUwTlNMUkRFVFYwWXRZUnBSanBGMHRTT3ZfbWV1NTl3RHBBRGdCclg5RS1wV0hIQlRmYzFMVnRuN0o0QUNKUTFQazNfOE1RaEJjUXZhS0pvcVptZVBJbk5IMzF3d2JFcDZ2TGNNbldpeEhKYWh4aHlycDQwQWR6bXJ4YnFQTks5aFdTVHVJRm9uem1nTm5lb2xQY2d2VzNwcjZjdVdjMWp0aV9La2s3Vl8xeE5OaGhtQTlLOGpRay1GTlNiUHFyYVhGbEJBQU9KbDBHUWJ6VUZUX2hfc19OMXVB?oc=5",
-      "dot_color": "#e74c3c",
-      "badge_txt": "CIERRE TOTAL",
-      "lat": 20.11,
-      "lon": -98.73
     }
   ]
 }
