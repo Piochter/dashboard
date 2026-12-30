@@ -1,118 +1,12 @@
 {
-  "ultima_actualizacion": "2026-12-29T21:00:46.483091-06:00",
-  "ultima_actualizacion_legible": "29 de diciembre de 2026 · 21:00 CST",
-  "total": 5,
+  "ultima_actualizacion": "2026-12-30T04:24:40.118051-06:00",
+  "ultima_actualizacion_legible": "30 de diciembre de 2026 · 04:24 CST",
+  "total": 0,
   "ventana": "ultimos 720 minutos",
   "fuentes": [
-    "Google News",
-    "Medios regionales",
-    "Telegram"
+    "Google News"
   ],
-  "grupos": [
-    {
-      "tipo": "cierre_total",
-      "color": "rojo",
-      "icono": "🔴",
-      "label": "CIERRE TOTAL",
-      "col2": false,
-      "alertas": [
-        {
-          "id": "2bf580b4",
-          "tipo": "cierre_total",
-          "ruta": "Apoyan a 12 comercios afectados por obras en la calle…",
-          "descripcion": "Apoyan a 12 comercios afectados por obras en la calle Andrés Delgado, en Salamanca. La rehabilitación del Centro Histórico continuará hasta marzo de 2027 y contempla el cierre total de la vialidad para construir banquetas.",
-          "recomendacion": "",
-          "fecha": "29 diciembre 2026 · 18:46 CST",
-          "fecha_iso": "2026-12-29T18:46:00-06:00",
-          "fuente": "AM Guanajuato",
-          "url": "https://www.am.com.mx/salamanca/2026/12/29/apoyan-a-12-comercios-afectados-por-obras-en-la-calle-andres-delgado-en-salamanca-1882421.html",
-          "dot_color": "#e74c3c",
-          "badge": "badge-cierre-total",
-          "badge_txt": "CIERRE TOTAL"
-        },
-        {
-          "id": "0e2223a2",
-          "tipo": "cierre_total",
-          "ruta": "Volcadura de tráiler con 20 toneladas de envases de vidrio…",
-          "descripcion": "Volcadura de tráiler con 20 toneladas de envases de vidrio provocó caos vial en Insurgentes Sur - Imagen Radio. Volcadura de tráiler con 20 toneladas de envases de vidrio provocó caos vial en Insurgentes Sur Imagen Radio",
-          "recomendacion": "",
-          "fecha": "29 diciembre 2026 · 15:30 CST",
-          "fecha_iso": "2026-12-29T15:30:00-06:00",
-          "fuente": "Imagen Radio",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPX3dqa1A2Y1ZNeTEwWVRteHo2NVBteDBkU011Z3A5Q3JWQ0R5MEk4TldXNnZCLUs1VzVQVTNQNUMzT19yT2NRamtfNFE3Z1RxZFJONnRiZkxFN2R4Uk93Nldoc0RfN19kTnQ2TVpfZzJLWEJpNmhsdi10MUZ6LWFVempicXRLOE1pWkx2ZnMzS2huZjNRTWx3U1gzWkN3eW9YUWkxRURIdVdVMW04VEtoVXNxSnZSRVdSNHg1X1E5dDDSAcYBQVVfeXFMTmpFRE1BVkNYd2xMS3NvY3hvc2R0VDEzcFhzUERKbDJvTmtkUFZYd24xZTh6TDc3WUJ1NngtRzQ2OGtzOW1xbXI5NGQyNmljaUhQMWdhTXpPdDczSXV1UVRMMVpTMHhLWGNlU1hqOUc0eFA1SENxVW0tY1BsN3BDSkpDWVliRUJ0ZTNmNkhVWi1DTWxoUDBEMDlLaHBOU1o4UUpRT3c1OWhRSkV4ZmZtOV96N2tNMmtCelNpeDVYUUlteG5MNURn?oc=5",
-          "dot_color": "#e74c3c",
-          "badge": "badge-cierre-total",
-          "badge_txt": "CIERRE TOTAL"
-        }
-      ]
-    },
-    {
-      "tipo": "bloqueo",
-      "color": "rojo",
-      "icono": "⛔",
-      "label": "BLOQUEOS / MANIFESTACIONES",
-      "col2": false,
-      "alertas": [
-        {
-          "id": "fb3ca7ee",
-          "tipo": "bloqueo",
-          "ruta": "Emiliano, de 19 años, murió baleado en León; familiares y…",
-          "descripcion": "Emiliano, de 19 años, murió baleado en León; familiares y amigos señalan a la Guardia Nacional. León.- Un joven de 19 años murió luego de recibir varios disparos en la colonia Haciendas de Medina. Familiares y amigos señalaron que la agresión habría sido cometida por elementos de la Guardia Nacional que patrullaban por la zona. El hecho ocurrió minutos antes de las 4:00 de la tarde del martes 29 de diciembre […]",
-          "recomendacion": "",
-          "fecha": "29 diciembre 2026 · 19:10 CST",
-          "fecha_iso": "2026-12-29T19:10:00-06:00",
-          "fuente": "AM Guanajuato",
-          "url": "https://www.am.com.mx/leon/2026/12/29/emiliano-de-19-anos-murio-baleado-en-leon-familiares-y-amigos-senalan-a-la-guardia-nacional-1882431.html",
-          "dot_color": "#8e44ad",
-          "badge": "badge-bloqueo",
-          "badge_txt": "BLOQUEO"
-        },
-        {
-          "id": "e5a2f1fd",
-          "tipo": "bloqueo",
-          "ruta": "Bloqueos en carreteras hoy martes 29 de diciembre 2026: Tráfico…",
-          "descripcion": "Bloqueos en carreteras hoy martes 29 de diciembre 2026: Tráfico EN VIVO - TV Azteca. Bloqueos en carreteras hoy martes 29 de diciembre 2026: Tráfico EN VIVO TV Azteca",
-          "recomendacion": "",
-          "fecha": "29 diciembre 2026 · 16:20 CST",
-          "fecha_iso": "2026-12-29T16:20:00-06:00",
-          "fuente": "TV Azteca",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM09QQm5nSVRWMDZYZ1RheVJRWEVYYkdUdWkyMDRCM3VZQ0hiSml0N0tFaE40aFJCZEs0bzRFRDJfX1d6b0tDNGZjRzNQLTlESjBvV2FlSjJoX05oMnluV3Njek5OR0lrSHFyYjJBMjFmNjVsbkVCNHB3MFVxc1J3OGdRcVNaOTBrMHhCeGMwWGZkak42dDNsTks3QjhxYmFhai03SHJSS3lEUzBNYTdQU2Q0dDBsb0paWWhPelI5UW82UVlWT0dRY3d4ZExyOGtPdmFCUg?oc=5",
-          "dot_color": "#8e44ad",
-          "badge": "badge-bloqueo",
-          "badge_txt": "BLOQUEO"
-        },
-        {
-          "id": "e5b9c27d",
-          "tipo": "bloqueo",
-          "ruta": "🚧 Familiares de Christian Aldahir Rodríguez Reyes, desaparecido en #Ecatepec…",
-          "descripcion": "🚧 Familiares de Christian Aldahir Rodríguez Reyes, desaparecido en #Ecatepec bloquearon durante unas horas la caseta de #SanCristóbal para exigir que intensifiquen su búsqueda.\n\nhttps://lajornadaestadodemexico.com/manifestantes-levantan-bloqueo-en-la-mexico-pachuca/",
-          "recomendacion": "",
-          "fecha": "29 diciembre 2026 · 10:26 CST",
-          "fecha_iso": "2026-12-29T10:26:00-06:00",
-          "fuente": "Telegram @jornadaedomex",
-          "url": "https://t.me/jornadaedomex/13001",
-          "dot_color": "#8e44ad",
-          "badge": "badge-bloqueo",
-          "badge_txt": "BLOQUEO",
-          "lat": 20.12,
-          "lon": -98.73
-        }
-      ]
-    }
-  ],
-  "para_mapa": [
-    {
-      "id": "e5b9c27d",
-      "tipo": "bloqueo",
-      "ruta": "🚧 Familiares de Christian Aldahir Rodríguez Reyes, desaparecido en #Ecatepec…",
-      "descripcion": "🚧 Familiares de Christian Aldahir Rodríguez Reyes, desaparecido en #Ecatepec bloquearon durante unas horas la caseta de #SanCristóbal para exigir que intensifiquen su búsqueda.\n\nhttps://lajornadaestadodemexico.com/manifestantes-levantan-bloqueo-en-la-mexico-pachuca/",
-      "fecha": "29 diciembre 2026 · 10:26 CST",
-      "fuente": "Telegram @jornadaedomex",
-      "url": "https://t.me/jornadaedomex/13001",
-      "dot_color": "#8e44ad",
-      "badge_txt": "BLOQUEO",
-      "lat": 20.12,
-      "lon": -98.73
-    }
-  ]
+  "grupos": [],
+  "para_mapa": [],
+  "nota": "Sin alertas activas en la ventana de tiempo configurada."
 }
