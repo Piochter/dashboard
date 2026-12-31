@@ -1,7 +1,7 @@
 {
-  "ultima_actualizacion": "2026-12-30T17:06:18.490797-06:00",
-  "ultima_actualizacion_legible": "30 de diciembre de 2026 · 17:06 CST",
-  "total": 4,
+  "ultima_actualizacion": "2026-12-30T21:41:38.215662-06:00",
+  "ultima_actualizacion_legible": "30 de diciembre de 2026 · 21:41 CST",
+  "total": 5,
   "ventana": "ultimos 720 minutos",
   "fuentes": [
     "Medios regionales",
@@ -15,6 +15,38 @@
       "label": "CIERRE PARCIAL / ACCIDENTES",
       "col2": true,
       "alertas": [
+        {
+          "id": "e72a5a54",
+          "tipo": "cierre_parcial",
+          "ruta": "Accidente de tráiler en Chiapas deja cuatro muertos: Así lo…",
+          "descripcion": "Accidente de tráiler en Chiapas deja cuatro muertos: Así lo captaron (VIDEO). Una cámara de videovigilancia registró el momento en que el pesado se impactó contra varios vehículos",
+          "recomendacion": "",
+          "fecha": "30 diciembre 2026 · 21:31 CST",
+          "fecha_iso": "2026-12-30T21:31:00-06:00",
+          "fuente": "El Informador Jalisco",
+          "url": "https://www.informador.mx/mexico/chiapas-accidente-de-trailer-en-tuxtla-gutierrez-deja-cuatro-muertos-asi-captaron-el-choque-e-incendio-video-20261230-0125.html",
+          "dot_color": "#e67e22",
+          "badge": "badge-cierre-parcial",
+          "badge_txt": "CIERRE PARCIAL",
+          "lat": 16.75,
+          "lon": -93.12
+        },
+        {
+          "id": "d6d496ba",
+          "tipo": "cierre_parcial",
+          "ruta": "**La Pochota: un funcionario de Gubernatura, su esposa y su…",
+          "descripcion": "**La Pochota: un funcionario de Gubernatura, su esposa y su hija, entre los muertos del choque del tráiler**\n\nTeodoro Cortés Ordóñez, jefe de la Unidad de Apoyo Administrativo de la Oficina del Gobernador, murió con su esposa, Georgina Villatoro Yepes, y su hija en el choque del tráiler en La Pochota, según una esquela del je…\n\n[Leer la nota completa](https://alertachiapas.com/2026/12/30/la-pochota-teodoro-cortes-ordonez-funcionario-gubernatura-familia/)",
+          "recomendacion": "",
+          "fecha": "30 diciembre 2026 · 19:30 CST",
+          "fecha_iso": "2026-12-30T19:30:00-06:00",
+          "fuente": "Telegram @AlertaChiapas",
+          "url": "https://t.me/AlertaChiapas/4357",
+          "dot_color": "#e67e22",
+          "badge": "badge-cierre-parcial",
+          "badge_txt": "CIERRE PARCIAL",
+          "lat": 16.75,
+          "lon": -93.12
+        },
         {
           "id": "41817688",
           "tipo": "cierre_parcial",
@@ -64,32 +96,35 @@
           "lon": -93.12
         }
       ]
-    },
-    {
-      "tipo": "clima",
-      "color": "azul",
-      "icono": "🌧",
-      "label": "ALERTA METEOROLOGICA",
-      "col2": false,
-      "alertas": [
-        {
-          "id": "7c0a0fb4",
-          "tipo": "clima",
-          "ruta": "Tormenta invernal azota California con alertas de evacuación y riesgo…",
-          "descripcion": "Tormenta invernal azota California con alertas de evacuación y riesgo de inundaciones. Las lluvias ya inundaron carreteras del condado de Marin y obligaron a suspender las celebraciones de Año Nuevo en Los Ángeles",
-          "recomendacion": "",
-          "fecha": "30 diciembre 2026 · 09:04 CST",
-          "fecha_iso": "2026-12-30T09:04:00-06:00",
-          "fuente": "El Sol de Mexico",
-          "url": "https://oem.com.mx/elsoldemexico/mundo/tormenta-invernal-azota-california-con-alertas-de-evacuacion-y-riesgo-de-inundaciones-33774228",
-          "dot_color": "#3498db",
-          "badge": "badge-clima",
-          "badge_txt": "ALERTA CLIMA"
-        }
-      ]
     }
   ],
   "para_mapa": [
+    {
+      "id": "e72a5a54",
+      "tipo": "cierre_parcial",
+      "ruta": "Accidente de tráiler en Chiapas deja cuatro muertos: Así lo…",
+      "descripcion": "Accidente de tráiler en Chiapas deja cuatro muertos: Así lo captaron (VIDEO). Una cámara de videovigilancia registró el momento en que el pesado se impactó contra varios vehículos",
+      "fecha": "30 diciembre 2026 · 21:31 CST",
+      "fuente": "El Informador Jalisco",
+      "url": "https://www.informador.mx/mexico/chiapas-accidente-de-trailer-en-tuxtla-gutierrez-deja-cuatro-muertos-asi-captaron-el-choque-e-incendio-video-20261230-0125.html",
+      "dot_color": "#e67e22",
+      "badge_txt": "CIERRE PARCIAL",
+      "lat": 16.75,
+      "lon": -93.12
+    },
+    {
+      "id": "d6d496ba",
+      "tipo": "cierre_parcial",
+      "ruta": "**La Pochota: un funcionario de Gubernatura, su esposa y su…",
+      "descripcion": "**La Pochota: un funcionario de Gubernatura, su esposa y su hija, entre los muertos del choque del tráiler**\n\nTeodoro Cortés Ordóñez, jefe de la Unidad de Apoyo Administrativo de la Oficina del Gobernador, murió con su esposa, Georgina Villatoro Yepes, y su hija en el choque del tráiler en La Pochota, según una esquela del je…\n\n[Leer la nota completa](https://alertachiapas.com/2026/12/30/la-pochota-teodoro-cortes-ordonez-funcionario-gubernatura-familia/)",
+      "fecha": "30 diciembre 2026 · 19:30 CST",
+      "fuente": "Telegram @AlertaChiapas",
+      "url": "https://t.me/AlertaChiapas/4357",
+      "dot_color": "#e67e22",
+      "badge_txt": "CIERRE PARCIAL",
+      "lat": 16.75,
+      "lon": -93.12
+    },
     {
       "id": "41817688",
       "tipo": "cierre_parcial",
