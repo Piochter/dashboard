@@ -1,13 +1,41 @@
 {
-  "ultima_actualizacion": "2026-12-30T21:41:38.215662-06:00",
-  "ultima_actualizacion_legible": "30 de diciembre de 2026 · 21:41 CST",
+  "ultima_actualizacion": "2026-12-31T05:35:03.067321-06:00",
+  "ultima_actualizacion_legible": "31 de diciembre de 2026 · 05:35 CST",
   "total": 5,
   "ventana": "ultimos 720 minutos",
   "fuentes": [
+    "Google News",
+    "Medios nacionales",
     "Medios regionales",
+    "Quadratin + regionales",
     "Telegram"
   ],
   "grupos": [
+    {
+      "tipo": "cierre_total",
+      "color": "rojo",
+      "icono": "🔴",
+      "label": "CIERRE TOTAL",
+      "col2": false,
+      "alertas": [
+        {
+          "id": "899774d1",
+          "tipo": "cierre_total",
+          "ruta": "Accidente con Volcadura de Tráiler Provoca Cierre Total de la…",
+          "descripcion": "Accidente con Volcadura de Tráiler Provoca Cierre Total de la Autopista Puebla-Orizaba - N+. Accidente con Volcadura de Tráiler Provoca Cierre Total de la Autopista Puebla-Orizaba N+",
+          "recomendacion": "",
+          "fecha": "30 diciembre 2026 · 23:41 CST",
+          "fecha_iso": "2026-12-30T23:41:00-06:00",
+          "fuente": "N+",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQNGl4Tk1PSWZoTEV4bEtneEJYWGxwUFZJdWo2MHpxMXUxd0VoZEszbnY4TGJpUVhtb1puaTVWNHpLTEdwNWJDUlBObU8xQmdQNEtka3FHVVhSVlV5NkMtWVB6VnRNOFBkSGhETXVLXzFGUlNYcXByVUVOTVEtY3YyVWdSOXBScmxmU2F0OWdURl9tU2ZSQmJRSzhxMnd3LV9VbzRmUHJhNWxqa2tfUkRvdmpsSlRIWDdTN1E5bTVLcjRZNnBkUEFEc002WkdEMUFSWGkyUXpqOHZmRUlQTFE?oc=5",
+          "dot_color": "#e74c3c",
+          "badge": "badge-cierre-total",
+          "badge_txt": "CIERRE TOTAL",
+          "lat": 19.04,
+          "lon": -98.2
+        }
+      ]
+    },
     {
       "tipo": "cierre_parcial",
       "color": "amarillo",
@@ -15,6 +43,38 @@
       "label": "CIERRE PARCIAL / ACCIDENTES",
       "col2": true,
       "alertas": [
+        {
+          "id": "ad29bbbf",
+          "tipo": "cierre_parcial",
+          "ruta": "Choca tráiler con dos vehículos en Chiapas; 4 muertos y…",
+          "descripcion": "Choca tráiler con dos vehículos en Chiapas; 4 muertos y 6 heridos. Tuxtla Gutiérrez, Chis. Cuatro personas murieron y seis resultaron heridas por el choque de un tráiler con dos vehículos en la entrada poniente de Tuxtla Gutiérrez. De acuerdo con el Sistema Estatal de Protección Civil, el percance ocurrió en un punto de inspección policial en el acceso La Pochota, donde presuntamente el tractocamión se quedó sin frenos y se incendió luego de impactarse contra otros dos automotores. Bomberos, par",
+          "recomendacion": "",
+          "fecha": "31 diciembre 2026 · 03:44 CST",
+          "fecha_iso": "2026-12-31T03:44:00-06:00",
+          "fuente": "La Jornada Estados",
+          "url": "https://www.jornada.com.mx/2026/12/31/estados/022n3est?partner=rss",
+          "dot_color": "#e67e22",
+          "badge": "badge-cierre-parcial",
+          "badge_txt": "CIERRE PARCIAL",
+          "lat": 16.75,
+          "lon": -93.12
+        },
+        {
+          "id": "b077892b",
+          "tipo": "cierre_parcial",
+          "ruta": "Choca tractocamión contra autobús de pasajeros en Ecatepec…",
+          "descripcion": "Choca tractocamión contra autobús de pasajeros en Ecatepec. El accidente ocurrió sobre la autopista México-Pachuca, a la altura del paradero 30-30; no se reportaron pasajeros lesionados.",
+          "recomendacion": "",
+          "fecha": "30 diciembre 2026 · 22:15 CST",
+          "fecha_iso": "2026-12-30T22:15:00-06:00",
+          "fuente": "Quadratin EdoMex",
+          "url": "https://edomex.quadratin.com.mx/choca-tractocamion-contra-autobus-de-pasajeros-en-ecatepec/",
+          "dot_color": "#e67e22",
+          "badge": "badge-cierre-parcial",
+          "badge_txt": "CIERRE PARCIAL",
+          "lat": 20.12,
+          "lon": -98.73
+        },
         {
           "id": "e72a5a54",
           "tipo": "cierre_parcial",
@@ -46,59 +106,50 @@
           "badge_txt": "CIERRE PARCIAL",
           "lat": 16.75,
           "lon": -93.12
-        },
-        {
-          "id": "41817688",
-          "tipo": "cierre_parcial",
-          "ruta": "**Tuxtla: motociclista grave al chocar en el Libramiento Norte** El…",
-          "descripcion": "**Tuxtla: motociclista grave al chocar en el Libramiento Norte**\n\nEl hombre fue llevado a un hospital tras pegar contra una camioneta frente a la clínica 23 del IMSS. Su motocicleta quedó partida en dos.\n\n[Leer la nota completa](https://alertachiapas.com/2026/12/30/tuxtla-motociclista-grave-choque-libramiento-norte/)",
-          "recomendacion": "",
-          "fecha": "30 diciembre 2026 · 16:50 CST",
-          "fecha_iso": "2026-12-30T16:50:00-06:00",
-          "fuente": "Telegram @AlertaChiapas",
-          "url": "https://t.me/AlertaChiapas/4346",
-          "dot_color": "#e67e22",
-          "badge": "badge-cierre-parcial",
-          "badge_txt": "CIERRE PARCIAL",
-          "lat": 16.75,
-          "lon": -93.12
-        },
-        {
-          "id": "aa37a2ee",
-          "tipo": "cierre_parcial",
-          "ruta": "**Tuxtla: detienen al chofer del tráiler de La Pochota** El…",
-          "descripcion": "**Tuxtla: detienen al chofer del tráiler de La Pochota**\n\nEl conductor, de 22 años, quedó a disposición del Ministerio Público tras el choque que dejó cuatro muertos, informó la Fiscalía de Chiapas.\n\n[Leer la nota completa](https://alertachiapas.com/2026/12/30/tuxtla-detienen-chofer-trailer-la-pochota/)",
-          "recomendacion": "",
-          "fecha": "30 diciembre 2026 · 14:55 CST",
-          "fecha_iso": "2026-12-30T14:55:00-06:00",
-          "fuente": "Telegram @AlertaChiapas",
-          "url": "https://t.me/AlertaChiapas/4342",
-          "dot_color": "#e67e22",
-          "badge": "badge-cierre-parcial",
-          "badge_txt": "CIERRE PARCIAL",
-          "lat": 16.75,
-          "lon": -93.12
-        },
-        {
-          "id": "4d932e48",
-          "tipo": "cierre_parcial",
-          "ruta": "**Tuxtla: choque de tráiler en La Pochota deja cuatro muertos**…",
-          "descripcion": "**Tuxtla: choque de tráiler en La Pochota deja cuatro muertos**\n\nCuatro personas murieron y seis quedaron lesionadas al chocar e incendiarse un tráiler en La Pochota, entrada poniente de Tuxtla Gutiérrez.\n\n[Leer la nota completa](https://alertachiapas.com/2026/12/30/tuxtla-trailer-choca-la-pochota-cuatro-muertos/)",
-          "recomendacion": "",
-          "fecha": "30 diciembre 2026 · 14:50 CST",
-          "fecha_iso": "2026-12-30T14:50:00-06:00",
-          "fuente": "Telegram @AlertaChiapas",
-          "url": "https://t.me/AlertaChiapas/4341",
-          "dot_color": "#e67e22",
-          "badge": "badge-cierre-parcial",
-          "badge_txt": "CIERRE PARCIAL",
-          "lat": 16.75,
-          "lon": -93.12
         }
       ]
     }
   ],
   "para_mapa": [
+    {
+      "id": "ad29bbbf",
+      "tipo": "cierre_parcial",
+      "ruta": "Choca tráiler con dos vehículos en Chiapas; 4 muertos y…",
+      "descripcion": "Choca tráiler con dos vehículos en Chiapas; 4 muertos y 6 heridos. Tuxtla Gutiérrez, Chis. Cuatro personas murieron y seis resultaron heridas por el choque de un tráiler con dos vehículos en la entrada poniente de Tuxtla Gutiérrez. De acuerdo con el Sistema Estatal de Protección Civil, el percance ocurrió en un punto de inspección policial en el acceso La Pochota, donde presuntamente el tractocamión se quedó sin frenos y se incendió luego de impactarse contra otros dos automotores. Bomberos, par",
+      "fecha": "31 diciembre 2026 · 03:44 CST",
+      "fuente": "La Jornada Estados",
+      "url": "https://www.jornada.com.mx/2026/12/31/estados/022n3est?partner=rss",
+      "dot_color": "#e67e22",
+      "badge_txt": "CIERRE PARCIAL",
+      "lat": 16.75,
+      "lon": -93.12
+    },
+    {
+      "id": "899774d1",
+      "tipo": "cierre_total",
+      "ruta": "Accidente con Volcadura de Tráiler Provoca Cierre Total de la…",
+      "descripcion": "Accidente con Volcadura de Tráiler Provoca Cierre Total de la Autopista Puebla-Orizaba - N+. Accidente con Volcadura de Tráiler Provoca Cierre Total de la Autopista Puebla-Orizaba N+",
+      "fecha": "30 diciembre 2026 · 23:41 CST",
+      "fuente": "N+",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQNGl4Tk1PSWZoTEV4bEtneEJYWGxwUFZJdWo2MHpxMXUxd0VoZEszbnY4TGJpUVhtb1puaTVWNHpLTEdwNWJDUlBObU8xQmdQNEtka3FHVVhSVlV5NkMtWVB6VnRNOFBkSGhETXVLXzFGUlNYcXByVUVOTVEtY3YyVWdSOXBScmxmU2F0OWdURl9tU2ZSQmJRSzhxMnd3LV9VbzRmUHJhNWxqa2tfUkRvdmpsSlRIWDdTN1E5bTVLcjRZNnBkUEFEc002WkdEMUFSWGkyUXpqOHZmRUlQTFE?oc=5",
+      "dot_color": "#e74c3c",
+      "badge_txt": "CIERRE TOTAL",
+      "lat": 19.04,
+      "lon": -98.2
+    },
+    {
+      "id": "b077892b",
+      "tipo": "cierre_parcial",
+      "ruta": "Choca tractocamión contra autobús de pasajeros en Ecatepec…",
+      "descripcion": "Choca tractocamión contra autobús de pasajeros en Ecatepec. El accidente ocurrió sobre la autopista México-Pachuca, a la altura del paradero 30-30; no se reportaron pasajeros lesionados.",
+      "fecha": "30 diciembre 2026 · 22:15 CST",
+      "fuente": "Quadratin EdoMex",
+      "url": "https://edomex.quadratin.com.mx/choca-tractocamion-contra-autobus-de-pasajeros-en-ecatepec/",
+      "dot_color": "#e67e22",
+      "badge_txt": "CIERRE PARCIAL",
+      "lat": 20.12,
+      "lon": -98.73
+    },
     {
       "id": "e72a5a54",
       "tipo": "cierre_parcial",
@@ -120,45 +171,6 @@
       "fecha": "30 diciembre 2026 · 19:30 CST",
       "fuente": "Telegram @AlertaChiapas",
       "url": "https://t.me/AlertaChiapas/4357",
-      "dot_color": "#e67e22",
-      "badge_txt": "CIERRE PARCIAL",
-      "lat": 16.75,
-      "lon": -93.12
-    },
-    {
-      "id": "41817688",
-      "tipo": "cierre_parcial",
-      "ruta": "**Tuxtla: motociclista grave al chocar en el Libramiento Norte** El…",
-      "descripcion": "**Tuxtla: motociclista grave al chocar en el Libramiento Norte**\n\nEl hombre fue llevado a un hospital tras pegar contra una camioneta frente a la clínica 23 del IMSS. Su motocicleta quedó partida en dos.\n\n[Leer la nota completa](https://alertachiapas.com/2026/12/30/tuxtla-motociclista-grave-choque-libramiento-norte/)",
-      "fecha": "30 diciembre 2026 · 16:50 CST",
-      "fuente": "Telegram @AlertaChiapas",
-      "url": "https://t.me/AlertaChiapas/4346",
-      "dot_color": "#e67e22",
-      "badge_txt": "CIERRE PARCIAL",
-      "lat": 16.75,
-      "lon": -93.12
-    },
-    {
-      "id": "aa37a2ee",
-      "tipo": "cierre_parcial",
-      "ruta": "**Tuxtla: detienen al chofer del tráiler de La Pochota** El…",
-      "descripcion": "**Tuxtla: detienen al chofer del tráiler de La Pochota**\n\nEl conductor, de 22 años, quedó a disposición del Ministerio Público tras el choque que dejó cuatro muertos, informó la Fiscalía de Chiapas.\n\n[Leer la nota completa](https://alertachiapas.com/2026/12/30/tuxtla-detienen-chofer-trailer-la-pochota/)",
-      "fecha": "30 diciembre 2026 · 14:55 CST",
-      "fuente": "Telegram @AlertaChiapas",
-      "url": "https://t.me/AlertaChiapas/4342",
-      "dot_color": "#e67e22",
-      "badge_txt": "CIERRE PARCIAL",
-      "lat": 16.75,
-      "lon": -93.12
-    },
-    {
-      "id": "4d932e48",
-      "tipo": "cierre_parcial",
-      "ruta": "**Tuxtla: choque de tráiler en La Pochota deja cuatro muertos**…",
-      "descripcion": "**Tuxtla: choque de tráiler en La Pochota deja cuatro muertos**\n\nCuatro personas murieron y seis quedaron lesionadas al chocar e incendiarse un tráiler en La Pochota, entrada poniente de Tuxtla Gutiérrez.\n\n[Leer la nota completa](https://alertachiapas.com/2026/12/30/tuxtla-trailer-choca-la-pochota-cuatro-muertos/)",
-      "fecha": "30 diciembre 2026 · 14:50 CST",
-      "fuente": "Telegram @AlertaChiapas",
-      "url": "https://t.me/AlertaChiapas/4341",
       "dot_color": "#e67e22",
       "badge_txt": "CIERRE PARCIAL",
       "lat": 16.75,
