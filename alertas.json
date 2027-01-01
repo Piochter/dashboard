@@ -1,10 +1,10 @@
 {
-  "ultima_actualizacion": "2027-01-01T09:25:06.717547-06:00",
-  "ultima_actualizacion_legible": "1 de enero de 2027 · 09:25 CST",
+  "ultima_actualizacion": "2027-01-01T15:48:46.348590-06:00",
+  "ultima_actualizacion_legible": "1 de enero de 2027 · 15:48 CST",
   "total": 1,
   "ventana": "ultimos 720 minutos",
   "fuentes": [
-    "Google News"
+    "Quadratin + regionales"
   ],
   "grupos": [
     {
@@ -15,37 +15,21 @@
       "col2": true,
       "alertas": [
         {
-          "id": "0854e31b",
+          "id": "b86c3496",
           "tipo": "cierre_parcial",
-          "ruta": "autopista México-Querétaro por accidente - Acento 21",
-          "descripcion": "Cierre parcial en la autopista México-Querétaro por accidente - Acento 21. Cierre parcial en la autopista México-Querétaro por accidente Acento 21",
+          "ruta": "Inicia Zihuatanejo el 2027 con un fuerte incendio en una…",
+          "descripcion": "Inicia Zihuatanejo el 2027 con un fuerte incendio en una recicladora. El hecho, en la carretera a Lázaro Cárdenas, en la colonia La Puerta",
           "recomendacion": "",
-          "fecha": "1 enero 2027 · 06:31 CST",
-          "fecha_iso": "2027-01-01T06:31:00-06:00",
-          "fuente": "Acento 21",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPV1ZvTDdJNVk1U0F3ZmdDbDd3ZW9tQlFJZzJ3cHpNZ0JqSzMwX29PSTZBMk0wVGJ4SWt2Ty1YODl3UWNyLW94OE1nVzU0eFhXOEtKd3hLY0oyQUt6M1FELTBQMlFFTm90MGRGXzAzNkJtRENoSEg5WnJqazBOZHBNOFNxQ0tPNWxtd3hRbEM4VUNhcE93?oc=5",
+          "fecha": "1 enero 2027 · 09:26 CST",
+          "fecha_iso": "2027-01-01T09:26:00-06:00",
+          "fuente": "Quadratin Guerrero",
+          "url": "https://guerrero.quadratin.com.mx/inicia-zihuatanejo-el-2027-con-un-fuerte-incendio-en-una-recicladora/",
           "dot_color": "#e67e22",
           "badge": "badge-cierre-parcial",
-          "badge_txt": "CIERRE PARCIAL",
-          "lat": 20.1,
-          "lon": -99.5
+          "badge_txt": "CIERRE PARCIAL"
         }
       ]
     }
   ],
-  "para_mapa": [
-    {
-      "id": "0854e31b",
-      "tipo": "cierre_parcial",
-      "ruta": "autopista México-Querétaro por accidente - Acento 21",
-      "descripcion": "Cierre parcial en la autopista México-Querétaro por accidente - Acento 21. Cierre parcial en la autopista México-Querétaro por accidente Acento 21",
-      "fecha": "1 enero 2027 · 06:31 CST",
-      "fuente": "Acento 21",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPV1ZvTDdJNVk1U0F3ZmdDbDd3ZW9tQlFJZzJ3cHpNZ0JqSzMwX29PSTZBMk0wVGJ4SWt2Ty1YODl3UWNyLW94OE1nVzU0eFhXOEtKd3hLY0oyQUt6M1FELTBQMlFFTm90MGRGXzAzNkJtRENoSEg5WnJqazBOZHBNOFNxQ0tPNWxtd3hRbEM4VUNhcE93?oc=5",
-      "dot_color": "#e67e22",
-      "badge_txt": "CIERRE PARCIAL",
-      "lat": 20.1,
-      "lon": -99.5
-    }
-  ]
+  "para_mapa": []
 }
