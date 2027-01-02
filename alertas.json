@@ -1,119 +1,51 @@
 {
-  "ultima_actualizacion": "2027-01-02T03:10:44.941102-06:00",
-  "ultima_actualizacion_legible": "2 de enero de 2027 · 03:10 CST",
-  "total": 3,
+  "ultima_actualizacion": "2027-01-02T10:15:18.108722-06:00",
+  "ultima_actualizacion_legible": "2 de enero de 2027 · 10:15 CST",
+  "total": 1,
   "ventana": "ultimos 720 minutos",
   "fuentes": [
-    "Google News",
     "Quadratin + regionales"
   ],
   "grupos": [
     {
-      "tipo": "cierre_total",
+      "tipo": "bloqueo",
       "color": "rojo",
-      "icono": "🔴",
-      "label": "CIERRE TOTAL",
+      "icono": "⛔",
+      "label": "BLOQUEOS / MANIFESTACIONES",
       "col2": false,
       "alertas": [
         {
-          "id": "9f0d0c18",
-          "tipo": "cierre_total",
-          "ruta": "Accidente en Zacatecas: muere conductor tras volcadura e incendio de…",
-          "descripcion": "Accidente en Zacatecas: muere conductor tras volcadura e incendio de tráiler cerca de caseta Osiris - El Heraldo de México. Accidente en Zacatecas: muere conductor tras volcadura e incendio de tráiler cerca de caseta Osiris El Heraldo de México",
+          "id": "a310ea5c",
+          "tipo": "bloqueo",
+          "ruta": "Dejan choques y disparos 9 muertos en Año Nuevo en…",
+          "descripcion": "Dejan choques y disparos 9 muertos en Año Nuevo en Michoacán. Cuatro personas perdieron la vida en la autopista Pátzcuaro-Cuitzeo",
           "recomendacion": "",
-          "fecha": "2 enero 2027 · 00:11 CST",
-          "fecha_iso": "2027-01-02T00:11:00-06:00",
-          "fuente": "El Heraldo de México",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVmdiR1Jlel8tb1lFbmNudnVLZGhVMEdhVGp5Ul9rZ2Z3eEQ0WmJqUFp3SXpxMUdyWldXRlFuX2FHN0pBV01xbTFTamZPMS1pNVdtY2ZBZnRnNUtieG1fTlBOd1VZOEpqVUUzbTJyYWFUbFZoeHZJRW9ybVhjVjhYWURLU24xZE9mZ1RDOTVjelZPVWV2bW96WDlMTmtlNW9WQ19wMGhWRWRQMW9RNmFWOENOa2RJQ2xYd2c3TEhYRQ?oc=5",
-          "dot_color": "#e74c3c",
-          "badge": "badge-cierre-total",
-          "badge_txt": "CIERRE TOTAL",
-          "lat": 22.77,
-          "lon": -102.58
-        },
-        {
-          "id": "3df0f952",
-          "tipo": "cierre_total",
-          "ruta": "autopista México-Puebla - La Jornada",
-          "descripcion": "Volcadura de tráiler con basura afecta circulación en la autopista México-Puebla - La Jornada. Volcadura de tráiler con basura afecta circulación en la autopista México-Puebla La Jornada",
-          "recomendacion": "",
-          "fecha": "1 enero 2027 · 20:17 CST",
-          "fecha_iso": "2027-01-01T20:17:00-06:00",
-          "fuente": "La Jornada",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPZDhjY0JoT24tQVNLNF9USnJ5Wjl5WGZaMS1QLXNqWnhlY1ZnYy1nY3U2cGJZQndhWFgwUHlPZTMzc2Ria2praE9xUjFTbTRiZHdIaDB4V1R3QXZvek9JNFZMR2tEYk9rVE1nZ01YdFo5Q2FsTVJWSjZOd013cUlSYWtoSmFQVGFBOFdGOEYzQXJkRmtmb1haZ19mamZHazFQRXFUeU5DZnZtQmJUaTJpNVp4MmtOVEhFWktyUk1kd2tXMnVubVZFLXpRME9rQQ?oc=5",
-          "dot_color": "#e74c3c",
-          "badge": "badge-cierre-total",
-          "badge_txt": "CIERRE TOTAL",
-          "lat": 19.35,
-          "lon": -98.4
-        }
-      ]
-    },
-    {
-      "tipo": "cierre_parcial",
-      "color": "amarillo",
-      "icono": "🟡",
-      "label": "CIERRE PARCIAL / ACCIDENTES",
-      "col2": true,
-      "alertas": [
-        {
-          "id": "1c5b2d0f",
-          "tipo": "cierre_parcial",
-          "ruta": "Vuelca tráiler cargado de basura en la México-Puebla…",
-          "descripcion": "Vuelca tráiler cargado de basura en la México-Puebla. El accidente genera afectaciones viales en las inmediaciones de la caseta de Chalco.",
-          "recomendacion": "",
-          "fecha": "1 enero 2027 · 20:30 CST",
-          "fecha_iso": "2027-01-01T20:30:00-06:00",
-          "fuente": "Quadratin EdoMex",
-          "url": "https://edomex.quadratin.com.mx/vuelca-trailer-cargado-de-basura-en-la-mexico-puebla/",
-          "dot_color": "#e67e22",
-          "badge": "badge-cierre-parcial",
-          "badge_txt": "CIERRE PARCIAL",
-          "lat": 19.35,
-          "lon": -98.4
+          "fecha": "2 enero 2027 · 09:34 CST",
+          "fecha_iso": "2027-01-02T09:34:00-06:00",
+          "fuente": "Quadratin Oaxaca",
+          "url": "https://oaxaca.quadratin.com.mx/dejan-choques-y-disparos-9-muertos-en-ano-nuevo-en-michoacan/",
+          "dot_color": "#8e44ad",
+          "badge": "badge-bloqueo",
+          "badge_txt": "BLOQUEO",
+          "lat": 19.7,
+          "lon": -101.19
         }
       ]
     }
   ],
   "para_mapa": [
     {
-      "id": "9f0d0c18",
-      "tipo": "cierre_total",
-      "ruta": "Accidente en Zacatecas: muere conductor tras volcadura e incendio de…",
-      "descripcion": "Accidente en Zacatecas: muere conductor tras volcadura e incendio de tráiler cerca de caseta Osiris - El Heraldo de México. Accidente en Zacatecas: muere conductor tras volcadura e incendio de tráiler cerca de caseta Osiris El Heraldo de México",
-      "fecha": "2 enero 2027 · 00:11 CST",
-      "fuente": "El Heraldo de México",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVmdiR1Jlel8tb1lFbmNudnVLZGhVMEdhVGp5Ul9rZ2Z3eEQ0WmJqUFp3SXpxMUdyWldXRlFuX2FHN0pBV01xbTFTamZPMS1pNVdtY2ZBZnRnNUtieG1fTlBOd1VZOEpqVUUzbTJyYWFUbFZoeHZJRW9ybVhjVjhYWURLU24xZE9mZ1RDOTVjelZPVWV2bW96WDlMTmtlNW9WQ19wMGhWRWRQMW9RNmFWOENOa2RJQ2xYd2c3TEhYRQ?oc=5",
-      "dot_color": "#e74c3c",
-      "badge_txt": "CIERRE TOTAL",
-      "lat": 22.77,
-      "lon": -102.58
-    },
-    {
-      "id": "1c5b2d0f",
-      "tipo": "cierre_parcial",
-      "ruta": "Vuelca tráiler cargado de basura en la México-Puebla…",
-      "descripcion": "Vuelca tráiler cargado de basura en la México-Puebla. El accidente genera afectaciones viales en las inmediaciones de la caseta de Chalco.",
-      "fecha": "1 enero 2027 · 20:30 CST",
-      "fuente": "Quadratin EdoMex",
-      "url": "https://edomex.quadratin.com.mx/vuelca-trailer-cargado-de-basura-en-la-mexico-puebla/",
-      "dot_color": "#e67e22",
-      "badge_txt": "CIERRE PARCIAL",
-      "lat": 19.35,
-      "lon": -98.4
-    },
-    {
-      "id": "3df0f952",
-      "tipo": "cierre_total",
-      "ruta": "autopista México-Puebla - La Jornada",
-      "descripcion": "Volcadura de tráiler con basura afecta circulación en la autopista México-Puebla - La Jornada. Volcadura de tráiler con basura afecta circulación en la autopista México-Puebla La Jornada",
-      "fecha": "1 enero 2027 · 20:17 CST",
-      "fuente": "La Jornada",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPZDhjY0JoT24tQVNLNF9USnJ5Wjl5WGZaMS1QLXNqWnhlY1ZnYy1nY3U2cGJZQndhWFgwUHlPZTMzc2Ria2praE9xUjFTbTRiZHdIaDB4V1R3QXZvek9JNFZMR2tEYk9rVE1nZ01YdFo5Q2FsTVJWSjZOd013cUlSYWtoSmFQVGFBOFdGOEYzQXJkRmtmb1haZ19mamZHazFQRXFUeU5DZnZtQmJUaTJpNVp4MmtOVEhFWktyUk1kd2tXMnVubVZFLXpRME9rQQ?oc=5",
-      "dot_color": "#e74c3c",
-      "badge_txt": "CIERRE TOTAL",
-      "lat": 19.35,
-      "lon": -98.4
+      "id": "a310ea5c",
+      "tipo": "bloqueo",
+      "ruta": "Dejan choques y disparos 9 muertos en Año Nuevo en…",
+      "descripcion": "Dejan choques y disparos 9 muertos en Año Nuevo en Michoacán. Cuatro personas perdieron la vida en la autopista Pátzcuaro-Cuitzeo",
+      "fecha": "2 enero 2027 · 09:34 CST",
+      "fuente": "Quadratin Oaxaca",
+      "url": "https://oaxaca.quadratin.com.mx/dejan-choques-y-disparos-9-muertos-en-ano-nuevo-en-michoacan/",
+      "dot_color": "#8e44ad",
+      "badge_txt": "BLOQUEO",
+      "lat": 19.7,
+      "lon": -101.19
     }
   ]
 }
